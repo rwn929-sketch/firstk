@@ -1,0 +1,750 @@
+{
+  "schema_version": "1.0",
+  "collector": "firstk-rss-collector",
+  "collector_version": "1.0.0",
+  "generated_at": "2026-12-30T22:13:51+09:00",
+  "run_date_kst": "2026-12-30",
+  "window": {
+    "max_age_hours": 24.0,
+    "cutoff_kst": "2026-12-29T22:13:51+09:00",
+    "max_items": 10,
+    "per_source_cap": 2
+  },
+  "stats": {
+    "feeds_configured": 7,
+    "feeds_ok": 7,
+    "items_parsed": 469,
+    "items_keyword_matched": 147,
+    "duplicates_removed_by_url_hash": 0,
+    "duplicates_removed_by_title": 3,
+    "items_output": 10,
+    "unconfirmed_flagged": 0,
+    "by_source": {
+      "연합뉴스 연예": 2,
+      "Koreaboo": 2,
+      "일간스포츠": 2,
+      "Google News (K-pop 검색)": 2,
+      "Soompi": 1,
+      "동아일보 연예": 1
+    },
+    "by_category": {
+      "comeback": 3,
+      "other": 5,
+      "award": 2
+    },
+    "by_gate_category": {
+      "comeback": 3,
+      "kr_first": 7
+    }
+  },
+  "feed_status": [
+    {
+      "key": "yna_entertainment",
+      "source_name": "연합뉴스 연예",
+      "url": "https://www.yna.co.kr/rss/entertainment.xml",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 101160,
+      "duration_sec": 1.1,
+      "ok": true,
+      "items_in_feed": 120,
+      "items_matched": 35,
+      "items_kept": 9,
+      "error": null,
+      "response_sha256": "d6013eee8366128afb315b4e46afcdc1c81cc40f050b21366137ea11c97c1a1a"
+    },
+    {
+      "key": "isplus",
+      "source_name": "일간스포츠",
+      "url": "https://isplus.com/rss",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 143340,
+      "duration_sec": 0.84,
+      "ok": true,
+      "items_in_feed": 100,
+      "items_matched": 5,
+      "items_kept": 5,
+      "error": null,
+      "response_sha256": "2820549205d39b60d6596cda932c8d47470e8d87c4044bdc35c06b0a872d57ed"
+    },
+    {
+      "key": "donga_entertainment",
+      "source_name": "동아일보 연예",
+      "url": "https://rss.donga.com/entertainment.xml",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 89123,
+      "duration_sec": 0.82,
+      "ok": true,
+      "items_in_feed": 50,
+      "items_matched": 15,
+      "items_kept": 15,
+      "error": null,
+      "response_sha256": "427b1da01a8003430e3d6a1c5dee8ca47242d9cc06ec311c612e801e81b58138"
+    },
+    {
+      "key": "sbs_entertainment",
+      "source_name": "SBS 연예",
+      "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=14",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 207993,
+      "duration_sec": 0.05,
+      "ok": true,
+      "items_in_feed": 29,
+      "items_matched": 17,
+      "items_kept": 10,
+      "error": null,
+      "response_sha256": "72434cd8f439759597a37e6a4ccde73fcc0099793d43727902103eab43b4958b"
+    },
+    {
+      "key": "soompi",
+      "source_name": "Soompi",
+      "url": "https://www.soompi.com/feed",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 137737,
+      "duration_sec": 0.26,
+      "ok": true,
+      "items_in_feed": 60,
+      "items_matched": 12,
+      "items_kept": 6,
+      "error": null,
+      "response_sha256": "87d8589d6b12b473a3cad515f16a369f428ed57eb895562c2404a328c38c94be"
+    },
+    {
+      "key": "koreaboo",
+      "source_name": "Koreaboo",
+      "url": "https://www.koreaboo.com/feed/",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 12364,
+      "duration_sec": 0.08,
+      "ok": true,
+      "items_in_feed": 10,
+      "items_matched": 5,
+      "items_kept": 5,
+      "error": null,
+      "response_sha256": "0559413d33cef9dfdb6f4601ef44bff336d67ed021a26e39e85b9d46c1107ff4"
+    },
+    {
+      "key": "google_news_kpop",
+      "source_name": "Google News (K-pop 검색)",
+      "url": "https://news.google.com/rss/search?q=K-pop+OR+%EC%BB%B4%EB%B0%B1+OR+%EC%95%84%EC%9D%B4%EB%8F%8C&hl=ko&gl=KR&ceid=KR%3Ako",
+      "http_status": 200,
+      "attempts": 1,
+      "bytes": 113772,
+      "duration_sec": 0.44,
+      "ok": true,
+      "items_in_feed": 100,
+      "items_matched": 58,
+      "items_kept": 35,
+      "error": null,
+      "response_sha256": "9f5071639bba7d9ce4f08a7a5ae3aaffa519a634cd5341159629785d4c94e0fb"
+    }
+  ],
+  "items": [
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "연합뉴스 연예",
+      "source_lang": "ko",
+      "source_url": "https://www.yna.co.kr/view/AKR20261230178100005",
+      "source_url_hash": "cafcd10b97c7e2a0c6f0e67a9a8e965d99ad56931738ac10e31df4fb9246d44b",
+      "source_posted_at": "2026-12-30T21:20:40+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 21:20:40 +0900",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+      "raw_summary": "(서울=연합뉴스) 김선우 기자 = 가수 겸 배우 아이유가 새해 컴백과 함께 약 6년 만에 지상파 음악 방송 무대에 오른다.",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "음악방송",
+        "음악 방송",
+        "아이유",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "컴백",
+        "음악방송",
+        "음악 방송",
+        "아이유"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:cafcd10b97c7e2a0",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://www.yna.co.kr/view/AKR20261230178100005",
+        "source_url_hash": "cafcd10b97c7e2a0c6f0e67a9a8e965d99ad56931738ac10e31df4fb9246d44b",
+        "raw_kr": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연\n\n(서울=연합뉴스) 김선우 기자 = 가수 겸 배우 아이유가 새해 컴백과 함께 약 6년 만에 지상파 음악 방송 무대에 오른다.",
+        "raw_kr_sha256": "00917af7b480c65685453f590eb84bdba02acad5fa07b141a1e59cd93b8d97da",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T21:20:40+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T21:20:40+09:00",
+        "utc_epoch": 1798633240,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T12:20:40+00:00",
+        "est": "2026-12-30T07:20:40-05:00",
+        "pst": "2026-12-30T04:20:40-08:00",
+        "jst": "2026-12-30T21:20:40+09:00",
+        "wib": "2026-12-30T19:20:40+07:00"
+      },
+      "guid": "https://www.yna.co.kr/view/AKR20261230178100005",
+      "raw_item_sha256": "752b509d8dc813b8a76729062e4179f40c924f6bdd36501dbf8522f7938a7472"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "Koreaboo",
+      "source_lang": "en",
+      "source_url": "https://www.koreaboo.com/news/reporter-bts-jin-personal-question-airport-sparks-backlash/",
+      "source_url_hash": "de3ea96f686aa464170804c48b4b2227c5203c77ccdb85b5ce2e1d1cb929147a",
+      "source_posted_at": "2026-12-30T20:51:45+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 11:51:45 +0000",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "Reporter Crosses Boundaries Towards BTS's Jin At Airport, Sparks Backlash",
+      "raw_summary": "Fans were furious.",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "BTS"
+      ],
+      "matched_strong_keywords": [
+        "BTS"
+      ],
+      "gate_bundle_eligible": false,
+      "gate_source_item": null,
+      "times_converted": {
+        "kst": "2026-12-30T20:51:45+09:00",
+        "utc_epoch": 1798631505,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T11:51:45+00:00",
+        "est": "2026-12-30T06:51:45-05:00",
+        "pst": "2026-12-30T03:51:45-08:00",
+        "jst": "2026-12-30T20:51:45+09:00",
+        "wib": "2026-12-30T18:51:45+07:00"
+      },
+      "guid": "https://www.koreaboo.com/?p=2003569",
+      "raw_item_sha256": "d85aa92c3327a57c8ba09cf0edfcd0e71b441c47cdbac7022e4c960f32aeebbe"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "Koreaboo",
+      "source_lang": "en",
+      "source_url": "https://www.koreaboo.com/news/tws-love-option-challenge-bestie-sparks-heated-debate/",
+      "source_url_hash": "cc6ed4f838e103198955b99baa4b95fec24496c650839ccdee0f769a305f4fb6",
+      "source_posted_at": "2026-12-30T20:23:48+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 11:23:48 +0000",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "HYBE Idol Group's \"Love Options\" Challenge Sparks Heated Debate",
+      "raw_summary": "Fans were divided.",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "HYBE",
+        "idol"
+      ],
+      "matched_strong_keywords": [
+        "HYBE"
+      ],
+      "gate_bundle_eligible": false,
+      "gate_source_item": null,
+      "times_converted": {
+        "kst": "2026-12-30T20:23:48+09:00",
+        "utc_epoch": 1798629828,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T11:23:48+00:00",
+        "est": "2026-12-30T06:23:48-05:00",
+        "pst": "2026-12-30T03:23:48-08:00",
+        "jst": "2026-12-30T20:23:48+09:00",
+        "wib": "2026-12-30T18:23:48+07:00"
+      },
+      "guid": "https://www.koreaboo.com/?p=2003549",
+      "raw_item_sha256": "739f9d7c40e63b310dba9a6aa0e965dce13b32111935cc6d696c190e6a5cf88f"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202612300207",
+      "source_url_hash": "41e404a9c1a8874753cd939d4c2bd187db777dfd38650740e614fcd47fc3b782",
+      "source_posted_at": "2026-12-30T20:16:10+09:00",
+      "source_posted_at_raw": "2026-12-30 20:16:10",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "[포토] 양세찬-하하, 에이티즈 산 보고 있나?",
+      "raw_summary": "2026 SBS 연예대상 레드카펫 행사가 30일 서울 마포구 SBS 프리즘타워에서 열렸다. 양세찬, 하하가 포토타임을 갖고 있다. 상암=서병수 기자 qudtn@edaily.co.kr /2026.12.30/",
+      "category": "kr_first",
+      "topic_category": "award",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "에이티즈"
+      ],
+      "matched_strong_keywords": [
+        "에이티즈"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:41e404a9c1a88747",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202612300207",
+        "source_url_hash": "41e404a9c1a8874753cd939d4c2bd187db777dfd38650740e614fcd47fc3b782",
+        "raw_kr": "[포토] 양세찬-하하, 에이티즈 산 보고 있나?\n\n2026 SBS 연예대상 레드카펫 행사가 30일 서울 마포구 SBS 프리즘타워에서 열렸다. 양세찬, 하하가 포토타임을 갖고 있다. 상암=서병수 기자 qudtn@edaily.co.kr /2026.12.30/",
+        "raw_kr_sha256": "10c4036944af7b7326ef4ba85669be88b589a9c24e1e6e4ed67429d86d4b5e8c",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T20:16:10+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T20:16:10+09:00",
+        "utc_epoch": 1798629370,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T11:16:10+00:00",
+        "est": "2026-12-30T06:16:10-05:00",
+        "pst": "2026-12-30T03:16:10-08:00",
+        "jst": "2026-12-30T20:16:10+09:00",
+        "wib": "2026-12-30T18:16:10+07:00"
+      },
+      "guid": "isp202612300207",
+      "raw_item_sha256": "2433acd86bc531ca7876e69fd349e31463f622b60e0aef273309e597143a256d"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
+      "source_url_hash": "96f658dbabba1fa81ce51dedf42090226cd6e3564284834afabd431ecb53792a",
+      "source_posted_at": "2026-12-30T19:56:29+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 10:56:29 GMT",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\" - 머니투데이",
+      "raw_summary": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\" 머니투데이",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백"
+      ],
+      "matched_strong_keywords": [
+        "컴백"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:96f658dbabba1fa8",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
+        "source_url_hash": "96f658dbabba1fa81ce51dedf42090226cd6e3564284834afabd431ecb53792a",
+        "raw_kr": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\" - 머니투데이\n\n핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\" 머니투데이",
+        "raw_kr_sha256": "24d17251b7f479b00822bd47430979221a8a98831c32b6e463516d553d8daca9",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T19:56:29+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T19:56:29+09:00",
+        "utc_epoch": 1798628189,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T10:56:29+00:00",
+        "est": "2026-12-30T05:56:29-05:00",
+        "pst": "2026-12-30T02:56:29-08:00",
+        "jst": "2026-12-30T19:56:29+09:00",
+        "wib": "2026-12-30T17:56:29+07:00"
+      },
+      "guid": "CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U",
+      "raw_item_sha256": "9d2c13162eba0b283e8f101499eb0960b6c2e03b193df4c9cc395955e5c7e82b"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3X2VxVWZuV0dkRlk3MEY1WW82dkN6YTRoLVVPTUYtazhTQ3BJaDFGaTlmeU1iWm81VG50TWNDTllHdjNsaGJ4X192Sml4ZEJEZjRKZ3pHaEJvYm5nUmdBNmJaSmU2Vmt5YllZQ3NjLVJSUQ?oc=5",
+      "source_url_hash": "bb266d52f545b498d83fea564ea97453ab37030018e4a423d7a15697defdfcbd",
+      "source_posted_at": "2026-12-30T19:07:22+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 10:07:22 GMT",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "빅뱅 대성, '기립' 비하인드로 컴백 열기 잇는다 - 톱스타뉴스",
+      "raw_summary": "빅뱅 대성, '기립' 비하인드로 컴백 열기 잇는다 톱스타뉴스",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백"
+      ],
+      "matched_strong_keywords": [
+        "컴백"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:bb266d52f545b498",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3X2VxVWZuV0dkRlk3MEY1WW82dkN6YTRoLVVPTUYtazhTQ3BJaDFGaTlmeU1iWm81VG50TWNDTllHdjNsaGJ4X192Sml4ZEJEZjRKZ3pHaEJvYm5nUmdBNmJaSmU2Vmt5YllZQ3NjLVJSUQ?oc=5",
+        "source_url_hash": "bb266d52f545b498d83fea564ea97453ab37030018e4a423d7a15697defdfcbd",
+        "raw_kr": "빅뱅 대성, '기립' 비하인드로 컴백 열기 잇는다 - 톱스타뉴스\n\n빅뱅 대성, '기립' 비하인드로 컴백 열기 잇는다 톱스타뉴스",
+        "raw_kr_sha256": "7fed94b4a9ccaa8e69e66e20951d03a22a08e81de0535e7d8caf94638b001bf7",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T19:07:22+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T19:07:22+09:00",
+        "utc_epoch": 1798625242,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T10:07:22+00:00",
+        "est": "2026-12-30T05:07:22-05:00",
+        "pst": "2026-12-30T02:07:22-08:00",
+        "jst": "2026-12-30T19:07:22+09:00",
+        "wib": "2026-12-30T17:07:22+07:00"
+      },
+      "guid": "CBMickFVX3lxTFA3X2VxVWZuV0dkRlk3MEY1WW82dkN6YTRoLVVPTUYtazhTQ3BJaDFGaTlmeU1iWm81VG50TWNDTllHdjNsaGJ4X192Sml4ZEJEZjRKZ3pHaEJvYm5nUmdBNmJaSmU2Vmt5YllZQ3NjLVJSUQ",
+      "raw_item_sha256": "60bff8be40d75c1706433035009d7049415133aae639a8c7c7405c7bab6e740a"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202612300141",
+      "source_url_hash": "821fd1c9fe0ffa955b1e8babb92dc3fe9a9af14da3df79abd79fb8cba887b7f7",
+      "source_posted_at": "2026-12-30T18:25:28+09:00",
+      "source_posted_at_raw": "2026-12-30 18:25:28",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "[영상] '고딩형사' 신류진, 첫 상업영화 도전 설레여…\"커피차는 못 받았지만 있지 멤버들이 항상 응원\"",
+      "raw_summary": "그룹 있지 신류진이 30일 오후 용산 CGV에서 열린 영화 '고딩형사' 언론시사회에 참석했다. 정다이 기자 diana23@edaily.co.kr /2026.12.30",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "있지"
+      ],
+      "matched_strong_keywords": [
+        "있지"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:821fd1c9fe0ffa95",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202612300141",
+        "source_url_hash": "821fd1c9fe0ffa955b1e8babb92dc3fe9a9af14da3df79abd79fb8cba887b7f7",
+        "raw_kr": "[영상] '고딩형사' 신류진, 첫 상업영화 도전 설레여…\"커피차는 못 받았지만 있지 멤버들이 항상 응원\"\n\n그룹 있지 신류진이 30일 오후 용산 CGV에서 열린 영화 '고딩형사' 언론시사회에 참석했다. 정다이 기자 diana23@edaily.co.kr /2026.12.30",
+        "raw_kr_sha256": "33497de29e82a15107faa332572a391442e57b62aa22e4493605dae4e7685824",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T18:25:28+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T18:25:28+09:00",
+        "utc_epoch": 1798622728,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T09:25:28+00:00",
+        "est": "2026-12-30T04:25:28-05:00",
+        "pst": "2026-12-30T01:25:28-08:00",
+        "jst": "2026-12-30T18:25:28+09:00",
+        "wib": "2026-12-30T16:25:28+07:00"
+      },
+      "guid": "isp202612300141",
+      "raw_item_sha256": "d8fd4827727f13a8795b96a19dd99cf2bad4e1831193526dc76dc847e6e535a0"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "Soompi",
+      "source_lang": "en",
+      "source_url": "https://www.soompi.com/article/1901024wpp/newjeans-haerin-talks-about-discovering-new-sides-of-herself-entering-her-20s-and-more",
+      "source_url_hash": "ae0ed0370196c6f5e80fd69254d0697692f2095d07d2bb51f87d1767663462c6",
+      "source_posted_at": "2026-12-30T18:10:25+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 09:10:25 +0000",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "NewJeans' Haerin Talks About Discovering New Sides Of Herself, Entering Her 20s, And More",
+      "raw_summary": "NewJeans' Haerin recently teamed up with ELLE Korea for a pictorial and interview! The photo shoot was conducted in collaboration with Dior Addict, Dior's makeup collection. In the interview that followed the photo shoot, Haerin spoke candidly about what she has been up to lately and her personal g…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "NewJeans"
+      ],
+      "matched_strong_keywords": [
+        "NewJeans"
+      ],
+      "gate_bundle_eligible": false,
+      "gate_source_item": null,
+      "times_converted": {
+        "kst": "2026-12-30T18:10:25+09:00",
+        "utc_epoch": 1798621825,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T09:10:25+00:00",
+        "est": "2026-12-30T04:10:25-05:00",
+        "pst": "2026-12-30T01:10:25-08:00",
+        "jst": "2026-12-30T18:10:25+09:00",
+        "wib": "2026-12-30T16:10:25+07:00"
+      },
+      "guid": "https://www.soompi.com/article/1901024wpp/?p=1901024",
+      "raw_item_sha256": "91ff11524f23421ca04028ec77342ff03a874fe1f1509c84185150a9983ad639"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "연합뉴스 연예",
+      "source_lang": "ko",
+      "source_url": "https://www.yna.co.kr/view/AKR20261230159100005",
+      "source_url_hash": "ee0e02e1f41b73e980ff18568afb228d24b90dba770a7b8a0ba542d8429c5b41",
+      "source_posted_at": "2026-12-30T17:48:00+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 17:48:00 +0900",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "엔하이픈 성훈, '대한민국사회공헌대상' 통일부 장관상",
+      "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 엔하이픈의 성훈이 '2026 대한민국사회공헌대상'에서 통일부 장관상을 받았다고 소속사 빌리프랩이 30일 ...",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "엔하이픈",
+        "빌리"
+      ],
+      "matched_strong_keywords": [
+        "엔하이픈",
+        "빌리"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:ee0e02e1f41b73e9",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://www.yna.co.kr/view/AKR20261230159100005",
+        "source_url_hash": "ee0e02e1f41b73e980ff18568afb228d24b90dba770a7b8a0ba542d8429c5b41",
+        "raw_kr": "엔하이픈 성훈, '대한민국사회공헌대상' 통일부 장관상\n\n(서울=연합뉴스) 김선우 기자 = 그룹 엔하이픈의 성훈이 '2026 대한민국사회공헌대상'에서 통일부 장관상을 받았다고 소속사 빌리프랩이 30일 ...",
+        "raw_kr_sha256": "6f7b8f38bad7d5be2082f4933149b46c9e33fd510c8c9543b891cd038b6dbbab",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T17:48:00+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T17:48:00+09:00",
+        "utc_epoch": 1798620480,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T08:48:00+00:00",
+        "est": "2026-12-30T03:48:00-05:00",
+        "pst": "2026-12-30T00:48:00-08:00",
+        "jst": "2026-12-30T17:48:00+09:00",
+        "wib": "2026-12-30T15:48:00+07:00"
+      },
+      "guid": "https://www.yna.co.kr/view/AKR20261230159100005",
+      "raw_item_sha256": "b93b2bfa05ab11a035dd3c00efe441517e7c94433f041de06ea5de76a054630b"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20261230/135292473/1",
+      "source_url_hash": "4e569a6bae15abe95841aa6f15623d8d74f04f5a2cd44accb754eb3d3d013482",
+      "source_posted_at": "2026-12-30T17:03:06+09:00",
+      "source_posted_at_raw": "Wed, 30 Dec 2026 17:03:06 +0900",
+      "fetched_at": "2026-12-30T22:13:51+09:00",
+      "raw_title": "피겨 상비군에서 케이팝 스타로…성훈, 스포츠·사회 공헌 인정받았다",
+      "raw_summary": "[스포츠동아 곽현수 기자] 피겨 스케이팅 선수에서 케이팝 스타로 변신한 그룹 엔하이픈의 성훈이 한국 스포츠와 사회에 기여한 공로를 인정받았다. 30일 소속사 빌리프랩에 따르면 성훈은 지난 29일 서울 한국프레스센터에서 열린 '2026 대한민국사회공헌대상'에서 통일부장관상을 받았다. 올해로 21회를 맞은 이 시상식은 보건복지부, 통일부 등 정부 부처와 공공기관 후원으로 사회 각 분야에서 나눔과 상생에 기여한 인물을 발굴해 시상한다.데뷔 전 피겨 스케이팅 국가대표 상비군으로 활동했던 성훈에게 올해는 가수로서 스포츠계와 다시 인연을 맺…",
+      "category": "kr_first",
+      "topic_category": "award",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "엔하이픈",
+        "빌리",
+        "데뷔"
+      ],
+      "matched_strong_keywords": [
+        "엔하이픈",
+        "빌리"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:4e569a6bae15abe9",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20261230/135292473/1",
+        "source_url_hash": "4e569a6bae15abe95841aa6f15623d8d74f04f5a2cd44accb754eb3d3d013482",
+        "raw_kr": "피겨 상비군에서 케이팝 스타로…성훈, 스포츠·사회 공헌 인정받았다\n\n[스포츠동아 곽현수 기자] 피겨 스케이팅 선수에서 케이팝 스타로 변신한 그룹 엔하이픈의 성훈이 한국 스포츠와 사회에 기여한 공로를 인정받았다. 30일 소속사 빌리프랩에 따르면 성훈은 지난 29일 서울 한국프레스센터에서 열린 '2026 대한민국사회공헌대상'에서 통일부장관상을 받았다. 올해로 21회를 맞은 이 시상식은 보건복지부, 통일부 등 정부 부처와 공공기관 후원으로 사회 각 분야에서 나눔과 상생에 기여한 인물을 발굴해 시상한다.데뷔 전 피겨 스케이팅 국가대표 상비군으로 활동했던 성훈에게 올해는 가수로서 스포츠계와 다시 인연을 맺은 해였다. 그는 대한체육회 홍보대사를 맡아 '2026 밀라노·코르티나 동계올림픽' 성화 봉송 주자로 나섰고, JTBC 대회 브랜드송에도 피처링으로 참여했다. 빙판을 떠났지만 인지도를 활용해 국가대표 선수들을 향한 국민적 관심을 높이는 데 힘을 보탰다.성훈이 속한 엔하이픈의 사회공헌 활동은 수치로도 드러난다. 올해 1월 대한적십자사와 함께한 헌혈 독려 캠페인",
+        "raw_kr_sha256": "631d0fa9761517754a9204f935927685af8d2146504d2ac7dc36c9ab1cbf4fd5",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2026-12-30T17:03:06+09:00",
+        "ingested_at": "2026-12-30T22:13:51+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2026-12-30T17:03:06+09:00",
+        "utc_epoch": 1798617786,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2026-12-30T08:03:06+00:00",
+        "est": "2026-12-30T03:03:06-05:00",
+        "pst": "2026-12-30T00:03:06-08:00",
+        "jst": "2026-12-30T17:03:06+09:00",
+        "wib": "2026-12-30T15:03:06+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "1dc2c4443451de1def201e575a79da61c6b58e2d8e507179b83851e8369d6bee"
+    }
+  ]
+}

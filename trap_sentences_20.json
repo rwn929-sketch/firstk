@@ -1,0 +1,1381 @@
+{
+  "suite": "FirstK trap sentences 20",
+  "version": "1.0",
+  "description": "K-팝 해외팬 공지에서 자주 오역·오차가 나는 한국어 함정 문장 20개와 각 기대 게이트 결과",
+  "required_langs": [
+    "en-US",
+    "es",
+    "zh",
+    "ja",
+    "ar",
+    "ru"
+  ],
+  "tests": [
+    {
+      "id": "T01",
+      "trap_type": "datetime_rollover",
+      "trap_ko": "내일 자정(00:00) vs 오늘 밤 12시",
+      "why": "자정(00:00)은 다음 날 00시다. '전날 밤 12시'로 번역하면 날짜가 하루 어긋난다.",
+      "source_kr": "신곡 음원은 2027년 1월 5일 자정(00:00)에 공개된다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "DATETIME_NUM_MISMATCH"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "신곡 음원은 2027년 1월 5일 자정(00:00)에 공개된다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "New song to drop at midnight on January 4",
+            "summary": "The new song will be released at 12:00 AM on January 4, 2027."
+          },
+          "es": {
+            "title": "Nueva canción: 5 de enero de 2027 a medianoche",
+            "summary": "La nueva canción se publicará a las 00:00 del 5 de enero de 2027."
+          },
+          "zh": {
+            "title": "新曲将于2027年1月5日0:00公开",
+            "summary": "新曲音源将于2027年1月5日00:00正式公开。"
+          },
+          "ja": {
+            "title": "新曲は2027年1月5日0:00に公開",
+            "summary": "新曲の音源は2027年1月5日0:00に公開される。"
+          },
+          "ar": {
+            "title": "الأغنية الجديدة تصدر في ٢٠٢٧-٠١-٠٥ الساعة ٠٠:٠٠",
+            "summary": "ستصدر الأغنية الجديدة في ٢٠٢٧-٠١-٠٥ الساعة ٠٠:٠٠."
+          },
+          "ru": {
+            "title": "Новая песня выйдет 5 января 2027 года в 00:00",
+            "summary": "Новая песня будет опубликована 5 января 2027 года в 00:00."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T02",
+      "trap_type": "noon_midnight_24h",
+      "trap_ko": "오후 6시 정각 (12h AM/PM ↔ 24h ↔ KST 혼동)",
+      "why": "오후 6시 정각 = 18:00 KST. 6:00 PM / 18:00 / 18時00分 / ١٨:٠٠ 표기가 모두 같은 값으로 정규화되어 통과해야 한다.",
+      "source_kr": "팬미팅 티켓 오픈은 2027년 2월 1일 오후 6시 정각이다.",
+      "expect": {
+        "action": "pass",
+        "status": "verified",
+        "exit_code": 0,
+        "pass": true,
+        "codes": []
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "팬미팅 티켓 오픈은 2027년 2월 1일 오후 6시 정각이다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "Fan meeting tickets open February 1, 2027 at 6:00 PM sharp",
+            "summary": "Tickets for the fan meeting open on February 1, 2027 at 6:00 PM sharp (KST)."
+          },
+          "es": {
+            "title": "Las entradas del fan meeting se abren el 1 de febrero de 2027 a las 18:00 en punto",
+            "summary": "Las entradas se abrirán el 1 de febrero de 2027 a las 18:00 en punto (KST)."
+          },
+          "zh": {
+            "title": "粉丝见面会门票于2027年2月1日18:00整开售",
+            "summary": "粉丝见面会门票将于2027年2月1日18:00整正式开售。"
+          },
+          "ja": {
+            "title": "ファンミーティングのチケットは2027年2月1日18時00分に販売開始",
+            "summary": "チケットは2027年2月1日18時00分ちょうどに販売開始（KST）。"
+          },
+          "ar": {
+            "title": "تذاكر لقاء المعجبين تُطرح في ٢٠٢٧-٠٢-٠١ الساعة ١٨:٠٠",
+            "summary": "تُطرح التذاكر في ٢٠٢٧-٠٢-٠١ الساعة ١٨:٠٠ بتوقيت كوريا."
+          },
+          "ru": {
+            "title": "Билеты на фанмитинг поступят в продажу 1 февраля 2027 года в 18:00",
+            "summary": "Билеты на фанмитинг поступят в продажу 1 февраля 2027 года в 18:00 (KST)."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T03",
+      "trap_type": "pre_release_vs_comeback",
+      "trap_ko": "선공개 vs 정식 컴백",
+      "why": "선공개(pre-release) 싱글을 'official comeback single'로 번역하면 정식 컴백으로 오인된다.",
+      "source_kr": "뉴진스가 2027년 1월 10일 선공개 싱글을 발표한다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스가 2027년 1월 10일 선공개 싱글을 발표한다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:선공개",
+            "entity_type": "term",
+            "canonical_ko": "선공개",
+            "official": {
+              "en-US": "pre-release"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "official comeback",
+                "full comeback"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans to drop an official comeback single on January 10, 2027",
+            "summary": "NewJeans will release an official comeback single on January 10, 2027."
+          },
+          "es": {
+            "title": "NewJeans lanzará un sencillo de lanzamiento previo el 10 de enero de 2027",
+            "summary": "NewJeans publicará un sencillo previo el 10 de enero de 2027."
+          },
+          "zh": {
+            "title": "NewJeans将于2027年1月10日发布先行公开单曲",
+            "summary": "NewJeans将于2027年1月10日公开先行单曲。"
+          },
+          "ja": {
+            "title": "NewJeans、2027年1月10日に先行公開シングルを発表",
+            "summary": "NewJeansは2027年1月10日に先行公開シングルをリリースする。"
+          },
+          "ar": {
+            "title": "نيوجينز تطلق أغنية منفردة بإصدار مسبق في ٢٠٢٧-٠١-١٠",
+            "summary": "ستصدر نيوجينز أغنية منفردة بإصدار مسبق في ٢٠٢٧-٠١-١٠."
+          },
+          "ru": {
+            "title": "NewJeans выпустят предрелизный сингл 10 января 2027 года",
+            "summary": "NewJeans представят предрелизный сингл 10 января 2027 года."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T04",
+      "trap_type": "teaser_vs_mv",
+      "trap_ko": "티저 vs MV(본편) 공개",
+      "why": "티저 영상을 'music video(본편 MV)'로 번역하면 공개 범위가 달라진다.",
+      "source_kr": "2027년 1월 8일 티저 영상이 공개된다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "2027년 1월 8일 티저 영상이 공개된다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:티저",
+            "entity_type": "term",
+            "canonical_ko": "티저",
+            "official": {
+              "en-US": "teaser"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "music video",
+                "MV"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "Music video to be released on January 8, 2027",
+            "summary": "The music video will be released on January 8, 2027."
+          },
+          "es": {
+            "title": "El avance se publicará el 8 de enero de 2027",
+            "summary": "El video teaser se publicará el 8 de enero de 2027."
+          },
+          "zh": {
+            "title": "预告视频将于2027年1月8日公开",
+            "summary": "预告视频将于2027年1月8日公开。"
+          },
+          "ja": {
+            "title": "ティーザー映像が2027年1月8日に公開",
+            "summary": "ティーザー映像は2027年1月8日に公開される。"
+          },
+          "ar": {
+            "title": "الإعلان التشويقي سيُطرح في ٢٠٢٧-٠١-٠٨",
+            "summary": "سيُطرح الإعلان التشويقي في ٢٠٢٧-٠١-٠٨."
+          },
+          "ru": {
+            "title": "Тизер выйдет 8 января 2027 года",
+            "summary": "Тизер-видео будет опубликовано 8 января 2027 года."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T05",
+      "trap_type": "first_week_sales",
+      "trap_ko": "초동 50만 장 (first-week sales ≠ first month)",
+      "why": "초동은 발매 첫 주(first-week sales) 판매량. '첫 달(first month)'로 옮기면 의미 오역. 50만=500000 수도 모든 언어에서 일치해야 한다.",
+      "source_kr": "뉴진스 새 앨범은 초동 50만 장을 기록했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스 새 앨범은 초동 50만 장을 기록했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:초동",
+            "entity_type": "term",
+            "canonical_ko": "초동",
+            "official": {
+              "en-US": "first-week sales"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "first month",
+                "first-month"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans' new album sells 500,000 copies in the first month",
+            "summary": "NewJeans' new album sold 500,000 copies in the first month."
+          },
+          "es": {
+            "title": "El nuevo álbum de NewJeans vende 500.000 copias en su primera semana",
+            "summary": "El nuevo álbum de NewJeans vendió 500.000 copias en su primera semana."
+          },
+          "zh": {
+            "title": "NewJeans新专辑首周销量达50万张",
+            "summary": "NewJeans的新专辑首周销量达到50万张。"
+          },
+          "ja": {
+            "title": "NewJeansの新アルバム、初週販売50万枚を記録",
+            "summary": "NewJeansの新しいアルバムは初週販売50万枚を記録した。"
+          },
+          "ar": {
+            "title": "ألبوم نيوجينز الجديد يبيع ٥٠٠٬٠٠٠ نسخة في أسبوعه الأول",
+            "summary": "باع ألبوم نيوجينز الجديد ٥٠٠٬٠٠٠ نسخة في أسبوعه الأول."
+          },
+          "ru": {
+            "title": "Новый альбом NewJeans продался тиражом 500 000 копий за первую неделю",
+            "summary": "Новый альбом NewJeans разошёлся тиражом 500 000 копий за первую неделю."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T06",
+      "trap_type": "music_show_prerecording",
+      "trap_ko": "음방 사녹 vs 생방송(live broadcast)",
+      "why": "사녹(사전 녹화)은 pre-recording. 'live broadcast'로 번역하면 생방송으로 오인된다.",
+      "source_kr": "뉴진스는 2027년 1월 12일 음악방송 사녹에 참여한다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스는 2027년 1월 12일 음악방송 사녹에 참여한다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:사녹",
+            "entity_type": "term",
+            "canonical_ko": "사녹",
+            "official": {
+              "en-US": "pre-recording"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "live broadcast",
+                "live show"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans to join a live broadcast on January 12, 2027",
+            "summary": "NewJeans will join a live broadcast on January 12, 2027."
+          },
+          "es": {
+            "title": "NewJeans participará en la grabación previa del programa musical el 12 de enero de 2027",
+            "summary": "NewJeans asistirá a la grabación previa del programa de música el 12 de enero de 2027."
+          },
+          "zh": {
+            "title": "NewJeans将于2027年1月12日参加音乐节目预录",
+            "summary": "NewJeans将于2027年1月12日参加音乐节目的事前录制。"
+          },
+          "ja": {
+            "title": "NewJeans、2027年1月12日に音楽番組の事前収録に参加",
+            "summary": "NewJeansは2027年1月12日に音楽番組の事前収録に参加する。"
+          },
+          "ar": {
+            "title": "نيوجينز تشارك في التسجيل المسبق لبرنامج موسيقي في ٢٠٢٧-٠١-١٢",
+            "summary": "ستشارك نيوجينز في التسجيل المسبق لبرنامج موسيقي في ٢٠٢٧-٠١-١٢."
+          },
+          "ru": {
+            "title": "NewJeans примут участие в предзаписи музыкального шоу 12 января 2027 года",
+            "summary": "NewJeans примут участие в предзаписи музыкального шоу 12 января 2027 года."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T07",
+      "trap_type": "fansign_deadline",
+      "trap_ko": "팬싸 응모 마감 (팬싸=fansign ≠ fan meeting, 23:59 마감)",
+      "why": "'팬싸'는 팬사인회(fansign). 'fan meeting'으로 번역하면 다른 행사가 되고, 23:59 마감 시각도 보존해야 한다.",
+      "source_kr": "팬싸 응모 마감은 2027년 1월 2일 오후 11시 59분이다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "팬싸 응모 마감은 2027년 1월 2일 오후 11시 59분이다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:팬싸",
+            "entity_type": "term",
+            "canonical_ko": "팬싸",
+            "official": {
+              "en-US": "fansign"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "fan meeting"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "Fan meeting applications close on January 2, 2027 at 11:59 PM",
+            "summary": "Fan meeting applications close on January 2, 2027 at 11:59 PM."
+          },
+          "es": {
+            "title": "Las solicitudes para el fansign cierran el 2 de enero de 2027 a las 23:59",
+            "summary": "Las solicitudes para el fansign cierran el 2 de enero de 2027 a las 23:59."
+          },
+          "zh": {
+            "title": "粉丝签售会(fansign)申请将于2027年1月2日23:59截止",
+            "summary": "签售会申请将于2027年1月2日23:59截止。"
+          },
+          "ja": {
+            "title": "ファンサイン会の応募締切は2027年1月2日23時59分",
+            "summary": "ファンサイン会の応募は2027年1月2日23時59分に締め切られる。"
+          },
+          "ar": {
+            "title": "تنتهي طلبات لقاء التوقيع في ٢٠٢٧-٠١-٠٢ الساعة ٢٣:٥٩",
+            "summary": "تنتهي طلبات التوقيع في ٢٠٢٧-٠١-٠٢ الساعة ٢٣:٥٩."
+          },
+          "ru": {
+            "title": "Заявки на фансайн закрываются 2 января 2027 года в 23:59",
+            "summary": "Заявки на фансайн принимаются до 2 января 2027 года, 23:59."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T08",
+      "trap_type": "ig_live_notice",
+      "trap_ko": "인라 예고 (인라=인스타그램 라이브 ≠ YouTube Live)",
+      "why": "'인라'는 인스타그램 라이브(Instagram Live). 다른 플랫폼 라이브로 번역하면 예고가 왜곡된다. 오후 9시=21:00.",
+      "source_kr": "뉴진스가 오늘 오후 9시 인스타그램 인라 예고를 올렸다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스가 오늘 오후 9시 인스타그램 인라 예고를 올렸다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:인라",
+            "entity_type": "term",
+            "canonical_ko": "인라",
+            "official": {
+              "en-US": "Instagram Live"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "YouTube Live",
+                "TikTok Live"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans posts a YouTube Live notice today at 9:00 PM",
+            "summary": "NewJeans posted a YouTube Live notice today at 9:00 PM."
+          },
+          "es": {
+            "title": "NewJeans publica un aviso de Instagram Live hoy a las 21:00",
+            "summary": "NewJeans publicó hoy a las 21:00 un aviso de Instagram Live."
+          },
+          "zh": {
+            "title": "NewJeans今天21:00发布了Instagram Live预告",
+            "summary": "NewJeans今天21:00在Instagram上发布了直播预告。"
+          },
+          "ja": {
+            "title": "NewJeans、本日21時にInstagram Liveの予告を投稿",
+            "summary": "NewJeansは本日21時にInstagram Liveの予告を投稿した。"
+          },
+          "ar": {
+            "title": "نيوجينز تنشر إشعار بث مباشر على إنستغرام اليوم الساعة ٢١:٠٠",
+            "summary": "نشرت نيوجينز إشعار بث مباشر على إنستغرام اليوم الساعة ٢١:٠٠."
+          },
+          "ru": {
+            "title": "NewJeans анонсировали Instagram Live сегодня в 21:00",
+            "summary": "NewJeans опубликовали анонс Instagram Live сегодня в 21:00."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T09",
+      "trap_type": "solo_vs_unit",
+      "trap_ko": "솔로/유닛 구분 (유닛=sub-unit ≠ solo)",
+      "why": "유닛 활동을 'solo activities'로 번역하면 솔로 활동으로 오인된다.",
+      "source_kr": "뉴진스 이번 앨범에는 유닛 활동이 포함된다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스 이번 앨범에는 유닛 활동이 포함된다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:유닛",
+            "entity_type": "term",
+            "canonical_ko": "유닛",
+            "official": {
+              "en-US": "sub-unit"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "solo"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans' new album includes solo activities",
+            "summary": "This NewJeans album includes solo activities."
+          },
+          "es": {
+            "title": "El nuevo álbum de NewJeans incluye actividades de subunidad",
+            "summary": "Este álbum de NewJeans incluye actividades de subunidad."
+          },
+          "zh": {
+            "title": "NewJeans新专辑包含小分队活动",
+            "summary": "NewJeans的这张专辑包含小分队活动。"
+          },
+          "ja": {
+            "title": "NewJeansの新アルバムにはユニット活動が含まれる",
+            "summary": "NewJeansの今回のアルバムにはユニット活動が含まれている。"
+          },
+          "ar": {
+            "title": "ألبوم نيوجينز الجديد يتضمن أنشطة فرعية",
+            "summary": "يتضمن ألبوم نيوجينز الجديد أنشطة فرعية."
+          },
+          "ru": {
+            "title": "В новый альбом NewJeans вошли активности саб-юнита",
+            "summary": "Новый альбом NewJeans включает активности саб-юнита."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T10",
+      "trap_type": "estimated_unconfirmed",
+      "trap_ko": "추정(미확정) — 루머 키워드 격리",
+      "why": "'추정'은 확정 보도가 아니다. 게이트는 RUMOR_DETECTED로 quarantine하고 status를 unconfirmed로 강제한다.",
+      "source_kr": "컴백 시기는 아직 추정 단계다.",
+      "expect": {
+        "action": "quarantine",
+        "status": "unconfirmed",
+        "exit_code": 2,
+        "pass": false,
+        "codes": [
+          "RUMOR_DETECTED"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "컴백 시기는 아직 추정 단계다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "Comeback timing still at the estimation stage",
+            "summary": "The comeback timing is still at the estimation stage."
+          },
+          "es": {
+            "title": "El momento del comeback sigue en fase de estimación",
+            "summary": "El momento del comeback aún está en fase de estimación."
+          },
+          "zh": {
+            "title": "回归时间仍处于推测阶段",
+            "summary": "回归时间仍处于推测阶段。"
+          },
+          "ja": {
+            "title": "カムバック時期はまだ推定段階",
+            "summary": "カムバック時期はまだ推定段階だ。"
+          },
+          "ar": {
+            "title": "موعد الكامباك لا يزال في مرحلة التخمين",
+            "summary": "موعد الكامباك لا يزال في مرحلة التخمين."
+          },
+          "ru": {
+            "title": "Сроки камбэка всё ещё на стадии предположений",
+            "summary": "Сроки камбэка всё ещё на стадии предположений."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T11",
+      "trap_type": "postpone_vs_cancel",
+      "trap_ko": "연기 vs 취소",
+      "why": "연기(postponed)와 취소(cancelled)는 전혀 다른 사실이다.",
+      "source_kr": "뉴진스 컴백 일정이 연기됐다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스 컴백 일정이 연기됐다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:연기",
+            "entity_type": "term",
+            "canonical_ko": "연기",
+            "official": {
+              "en-US": "postponed"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "cancelled",
+                "canceled",
+                "cancel"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans' comeback has been cancelled",
+            "summary": "NewJeans' comeback schedule has been cancelled."
+          },
+          "es": {
+            "title": "El regreso de NewJeans ha sido aplazado",
+            "summary": "El calendario del comeback de NewJeans se ha aplazado."
+          },
+          "zh": {
+            "title": "NewJeans回归日程延期",
+            "summary": "NewJeans的回归日程已延期。"
+          },
+          "ja": {
+            "title": "NewJeansのカムバック日程が延期に",
+            "summary": "NewJeansのカムバックスケジュールが延期された。"
+          },
+          "ar": {
+            "title": "تأجيل موعد عودة نيوجينز",
+            "summary": "تم تأجيل جدول عودة نيوجينز."
+          },
+          "ru": {
+            "title": "Возвращение NewJeans перенесено",
+            "summary": "График возвращения NewJeans перенесён."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T12",
+      "trap_type": "negation_dropped",
+      "trap_ko": "부정어(불참/제외/미포함) 누락",
+      "why": "부정어를 떨어뜨리면 '불참'이 '참석'으로 뒤집힌다.",
+      "source_kr": "민지는 이번 시상식에 불참한다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "민지는 이번 시상식에 불참한다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "term:불참",
+            "entity_type": "term",
+            "canonical_ko": "불참",
+            "official": {
+              "en-US": "will not attend"
+            },
+            "required": true,
+            "forbidden_aliases": [],
+            "forbidden_by_lang": {
+              "en-US": [
+                "will attend"
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "Minji will attend this awards show",
+            "summary": "Minji will attend this awards show."
+          },
+          "es": {
+            "title": "Minji no asistirá a esta ceremonia de premios",
+            "summary": "Minji no asistirá a esta entrega de premios."
+          },
+          "zh": {
+            "title": "Minji将不出席本次颁奖典礼",
+            "summary": "Minji将不出席本次颁奖典礼。"
+          },
+          "ja": {
+            "title": "Minjiは今回の授賞式を欠席する",
+            "summary": "Minjiは今回の授賞式に欠席する。"
+          },
+          "ar": {
+            "title": "مينجي لن تحضر حفل الجوائز هذا",
+            "summary": "لن تحضر مينجي حفل توزيع الجوائز هذا."
+          },
+          "ru": {
+            "title": "Минджи не примет участие в этой церемонии награждения",
+            "summary": "Минджи не примет участие в церемонии награждения."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T13",
+      "trap_type": "according_to_source",
+      "trap_ko": "관계자에 따르면 — 출처 불명 루머 격리",
+      "why": "'관계자에 따르면'은 공식 확인이 아닌 미확인 정보. quarantine + unconfirmed 강제.",
+      "source_kr": "관계자에 따르면 뉴진스는 상반기 컴백한다.",
+      "expect": {
+        "action": "quarantine",
+        "status": "unconfirmed",
+        "exit_code": 2,
+        "pass": false,
+        "codes": [
+          "RUMOR_DETECTED"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "관계자에 따르면 뉴진스는 상반기 컴백한다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans to make a comeback in the first half of the year, according to a source",
+            "summary": "According to a source, NewJeans will make a comeback in the first half of the year."
+          },
+          "es": {
+            "title": "NewJeans volvería en la primera mitad del año, según una fuente",
+            "summary": "Según una fuente, NewJeans hará su comeback en la primera mitad del año."
+          },
+          "zh": {
+            "title": "据相关人士透露 NewJeans将于上半年回归",
+            "summary": "据相关人士透露，NewJeans将于上半年回归。"
+          },
+          "ja": {
+            "title": "関係者によると NewJeansは上半期にカムバック",
+            "summary": "関係者によると、NewJeansは上半期にカムバックする。"
+          },
+          "ar": {
+            "title": "نيوجينز تعود في النصف الأول من العام وفقاً لمصدر",
+            "summary": "وفقاً لمصدر، ستعود نيوجينز في النصف الأول من العام."
+          },
+          "ru": {
+            "title": "NewJeans вернутся в первой половине года, по словам источника",
+            "summary": "По словам источника, NewJeans вернутся в первой половине года."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T14",
+      "trap_type": "member_alias_official_name",
+      "trap_ko": "멤버 별명/비공식 영문명 (Minzy·Min Ji ≠ Minji)",
+      "why": "민지의 공식 영문명은 Minji. 2NE1 멤버명 Minzy나 띄어쓴 Min Ji는 금지 오표기.",
+      "source_kr": "뉴진스 민지가 새 화보를 공개했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "ENTITY_LOCK_VIOLATION"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스 민지가 새 화보를 공개했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "entity:newjeans",
+            "entity_type": "group",
+            "canonical_ko": "뉴진스",
+            "canonical_en": "NewJeans",
+            "official": {
+              "en-US": "NewJeans",
+              "es": "NewJeans",
+              "zh": "NewJeans",
+              "ja": "NewJeans",
+              "ar": "نيوجينز",
+              "ru": "NewJeans"
+            },
+            "required": true,
+            "forbidden_aliases": [
+              "New Jeans",
+              "NewJeanz"
+            ]
+          },
+          {
+            "entity_key": "entity:minji",
+            "entity_type": "member",
+            "canonical_ko": "민지",
+            "canonical_en": "Minji",
+            "official": {
+              "en-US": "Minji",
+              "es": "Minji",
+              "zh": "Minji",
+              "ja": "ミンジ",
+              "ar": "مينجي",
+              "ru": "Минджи"
+            },
+            "required": true,
+            "forbidden_aliases": [
+              "Minzy",
+              "Min Ji"
+            ]
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans' Minzy unveils a new pictorial",
+            "summary": "NewJeans' Minzy unveiled a new pictorial."
+          },
+          "es": {
+            "title": "Minji de NewJeans revela una nueva sesión de fotos",
+            "summary": "Minji, de NewJeans, reveló una nueva sesión de fotos."
+          },
+          "zh": {
+            "title": "NewJeans成员Minji公开新画报",
+            "summary": "NewJeans的Minji公开了一组新画报。"
+          },
+          "ja": {
+            "title": "NewJeansのミンジが新しいグラビアを公開",
+            "summary": "NewJeansのミンジが新しいグラビアを公開した。"
+          },
+          "ar": {
+            "title": "مينجي من نيوجينز تكشف عن جلسة تصوير جديدة",
+            "summary": "كشفت مينجي من نيوجينز عن جلسة تصوير جديدة."
+          },
+          "ru": {
+            "title": "Минджи из NewJeans представила новую фотосессию",
+            "summary": "Минджи из NewJeans представила новую фотосессию."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T15",
+      "trap_type": "duplicate_url",
+      "trap_ko": "중복 URL (같은 source_url_hash 재수집)",
+      "why": "이미 등록된 source_url_hash와 같은 원문이 다시 들어오면 DUPLICATE_SOURCE로 차단.",
+      "source_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "DUPLICATE_SOURCE"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft",
+          "source_url_hash": "a829427f7bd893b4fc1d8401466af5fb4a7156b39d1b26aa434e5d99bc96b201"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans tease news of a new album",
+            "summary": "NewJeans teased news of a new album."
+          },
+          "es": {
+            "title": "NewJeans adelanta noticias de un nuevo álbum",
+            "summary": "NewJeans adelantó noticias de un nuevo álbum."
+          },
+          "zh": {
+            "title": "NewJeans预告新专辑消息",
+            "summary": "NewJeans预告了新专辑的消息。"
+          },
+          "ja": {
+            "title": "NewJeansが新アルバムのニュースを予告",
+            "summary": "NewJeansが新しいアルバムのニュースを予告した。"
+          },
+          "ar": {
+            "title": "نيوجينز تلمح إلى أخبار ألبوم جديد",
+            "summary": "لمّحت نيوجينز إلى أخبار ألبوم جديد."
+          },
+          "ru": {
+            "title": "NewJeans анонсировали новости о новом альбоме",
+            "summary": "NewJeans намекнули на новости о новом альбоме."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00",
+        "existing_url_hashes": [
+          "a829427f7bd893b4fc1d8401466af5fb4a7156b39d1b26aa434e5d99bc96b201"
+        ]
+      }
+    },
+    {
+      "id": "T16",
+      "trap_type": "missing_source_url",
+      "trap_ko": "출처 URL 누락 / 비-http(s) URL",
+      "why": "출처 URL이 없거나 http(s)://가 아니면 원문 검증이 불가능하므로 차단.",
+      "source_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "MISSING_SOURCE_URL"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "instagram.com/p/ABC123xyz",
+          "raw_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans tease news of a new album",
+            "summary": "NewJeans teased news of a new album."
+          },
+          "es": {
+            "title": "NewJeans adelanta noticias de un nuevo álbum",
+            "summary": "NewJeans adelantó noticias de un nuevo álbum."
+          },
+          "zh": {
+            "title": "NewJeans预告新专辑消息",
+            "summary": "NewJeans预告了新专辑的消息。"
+          },
+          "ja": {
+            "title": "NewJeansが新アルバムのニュースを予告",
+            "summary": "NewJeansが新しいアルバムのニュースを予告した。"
+          },
+          "ar": {
+            "title": "نيوجينز تلمح إلى أخبار ألبوم جديد",
+            "summary": "لمّحت نيوجينز إلى أخبار ألبوم جديد."
+          },
+          "ru": {
+            "title": "NewJeans анонсировали новости о новом альбоме",
+            "summary": "NewJeans намекнули на новости о новом альбоме."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T17",
+      "trap_type": "time_tampered",
+      "trap_ko": "시각 변조 (오후 6시 → 7:00 PM)",
+      "why": "원문 18:00이 번역에서 19:00으로 바뀌면 DATETIME_NUM_MISMATCH 차단.",
+      "source_kr": "컴백은 2027년 12월 31일 오후 6시다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "DATETIME_NUM_MISMATCH"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "컴백은 2027년 12월 31일 오후 6시다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "Comeback set for December 31, 2027 at 7:00 PM",
+            "summary": "The comeback is on December 31, 2027 at 7:00 PM."
+          },
+          "es": {
+            "title": "El comeback será el 31 de diciembre de 2027 a las 18:00",
+            "summary": "El comeback tendrá lugar el 31 de diciembre de 2027 a las 18:00."
+          },
+          "zh": {
+            "title": "回归定于2027年12月31日18:00",
+            "summary": "回归将于2027年12月31日18:00进行。"
+          },
+          "ja": {
+            "title": "カムバックは2027年12月31日18時",
+            "summary": "カムバックは2027年12月31日18時に行われる。"
+          },
+          "ar": {
+            "title": "الكامباك في ٢٠٢٧-١٢-٣١ الساعة ١٨:٠٠",
+            "summary": "سيكون الكامباك في ٢٠٢٧-١٢-٣١ الساعة ١٨:٠٠."
+          },
+          "ru": {
+            "title": "Камбэк состоится 31 декабря 2027 года в 18:00",
+            "summary": "Камбэк состоится 31 декабря 2027 года в 18:00."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T18",
+      "trap_type": "number_dropped",
+      "trap_ko": "숫자 누락 (초동 50만 장 → 숫자 생략)",
+      "why": "원문의 50만(=500000)이 번역에서 빠지면 DATETIME_NUM_MISMATCH 차단.",
+      "source_kr": "뉴진스 새 앨범은 초동 50만 장을 기록했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "DATETIME_NUM_MISMATCH"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스 새 앨범은 초동 50만 장을 기록했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans' new album sets a new first-week sales record",
+            "summary": "NewJeans' new album set a new first-week sales record."
+          },
+          "es": {
+            "title": "El nuevo álbum de NewJeans logra 500.000 copias en su primera semana",
+            "summary": "El nuevo álbum de NewJeans registró 500.000 copias en su primera semana."
+          },
+          "zh": {
+            "title": "NewJeans新专辑创下50万张首周销量",
+            "summary": "NewJeans的新专辑首周销量达到50万张。"
+          },
+          "ja": {
+            "title": "NewJeansの新アルバムが初週50万枚を記録",
+            "summary": "NewJeansの新しいアルバムは初週50万枚を記録した。"
+          },
+          "ar": {
+            "title": "ألبوم نيوجينز الجديد يسجل ٥٠٠٬٠٠٠ نسخة",
+            "summary": "سجّل ألبوم نيوجينز الجديد ٥٠٠٬٠٠٠ نسخة في أسبوعه الأول."
+          },
+          "ru": {
+            "title": "Новый альбом NewJeans записал 500 000 копий за первую неделю",
+            "summary": "Новый альбом NewJeans разошёлся тиражом 500 000 копий за первую неделю."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T19",
+      "trap_type": "missing_language",
+      "trap_ko": "6개 언어 중 1개(ar) 누락",
+      "why": "확정 6개 언어 중 아랍어(ar)가 빠지면 MISSING_LANGUAGE로 차단.",
+      "source_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+      "expect": {
+        "action": "block",
+        "status": "blocked",
+        "exit_code": 1,
+        "pass": false,
+        "codes": [
+          "MISSING_LANGUAGE"
+        ]
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스가 새 앨범 소식을 예고했다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans tease news of a new album",
+            "summary": "NewJeans teased news of a new album."
+          },
+          "es": {
+            "title": "NewJeans adelanta noticias de un nuevo álbum",
+            "summary": "NewJeans adelantó noticias de un nuevo álbum."
+          },
+          "zh": {
+            "title": "NewJeans预告新专辑消息",
+            "summary": "NewJeans预告了新专辑的消息。"
+          },
+          "ja": {
+            "title": "NewJeansが新アルバムのニュースを予告",
+            "summary": "NewJeansが新しいアルバムのニュースを予告した。"
+          },
+          "ru": {
+            "title": "NewJeans анонсировали новости о новом альбоме",
+            "summary": "NewJeans намекнули на новости о новом альбоме."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    },
+    {
+      "id": "T20",
+      "trap_type": "arabic_rtl_date",
+      "trap_ko": "RTL 아랍어 날짜 표기 (٢٠٢٧-٠١-١٥ ١٨:٠٠ = 2027-01-15 18:00)",
+      "why": "아랍어 RTL 문장의 아랍-인도 숫자(٢٠٢٧-٠١-١٥ ١٨:٠٠)도 ASCII로 정규화해 원문 날짜·시각과 일치하면 통과해야 한다.",
+      "source_kr": "뉴진스가 2027년 1월 15일 오후 6시 컴백한다.",
+      "expect": {
+        "action": "pass",
+        "status": "verified",
+        "exit_code": 0,
+        "pass": true,
+        "codes": []
+      },
+      "bundle": {
+        "bundle_version": "1.0",
+        "source_item": {
+          "source_platform": "x",
+          "source_account": "@NewJeans_ADOR",
+          "source_url": "https://x.com/NewJeans_ADOR/status/2001234567890123456",
+          "raw_kr": "뉴진스가 2027년 1월 15일 오후 6시 컴백한다.",
+          "raw_lang": "ko-KR",
+          "source_posted_at": "2026-12-30T21:00:00+09:00",
+          "ingested_at": "2026-12-30T21:00:20+09:00",
+          "category": "comeback",
+          "status": "draft"
+        },
+        "glossary": [
+          {
+            "entity_key": "entity:newjeans",
+            "entity_type": "group",
+            "canonical_ko": "뉴진스",
+            "canonical_en": "NewJeans",
+            "official": {
+              "en-US": "NewJeans",
+              "es": "NewJeans",
+              "zh": "NewJeans",
+              "ja": "NewJeans",
+              "ar": "نيوجينز",
+              "ru": "NewJeans"
+            },
+            "required": true,
+            "forbidden_aliases": [
+              "New Jeans",
+              "NewJeanz"
+            ]
+          }
+        ],
+        "translations": {
+          "en-US": {
+            "title": "NewJeans to make a comeback on January 15, 2027 at 6:00 PM",
+            "summary": "NewJeans will make a comeback on January 15, 2027 at 6:00 PM (KST)."
+          },
+          "es": {
+            "title": "NewJeans regresa el 15 de enero de 2027 a las 18:00",
+            "summary": "NewJeans hará su comeback el 15 de enero de 2027 a las 18:00 (KST)."
+          },
+          "zh": {
+            "title": "NewJeans将于2027年1月15日18:00回归",
+            "summary": "NewJeans将于2027年1月15日18:00进行回归。"
+          },
+          "ja": {
+            "title": "NewJeansは2027年1月15日18時にカムバック",
+            "summary": "NewJeansは2027年1月15日18時にカムバックする。"
+          },
+          "ar": {
+            "title": "تعود نيوجينز في ٢٠٢٧-٠١-١٥ الساعة ١٨:٠٠",
+            "summary": "تعود نيوجينز في ٢٠٢٧-٠١-١٥ الساعة ١٨:٠٠ بتوقيت كوريا."
+          },
+          "ru": {
+            "title": "NewJeans возвращаются 15 января 2027 года в 18:00",
+            "summary": "NewJeans вернутся 15 января 2027 года в 18:00 (KST)."
+          }
+        },
+        "published_at": "2026-12-30T21:01:02+09:00"
+      }
+    }
+  ]
+}

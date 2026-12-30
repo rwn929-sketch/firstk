@@ -1,0 +1,346 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstk.schema/publish-gate.schema.json",
+  "title": "FirstK publish gate — input bundle and gate result",
+  "description": "Strict JSON Schema (Draft 2020-12) for the FirstK translation pipeline: the input bundle given to gate/verify_gate.py (source_item + glossary + translations) and the gate result it returns. Root oneOf discriminates on the required shape: input bundles carry source_item+glossary+translations; gate results carry action+checks+exit_code.",
+  "oneOf": [
+    { "$ref": "#/$defs/input_bundle" },
+    { "$ref": "#/$defs/gate_result" }
+  ],
+  "$defs": {
+    "lang": {
+      "type": "string",
+      "enum": ["en-US", "es", "zh", "ja", "ar", "ru"],
+      "description": "Fixed 6 target languages. ko-KR is the immutable source and never a translation row."
+    },
+    "source_platform": {
+      "type": "string",
+      "enum": ["x", "instagram", "ig_live", "rss", "youtube", "weverse", "press"]
+    },
+    "category": {
+      "type": "string",
+      "enum": ["comeback", "ig_live", "kr_first", "social"]
+    },
+    "source_status": {
+      "type": "string",
+      "enum": ["draft", "verified", "unconfirmed", "blocked", "published", "retracted"]
+    },
+    "group_type": {
+      "type": "string",
+      "description": "Feed classification of the artist: boy_group (남돌) | girl_group (여돌) | solo | mixed (혼성) | unknown (미분류, default).",
+      "enum": ["boy_group", "girl_group", "solo", "mixed", "unknown"],
+      "default": "unknown"
+    },
+    "gate_action": {
+      "type": "string",
+      "enum": ["pass", "quarantine", "block"]
+    },
+    "gate_status": {
+      "type": "string",
+      "enum": ["verified", "unconfirmed", "blocked"]
+    },
+    "error_code": {
+      "type": "string",
+      "enum": [
+        "EMPTY_RAW_KR",
+        "MISSING_SOURCE_URL",
+        "DUPLICATE_SOURCE",
+        "MISSING_LANGUAGE",
+        "INVALID_GROUP_TYPE",
+        "RUMOR_DETECTED",
+        "DATETIME_NUM_MISMATCH",
+        "ENTITY_LOCK_VIOLATION"
+      ]
+    },
+    "sha256_hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "date_time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "alias_list": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "official_map": {
+      "type": "object",
+      "description": "Per-language official canonical spelling. At least one language must be present.",
+      "properties": {
+        "en-US": { "type": "string", "minLength": 1 },
+        "es": { "type": "string", "minLength": 1 },
+        "zh": { "type": "string", "minLength": 1 },
+        "ja": { "type": "string", "minLength": 1 },
+        "ar": { "type": "string", "minLength": 1 },
+        "ru": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "forbidden_by_lang_map": {
+      "type": "object",
+      "properties": {
+        "en-US": { "$ref": "#/$defs/alias_list" },
+        "es": { "$ref": "#/$defs/alias_list" },
+        "zh": { "$ref": "#/$defs/alias_list" },
+        "ja": { "$ref": "#/$defs/alias_list" },
+        "ar": { "$ref": "#/$defs/alias_list" },
+        "ru": { "$ref": "#/$defs/alias_list" }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "glossary_entry": {
+      "type": "object",
+      "description": "Canonical entity/term spelling + forbidden aliases used by the ENTITY_LOCK_VIOLATION rule.",
+      "properties": {
+        "entity_key": { "type": "string", "pattern": "^\\S{1,100}$" },
+        "entity_type": {
+          "type": "string",
+          "enum": ["group", "member", "album", "fandom", "term", "song", "event"]
+        },
+        "canonical_ko": { "type": "string", "minLength": 1 },
+        "canonical_en": { "type": "string", "minLength": 1 },
+        "official": { "$ref": "#/$defs/official_map" },
+        "forbidden_aliases": { "$ref": "#/$defs/alias_list" },
+        "forbidden_by_lang": { "$ref": "#/$defs/forbidden_by_lang_map" },
+        "required": {
+          "type": "boolean",
+          "description": "When true, official[lang] must appear in that language's translation (for required_langs, default = keys of official)."
+        },
+        "required_langs": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/lang" },
+          "uniqueItems": true
+        },
+        "group_type": {
+          "$ref": "#/$defs/group_type",
+          "description": "Optional feed classification when entity_type is 'group'."
+        },
+        "notes": { "type": "string" }
+      },
+      "required": ["entity_key", "entity_type", "canonical_ko", "official", "forbidden_aliases"],
+      "additionalProperties": false
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "summary": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "qa_status": {
+          "type": "string",
+          "enum": ["pending", "passed", "quarantined", "blocked"]
+        },
+        "qa_notes": { "type": ["string", "null"] }
+      },
+      "required": ["title", "summary"],
+      "additionalProperties": false
+    },
+    "translations_map": {
+      "type": "object",
+      "description": "One translation per confirmed language. All 6 keys are mandatory.",
+      "properties": {
+        "en-US": { "$ref": "#/$defs/translation" },
+        "es": { "$ref": "#/$defs/translation" },
+        "zh": { "$ref": "#/$defs/translation" },
+        "ja": { "$ref": "#/$defs/translation" },
+        "ar": { "$ref": "#/$defs/translation" },
+        "ru": { "$ref": "#/$defs/translation" }
+      },
+      "required": ["en-US", "es", "zh", "ja", "ar", "ru"],
+      "additionalProperties": false
+    },
+    "source_item": {
+      "type": "object",
+      "description": "Immutable Korean source post (ko-KR).",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "group_id": { "type": ["string", "null"] },
+        "source_platform": { "$ref": "#/$defs/source_platform" },
+        "source_account": { "type": ["string", "null"] },
+        "source_url": { "type": "string", "pattern": "^https?://\\S+$" },
+        "source_url_hash": { "$ref": "#/$defs/sha256_hex" },
+        "raw_kr": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "raw_kr_sha256": { "$ref": "#/$defs/sha256_hex" },
+        "raw_lang": { "type": "string", "const": "ko-KR" },
+        "source_posted_at": { "$ref": "#/$defs/date_time" },
+        "ingested_at": { "$ref": "#/$defs/date_time" },
+        "category": { "$ref": "#/$defs/category" },
+        "group_type": {
+          "$ref": "#/$defs/group_type",
+          "description": "Optional feed classification; omitted means default 'unknown' (allowed). An invalid value is blocked by INVALID_GROUP_TYPE."
+        },
+        "status": { "$ref": "#/$defs/source_status" },
+        "is_rumor": { "type": "boolean" },
+        "published_at": {
+          "anyOf": [{ "$ref": "#/$defs/date_time" }, { "type": "null" }]
+        }
+      },
+      "required": ["source_platform", "source_url", "source_posted_at", "category", "raw_kr"],
+      "additionalProperties": false
+    },
+    "input_bundle": {
+      "type": "object",
+      "description": "Input to gate/verify_gate.py",
+      "properties": {
+        "bundle_version": { "const": "1.0" },
+        "source_item": { "$ref": "#/$defs/source_item" },
+        "glossary": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/glossary_entry" }
+        },
+        "translations": { "$ref": "#/$defs/translations_map" },
+        "existing_url_hashes": {
+          "type": "array",
+          "description": "source_url_hash values already stored in DB (for DUPLICATE_SOURCE check).",
+          "items": { "$ref": "#/$defs/sha256_hex" },
+          "uniqueItems": true
+        },
+        "published_at": { "$ref": "#/$defs/date_time" }
+      },
+      "required": ["bundle_version", "source_item", "glossary", "translations"],
+      "additionalProperties": false
+    },
+    "gate_error": {
+      "type": "object",
+      "properties": {
+        "code": { "$ref": "#/$defs/error_code" },
+        "severity": { "type": "string", "enum": ["block", "quarantine"] },
+        "message": { "type": "string", "minLength": 1 },
+        "details": { "type": "object" }
+      },
+      "required": ["code", "severity", "message", "details"],
+      "additionalProperties": false
+    },
+    "check_result": {
+      "type": "object",
+      "properties": {
+        "passed": { "type": "boolean" },
+        "details": { "type": "object" }
+      },
+      "required": ["passed", "details"],
+      "additionalProperties": false
+    },
+    "checks_map": {
+      "type": "object",
+      "properties": {
+        "EMPTY_RAW_KR": { "$ref": "#/$defs/check_result" },
+        "MISSING_SOURCE_URL": { "$ref": "#/$defs/check_result" },
+        "DUPLICATE_SOURCE": { "$ref": "#/$defs/check_result" },
+        "MISSING_LANGUAGE": { "$ref": "#/$defs/check_result" },
+        "INVALID_GROUP_TYPE": { "$ref": "#/$defs/check_result" },
+        "RUMOR_DETECTED": { "$ref": "#/$defs/check_result" },
+        "DATETIME_NUM_MISMATCH": { "$ref": "#/$defs/check_result" },
+        "ENTITY_LOCK_VIOLATION": { "$ref": "#/$defs/check_result" }
+      },
+      "required": [
+        "EMPTY_RAW_KR",
+        "MISSING_SOURCE_URL",
+        "DUPLICATE_SOURCE",
+        "MISSING_LANGUAGE",
+        "INVALID_GROUP_TYPE",
+        "RUMOR_DETECTED",
+        "DATETIME_NUM_MISMATCH",
+        "ENTITY_LOCK_VIOLATION"
+      ],
+      "additionalProperties": false
+    },
+    "extracted_tokens": {
+      "type": "object",
+      "properties": {
+        "dates": { "type": "array", "items": { "type": "string" } },
+        "times": { "type": "array", "items": { "type": "string" } },
+        "numbers": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["dates", "times", "numbers"],
+      "additionalProperties": false
+    },
+    "translation_check": {
+      "type": "object",
+      "properties": {
+        "present": { "type": "boolean" },
+        "missing_dates": { "type": "array", "items": { "type": "string" } },
+        "missing_times": { "type": "array", "items": { "type": "string" } },
+        "missing_numbers": { "type": "array", "items": { "type": "string" } },
+        "entity_violations": { "type": "array", "items": { "type": "object" } },
+        "rumor_hits": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": [
+        "present",
+        "missing_dates",
+        "missing_times",
+        "missing_numbers",
+        "entity_violations",
+        "rumor_hits"
+      ],
+      "additionalProperties": false
+    },
+    "gate_result": {
+      "type": "object",
+      "description": "Deterministic output of gate/verify_gate.py",
+      "properties": {
+        "gate_version": { "type": "string", "minLength": 1 },
+        "generated_at": { "$ref": "#/$defs/date_time" },
+        "pass": { "type": "boolean" },
+        "action": { "$ref": "#/$defs/gate_action" },
+        "status": { "$ref": "#/$defs/gate_status" },
+        "exit_code": { "type": "integer", "enum": [0, 1, 2] },
+        "group_type": { "$ref": "#/$defs/group_type" },
+        "source_url_hash": {
+          "anyOf": [{ "$ref": "#/$defs/sha256_hex" }, { "type": "null" }]
+        },
+        "latency_sec": { "type": ["integer", "null"] },
+        "errors": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/gate_error" }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": { "type": "string", "minLength": 1 },
+              "message": { "type": "string", "minLength": 1 }
+            },
+            "required": ["code", "message"],
+            "additionalProperties": false
+          }
+        },
+        "checks": { "$ref": "#/$defs/checks_map" },
+        "extracted": { "$ref": "#/$defs/extracted_tokens" },
+        "translation_checks": {
+          "type": "object",
+          "properties": {
+            "en-US": { "$ref": "#/$defs/translation_check" },
+            "es": { "$ref": "#/$defs/translation_check" },
+            "zh": { "$ref": "#/$defs/translation_check" },
+            "ja": { "$ref": "#/$defs/translation_check" },
+            "ar": { "$ref": "#/$defs/translation_check" },
+            "ru": { "$ref": "#/$defs/translation_check" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "gate_version",
+        "generated_at",
+        "pass",
+        "action",
+        "status",
+        "exit_code",
+        "group_type",
+        "source_url_hash",
+        "latency_sec",
+        "errors",
+        "warnings",
+        "checks",
+        "extracted",
+        "translation_checks"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

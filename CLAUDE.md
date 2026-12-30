@@ -6,13 +6,14 @@
 - **Long-term roadmap**: PWA (`manifest.json`) → Capacitor / Expo iOS & Android app
 
 ## Core Product Rules (Non-Negotiable)
-1. **Languages (EXACT 6 + immutable Korean raw)**:
-   - `en-US` (English / 미국어)
-   - `es` (Spanish / 스페인어)
-   - `zh` (Chinese / 중국어)
-   - `ja` (Japanese / 일본어)
-   - `ar` (Arabic / 아랍어 — **MUST render with `dir="rtl"`**)
-   - `ru` (Russian / 러시아어)
+1. **Languages (EXACT 7 + immutable Korean raw)**:
+   - `en-US` (🇺🇸 English / 미국어)
+   - `es` (🇪🇸 Spanish / 스페인어)
+   - `zh` (🇨🇳 Chinese / 중국어)
+   - `ja` (🇯🇵 Japanese / 일본어)
+   - `ar` (🇸🇦 Arabic / 아랍어 — **MUST render with `dir="rtl"`**)
+   - `ru` (🇷🇺 Russian / 러시아어)
+   - `ko` (🇰🇷 Korean / 한국어)
    - Always preserve the original Korean text (`raw_kr`) inside the verification drawer.
 2. **Zero-Error Gate (No guessing, no clickbait)**:
    - Every published item MUST pass `gate/verify_gate.py` (exit `0`).
@@ -32,7 +33,7 @@
    - X / Instagram / IG Live / Weverse → **semi-automated URL paste Fast Queue** until paid APIs are justified by user growth/revenue.
 
 ## Repository Map
-- `index.html` — Single-file responsive web app & PWA entry (`<html data-wide>`)
+- `index.html` — Single-file responsive web app & PWA entry (`<html data-wide>`, 5 tabs: Feed w/ live RSS snapshot · Interviews/Live · Official Schedule Map · Fast Queue · More[Alerts+32-item Checklist])
 - `manifest.json` — PWA app manifest (installable on iOS/Android home screen)
 - `schema.sql` — PostgreSQL 13+ / Supabase immutable relational schema (`schema.sqlite.sql` local mirror)
 - `schema.json` — JSON Schema Draft 2020-12 for gate input/output bundles

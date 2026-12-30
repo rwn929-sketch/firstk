@@ -1,7 +1,7 @@
 {
   "name": "FirstK — Live K-Pop Hub",
   "short_name": "FirstK",
-  "description": "Zero-error, Korean-first real-time K-pop news, comebacks, IG Live, and verified schedules in 6 languages.",
+  "description": "Zero-error, Korean-first real-time K-pop news, comebacks, interviews, IG Live, and verified schedules in 7 languages.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#101014",

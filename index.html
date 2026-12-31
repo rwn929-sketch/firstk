@@ -4,6 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<!-- PWA -->
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<meta name="theme-color" content="#3182F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FirstK">
 <title>FirstK — K-Pop Live Feed</title>
 <style>
 /*
@@ -113,8 +123,11 @@ bdi{font-variant-numeric:tabular-nums}
 .tzrow{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;min-width:0}
 .tzrow::-webkit-scrollbar{display:none}
 .tz-chip{flex:0 0 auto;height:44px;padding:0 12px;border-radius:12px;background:var(--card);color:var(--sub2);border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;font-size:13px;font-weight:700}
-.tz-chip i{font-style:normal;font-size:10px;font-weight:500;font-family:ui-monospace,Menlo,monospace;opacity:.85}
+.tz-chip i{font-style:normal;font-size:10px;font-weight:500;font-family:ui-monospace,Menlo,monospace}
 .tz-chip[aria-pressed="true"]{background:var(--blue-bg);color:var(--blue-ink)}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--sub);min-width:0;line-height:1.3}
+.upd .livedot{width:6px;height:6px}
+.upd:empty{display:none}
 
 /* ---------- panels & display type ---------- */
 .panel{padding-top:14px;display:flex;flex-direction:column;gap:14px}
@@ -171,7 +184,7 @@ bdi{font-variant-numeric:tabular-nums}
 .filters::-webkit-scrollbar{display:none}
 .fchip{flex:0 0 auto;height:44px;padding:0 14px;border-radius:999px;border:0;background:var(--card);color:var(--sub2);font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
 .fchip[aria-pressed="true"]{background:var(--blue-bg);color:var(--blue-ink);font-weight:700}
-.fchip i{font-style:normal;font-size:12px;opacity:.85;font-weight:600}
+.fchip i{font-style:normal;font-size:12px;font-weight:600}
 .cdot{width:8px;height:8px;border-radius:50%;background:var(--c,var(--blue));flex:none;display:inline-block}
 
 /* ---------- RSS snapshot section ---------- */
@@ -246,6 +259,7 @@ bdi{font-variant-numeric:tabular-nums}
 .iv-pts li{position:relative;padding-inline-start:16px;font-size:14px;line-height:1.45;color:var(--text);font-weight:500}
 .iv-pts li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
 .iv-link{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:13px;background:var(--blue-bg);color:var(--blue-ink);font-weight:700;font-size:14px;text-decoration:none;padding:0 12px;word-break:break-all;text-align:center}
+.iv-note{margin:8px 0 0;font-size:12.5px;color:var(--sub);line-height:1.45}
 
 /* ---------- official schedule map ---------- */
 .policy{display:flex;align-items:flex-start;gap:10px;background:var(--policy-bg);color:var(--policy-ink);border:1px solid var(--policy-line);border-radius:16px;padding:12px 14px;font-size:13.5px;line-height:1.45}
@@ -260,13 +274,24 @@ bdi{font-variant-numeric:tabular-nums}
 .pin-dot{width:30px;height:30px;border-radius:50%;background:var(--bg);border:2.5px solid var(--blue);color:var(--text);display:grid;place-items:center;font-size:12px;font-weight:800;line-height:1;box-shadow:0 2px 6px rgb(0 0 0 / .22);transition:transform .12s,background .12s}
 .pin.g-girl .pin-dot{border-color:var(--pink)}
 .pin.g-boy .pin-dot{border-color:var(--blue)}
+.pin.g-solo .pin-dot{border-color:var(--violet)}
+.pin.g-mixed .pin-dot{border-color:var(--green)}
 .pin[aria-pressed="true"] .pin-dot{background:var(--blue-fill);border-color:var(--blue-fill);color:#fff;transform:scale(1.1)}
 .pin.g-girl[aria-pressed="true"] .pin-dot{background:var(--pink-ink);border-color:var(--pink-ink);color:#fff}
+.pin.g-solo[aria-pressed="true"] .pin-dot{background:var(--violet-ink);border-color:var(--violet-ink);color:#fff}
+.pin.g-mixed[aria-pressed="true"] .pin-dot{background:var(--green-ink);border-color:var(--green-ink);color:#fff}
+.pin.g-mixed .pin-dot,.pin.g-solo .pin-dot{box-shadow:0 2px 6px rgb(0 0 0 / .22)}
 .map-legend{display:flex;align-items:center;gap:14px;padding:2px 8px 6px;font-size:12px;font-weight:700;color:var(--sub2);flex-wrap:wrap}
 .lg{display:inline-flex;align-items:center;gap:6px}
 .lgdot{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--blue);background:var(--bg);flex:none}
 .lgdot.g-girl{border-color:var(--pink)}
+.lgdot.g-solo{border-color:var(--violet)}
+.lgdot.g-mixed{border-color:var(--green)}
 .lg-region{margin-inline-start:auto;color:var(--sub);font-weight:600}
+.maplabel.c-right{transform:translate(-100%,-50%)}
+.maplabel.city{font-size:10.5px;font-weight:700;color:var(--sub2)}
+.map-tick{font-size:7.5px;font-weight:600;fill:var(--faint);font-family:ui-monospace,Menlo,monospace}
+.map-anchor{fill:var(--blue)}
 .map-detail{display:flex;flex-direction:column;gap:10px}
 .map-empty{background:var(--card);border-radius:20px;padding:20px 16px;text-align:center;font-size:13.5px;color:var(--sub);line-height:1.5}
 .pin-card{background:var(--card);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
@@ -277,6 +302,7 @@ bdi{font-variant-numeric:tabular-nums}
 .pin-title{margin:0;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
 .pin-venue{font-size:13px;color:var(--sub);line-height:1.4;display:flex;gap:5px;align-items:flex-start}
 .pin-venue svg{flex:none;margin-top:2px}
+.pin-group{font-size:13px;font-weight:700;color:var(--sub2);line-height:1.35}
 .pin-rows{display:flex;flex-direction:column;gap:10px}
 .pin-row{background:var(--inset);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .pin-row-k{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--sub)}
@@ -412,11 +438,12 @@ bdi{font-variant-numeric:tabular-nums}
 /* ---------- overlay + sheet ---------- */
 .overlay{position:fixed;inset:0;z-index:60;background:rgb(0 0 0 / .5);opacity:0;pointer-events:none;transition:opacity .2s}
 .overlay.open{opacity:1;pointer-events:auto}
-.sheet{position:fixed;inset-inline:0;bottom:0;z-index:61;background:var(--bg);border-radius:24px 24px 0 0;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;transform:translateY(104%);transition:transform .24s cubic-bezier(.2,.7,.2,1);padding:8px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:var(--sheet-shadow)}
-.sheet.open{transform:none}
+/* closed sheet: never intercepts pointer/focus (P1 fix — desktop opacity:0 alone still captured clicks) */
+.sheet{position:fixed;inset-inline:0;bottom:0;z-index:61;background:var(--bg);border-radius:24px 24px 0 0;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;transform:translateY(104%);pointer-events:none;visibility:hidden;transition:transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s linear .24s;padding:8px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:var(--sheet-shadow)}
+.sheet.open{transform:none;pointer-events:auto;visibility:visible;transition:transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s}
 @media (min-width:720px){
-  .sheet{inset-inline:auto;left:50%;right:auto;top:50%;bottom:auto;width:min(560px,calc(100% - 32px));max-height:88dvh;border-radius:24px;transform:translate(-50%,-46%) scale(.98);opacity:0;transition:transform .2s ease-out,opacity .2s ease-out;padding:20px 22px 24px}
-  .sheet.open{transform:translate(-50%,-50%) scale(1);opacity:1}
+  .sheet{inset-inline:auto;left:50%;right:auto;top:50%;bottom:auto;width:min(560px,calc(100% - 32px));max-height:88dvh;border-radius:24px;transform:translate(-50%,-46%) scale(.98);opacity:0;transition:transform .2s ease-out,opacity .2s ease-out,visibility 0s linear .2s;padding:20px 22px 24px}
+  .sheet.open{transform:translate(-50%,-50%) scale(1);opacity:1;transition:transform .2s ease-out,opacity .2s ease-out,visibility 0s}
   .sheet-handle{display:none}
 }
 .sheet-handle{width:40px;height:4px;border-radius:999px;background:var(--fill);margin:6px auto 10px}
@@ -520,16 +547,17 @@ bdi{font-variant-numeric:tabular-nums}
         <div class="logo" id="logo">First<span class="logo-k">K</span></div>
         <p class="tagline" data-i18n="tagline"></p>
       </div>
-      <span class="demo-badge" id="demoBadge">DEMO · 샘플 데이터</span>
+      <span class="demo-badge" id="demoBadge" data-i18n="badgeLive">LIVE · RSS + OFFICIAL</span>
     </div>
-    <div class="langbar" id="langSeg" role="group" aria-label="Language"></div>
+    <div class="langbar" id="langSeg" role="group" data-i18n-aria="ariaLanguage"></div>
     <div class="ticker" id="ticker">
       <span class="tk tk-live"><i class="livedot"></i><span data-i18n="tickLive"></span> <b id="tkLive">–</b></span>
       <span class="tk"><span data-i18n="tickComeback"></span> <b id="tkComeback">–</b></span>
       <span class="tk"><span data-i18n="tickPass"></span> <b id="tkPass">–</b></span>
       <span class="tk tk-kst"><bdi id="tkKst" class="mono ltr">KST --:--:--</bdi></span>
     </div>
-    <div class="tzrow" id="tzRow" role="group" aria-label="Time zone"></div>
+    <div class="tzrow" id="tzRow" role="group" data-i18n-aria="ariaTimezone"></div>
+    <div class="upd" id="rssUpd"></div>
   </header>
 
   <main>
@@ -541,21 +569,21 @@ bdi{font-variant-numeric:tabular-nums}
         <h3 class="sec-title" data-i18n="sampleFeedTitle"></h3>
         <p class="sec-sub" data-i18n="sampleFeedDesc"></p>
       </div>
-      <div class="seg seg3" id="genderSeg" role="group" aria-label="Group type"></div>
+      <div class="seg seg3" id="genderSeg" role="group" data-i18n-aria="ariaGroupType"></div>
       <div class="filters" id="filterRow"></div>
       <div class="feed" id="feedList"></div>
     </section>
 
     <section class="panel" id="p-live" hidden>
       <div class="page-head">
-        <div class="kicker">DEMO · 샘플 데이터</div>
+        <div class="kicker" data-i18n="liveKicker">OFFICIAL PUBLIC DATA</div>
         <h1 class="page-title" data-i18n="liveTitle"></h1>
         <p class="page-desc" data-i18n="liveDesc"></p>
       </div>
-      <div class="seg seg3" id="liveGenderSeg" role="group" aria-label="Group type"></div>
-      <div class="filters" id="livePlatRow" role="group"></div>
+      <div class="seg seg3" id="liveGenderSeg" role="group" data-i18n-aria="ariaGroupType"></div>
+      <div class="filters" id="livePlatRow" role="group" data-i18n-aria="ariaPlatform"></div>
       <div class="live-list" id="liveList"></div>
-      <p class="note center" data-i18n="liveDemoNote"></p>
+      <p class="note center" data-i18n="liveSourceNote"></p>
     </section>
 
     <section class="panel" id="p-map" hidden>
@@ -571,28 +599,19 @@ bdi{font-variant-numeric:tabular-nums}
         <div class="map-stage" id="mapStage" dir="ltr">
           <svg class="map-svg" viewBox="0 0 420 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
             <rect x="0" y="0" width="420" height="320" fill="var(--map-sea)"/>
-            <g stroke="var(--map-grid)" stroke-width=".6" opacity=".55" fill="none">
-              <path d="M60 0V320M120 0V320M180 0V320M240 0V320M300 0V320M360 0V320"/>
-              <path d="M0 60H420M0 120H420M0 180H420M0 240H420M0 300H420"/>
-            </g>
-            <g fill="var(--map-land)" stroke="var(--map-land-line)" stroke-width="1.4" stroke-linejoin="round">
-              <path d="M-10 -10 H 238 C 252 22 250 54 236 80 C 226 98 228 112 236 126 C 244 146 234 166 216 180 C 196 194 172 206 152 228 C 132 250 120 282 114 330 H -10 Z"/>
-              <path d="M210 108 C 228 110 242 124 244 144 C 246 162 236 180 220 190 C 210 194 200 188 198 174 C 196 158 188 148 176 144 C 196 138 206 124 210 108 Z"/>
-              <path d="M292 112 C 312 118 328 132 340 152 C 350 170 350 188 340 198 C 328 208 308 206 298 196 C 292 188 296 176 302 164 C 308 150 302 138 292 128 C 288 122 288 116 292 112 Z"/>
-              <path d="M338 74 C 356 70 372 78 376 92 C 378 104 366 114 350 112 C 336 110 326 98 328 86 C 330 78 332 76 338 74 Z"/>
-              <ellipse cx="284" cy="214" rx="13" ry="9" transform="rotate(-24 284 214)"/>
-              <path d="M264 240 L 270 240 L 268 262 L 262 262 Z"/>
-              <path d="M392 300 C 398 284 412 280 430 278 L 430 330 L 380 330 C 384 318 388 308 392 300 Z"/>
-              <path d="M296 -10 H 430 V 26 C 402 36 368 38 340 30 C 318 24 302 10 296 -10 Z"/>
-            </g>
+            <g id="mapGrid" stroke="var(--map-grid)" stroke-width=".6" fill="none"></g>
+            <g id="mapLand" fill="var(--map-land)" stroke="var(--map-land-line)" stroke-width="1.2" stroke-linejoin="round"></g>
+            <g id="mapTicks"></g>
             <g id="mapLeaders" stroke="var(--blue)" stroke-width="1" stroke-dasharray="3 3" opacity=".5" fill="none"></g>
-            <circle cx="190" cy="130" r="4.5" fill="var(--blue)"/>
+            <g id="mapAnchors"></g>
           </svg>
           <div class="map-overlay" id="mapPins"></div>
         </div>
         <div class="map-legend">
           <span class="lg"><i class="lgdot g-boy"></i><span data-i18n="g_boy"></span></span>
           <span class="lg"><i class="lgdot g-girl"></i><span data-i18n="g_girl"></span></span>
+          <span class="lg"><i class="lgdot g-solo"></i><span data-i18n="g_solo"></span></span>
+          <span class="lg"><i class="lgdot g-mixed"></i><span data-i18n="g_mixed"></span></span>
           <span class="lg lg-region" data-i18n="mapRegion"></span>
         </div>
       </div>
@@ -657,7 +676,7 @@ bdi{font-variant-numeric:tabular-nums}
 </nav>
 
 <div class="overlay" id="overlay"></div>
-<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1"></section>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true" tabindex="-1"></section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -874,8 +893,8 @@ var STR = {
   plat_iglive:{ en:"IG Live", es:"IG Live", zh:"IG 直播", ja:"IGライブ", ar:"بث IG", ru:"IG Live", ko:"IG 라이브" },
   plat_ytlive:{ en:"YouTube Live", es:"YouTube Live", zh:"YouTube 直播", ja:"YouTubeライブ", ar:"بث YouTube", ru:"YouTube Live", ko:"유튜브 라이브" },
   plat_weverse:{ en:"Weverse Live", es:"Weverse Live", zh:"Weverse 直播", ja:"Weverseライブ", ar:"بث Weverse", ru:"Weverse Live", ko:"위버스 라이브" },
-  plat_tv:{ en:"TV Interview", es:"Entrevista de TV", zh:"电视采访", ja:"テレビ取材", ar:"مقابلة تلفزيونية", ru:"ТВ-интервью", ko:"TV 인터뷰" },
-  plat_radio:{ en:"Radio Interview", es:"Entrevista de radio", zh:"电台采访", ja:"ラジオ取材", ar:"مقابلة إذاعية", ru:"Радио-интервью", ko:"라디오 인터뷰" },
+  plat_tv:{ en:"TV", es:"TV", zh:"电视", ja:"テレビ", ar:"تلفزيون", ru:"ТВ", ko:"TV" },
+  plat_radio:{ en:"Radio", es:"Radio", zh:"电台", ja:"ラジオ", ar:"راديو", ru:"Радио", ko:"라디오" },
   plat_magazine:{ en:"Magazine", es:"Revista", zh:"杂志", ja:"雑誌", ar:"مجلة", ru:"Журнал", ko:"매거진" },
   ivUpcoming:{ en:"Upcoming", es:"Próximo", zh:"即将播出", ja:"配信予定", ar:"قادم", ru:"Скоро", ko:"방영 예정" },
   ivEnded:{ en:"Ended", es:"Finalizado", zh:"已结束", ja:"配信済み", ar:"انتهى", ru:"Завершено", ko:"종료" },
@@ -900,11 +919,39 @@ var STR = {
   mapOpenSource:{ en:"Open official source", es:"Abrir fuente oficial", zh:"打开官方来源", ja:"公式出典を開く", ar:"فتح المصدر الرسمي", ru:"Открыть официальный источник", ko:"공식 출처 열기" },
   mapNote:{ en:"Pins come only from official notices (concerts, broadcasts, pop-up stores). Private locations, hotels and unofficial airport routes are never shown.", es:"Los pines provienen solo de avisos oficiales (conciertos, emisiones, pop-up). Nunca se muestran ubicaciones privadas, hoteles ni rutas no oficiales de aeropuerto.", zh:"图钉仅来自官方公告（演出、节目、快闪店），绝不显示私人位置、酒店或非官方机场动线。", ja:"ピンは公式告知（公演・放送・ポップアップ）のみ。私的な場所・ホテル・非公式の空港動線は一切表示しません。", ar:"الدبابيس من الإشعارات الرسمية فقط (حفلات، بثوث، متاجر مؤقتة). لا تُعرض أبدًا مواقع خاصة أو فنادق أو مسارات مطار غير رسمية.", ru:"Метки берутся только из официальных объявлений (концерты, эфиры, поп-апы). Личные локации, отели и неофициальные маршруты в аэропорту не показываются.", ko:"핀은 공식 공지(공연·방송·팝업스토어)의 공개 장소만 사용합니다. 사적 위치, 호텔, 비공식 공항 동선은 절대 표시하지 않습니다." },
   mapOfficialTag:{ en:"OFFICIAL PUBLIC VENUE", es:"RECINTO PÚBLICO OFICIAL", zh:"官方公开场馆", ja:"公式公開会場", ar:"مكان عام رسمي", ru:"ОФИЦИАЛЬНАЯ ПУБЛИЧНАЯ ПЛОЩАДКА", ko:"공식 공개 장소" },
-  mapRegion:{ en:"East Asia · official public venues", es:"Asia Oriental · recintos públicos oficiales", zh:"东亚 · 官方公开场馆", ja:"東アジア・公式公開会場", ar:"شرق آسيا · أماكن عامة رسمية", ru:"Восточная Азия · официальные площадки", ko:"동아시아 · 공식 공개 장소" },
+  mapRegion:{ en:"Korea · Vietnam · official public venues", es:"Corea · Vietnam · recintos públicos oficiales", zh:"韩国 · 越南 · 官方公开场馆", ja:"韓国・ベトナム・公式公開会場", ar:"كوريا · فيتنام · أماكن عامة رسمية", ru:"Корея · Вьетнам · официальные публичные площадки", ko:"한국 · 베트남 · 공식 공개 장소" },
   citySeoul:{ en:"Seoul", es:"Seúl", zh:"首尔", ja:"ソウル", ar:"سيول", ru:"Сеул", ko:"서울" },
   cityTokyo:{ en:"Tokyo", es:"Tokio", zh:"东京", ja:"東京", ar:"طوكيو", ru:"Токио", ko:"도쿄" },
   cityOsaka:{ en:"Osaka", es:"Osaka", zh:"大阪", ja:"大阪", ar:"أوساكا", ru:"Осака", ko:"오사카" },
 
+
+  /* ---------- v2.1: live/official badges, aria, real-data labels ---------- */
+  docTitle:{ en:"K-Pop Live Feed", es:"Feed en vivo de K-Pop", zh:"K-Pop 实时速报", ja:"K-POP ライブフィード", ar:"موجز K-Pop المباشر", ru:"Лента K-Pop в реальном времени", ko:"K-Pop 라이브 피드" },
+  badgeLive:{ en:"LIVE · RSS + OFFICIAL", es:"EN VIVO · RSS + OFICIAL", zh:"实时 · RSS + 官方", ja:"ライブ · RSS＋公式", ar:"مباشر · RSS + رسمي", ru:"LIVE · RSS + ОФИЦИАЛЬНО", ko:"실시간 · RSS + 공식" },
+  liveKicker:{ en:"OFFICIAL PUBLIC DATA", es:"DATOS PÚBLICOS OFICIALES", zh:"官方公开资料", ja:"公式公開データ", ar:"بيانات عامة رسمية", ru:"ОФИЦИАЛЬНЫЕ ПУБЛИЧНЫЕ ДАННЫЕ", ko:"공식 공개 자료" },
+  demoSample:{ en:"DEMO · Sample data", es:"DEMO · Datos de ejemplo", zh:"DEMO · 示例数据", ja:"DEMO · サンプルデータ", ar:"DEMO · بيانات تجريبية", ru:"DEMO · демо-данные", ko:"DEMO · 샘플 데이터" },
+  liveSourceNote:{ en:"Official public sources only — broadcasters, agencies, organizers and ticket sellers, checked Dec 31, 2026 (KST). Private locations, unofficial airport routes and rumours are excluded.", es:"Solo fuentes públicas oficiales: cadenas, agencias, organizadores y ticketeras, verificadas el 31 de diciembre de 2026 (KST). Se excluyen ubicaciones privadas, rutas no oficiales de aeropuerto y rumores.", zh:"仅收录官方公开来源——电视台、经纪公司、主办方与票务平台，核对时间 2026 年 12 月 31 日（KST）。不包含私人位置、非官方机场动线与传闻。", ja:"公式の公開情報のみ（放送局・事務所・主催者・チケット販売会社、2026年12月31日 KST確認）。私的な場所・非公式の空港動線・うわさは掲載しません。", ar:"مصادر عامة رسمية فقط — قنوات ووكالات ومنظمون وبائعو تذاكر، تم التحقق في 31 ديسمبر 2026 بتوقيت KST. تُستبعد المواقع الخاصة ومسارات المطار غير الرسمية والشائعات.", ru:"Только официальные публичные источники — телеканалы, агентства, организаторы и билетные сервисы, проверено 31 декабря 2026 (KST). Личные локации, неофициальные маршруты в аэропорту и слухи исключены.", ko:"공식 공개 출처(방송사·소속사·주최사·예매처)만 수록했습니다. 2026년 12월 31일(KST) 확인 기준이며, 사적 위치·비공식 공항 동선·루머는 제외합니다." },
+  rssUpdated:{ en:"RSS updated {date} · {n} items", es:"RSS actualizado {date} · {n} noticias", zh:"RSS 更新于 {date} · {n} 条", ja:"RSS 更新 {date} · {n}件", ar:"حُدّثت RSS في {date} · {n} خبرًا", ru:"RSS обновлено {date} · {n}", ko:"RSS 갱신 {date} · {n}건" },
+  rssUnconfirmed:{ en:"UNCONFIRMED", es:"SIN CONFIRMAR", zh:"未确认", ja:"未確認", ar:"غير مؤكد", ru:"НЕ ПОДТВЕРЖДЕНО", ko:"미확인" },
+  ariaLanguage:{ en:"Language", es:"Idioma", zh:"语言", ja:"言語", ar:"اللغة", ru:"Язык", ko:"언어" },
+  ariaTimezone:{ en:"Time zone", es:"Zona horaria", zh:"时区", ja:"タイムゾーン", ar:"المنطقة الزمنية", ru:"Часовой пояс", ko:"시간대" },
+  ariaGroupType:{ en:"Group type", es:"Tipo de grupo", zh:"组合类型", ja:"グループ種別", ar:"نوع الفرقة", ru:"Тип группы", ko:"그룹 유형" },
+  ariaPlatform:{ en:"Platform", es:"Plataforma", zh:"平台", ja:"プラットフォーム", ar:"المنصة", ru:"Платформа", ko:"플랫폼" },
+  g_solo:{ en:"Solo", es:"Solista", zh:"个人", ja:"ソロ", ar:"فردي", ru:"Соло", ko:"솔로" },
+  g_mixed:{ en:"Mixed", es:"Mixto", zh:"混合", ja:"混成", ar:"مختلط", ru:"Микс", ko:"혼성" },
+  gs_short:{ en:"SOLO", es:"SOLO", zh:"个人", ja:"ソロ", ar:"فردي", ru:"СОЛО", ko:"솔로" },
+  gm_short:{ en:"MIXED", es:"MIXTO", zh:"混合", ja:"混成", ar:"مختلط", ru:"МИКС", ko:"혼성" },
+  plat_showcase:{ en:"Showcase", es:"Showcase", zh:"发布会", ja:"ショーケース", ar:"عرض تقديمي", ru:"Шоукейс", ko:"쇼케이스" },
+  ivFmtShowcase:{ en:"Showcase", es:"Showcase", zh:"发布会", ja:"ショーケース", ar:"حفل تقديم", ru:"Шоукейс", ko:"쇼케이스" },
+  ivWhen:{ en:"When (KST)", es:"Cuándo (KST)", zh:"时间（KST）", ja:"日時（KST）", ar:"الموعد (KST)", ru:"Когда (KST)", ko:"일시 (KST)" },
+  cityIncheon:{ en:"Incheon", es:"Incheon", zh:"仁川", ja:"仁川", ar:"إنتشون", ru:"Инчхон", ko:"인천" },
+  cityGoyang:{ en:"Goyang", es:"Goyang", zh:"高阳", ja:"高陽", ar:"غويانغ", ru:"Коян", ko:"고양" },
+  cityHanoi:{ en:"Hanoi", es:"Hanói", zh:"河内", ja:"ハノイ", ar:"هانوي", ru:"Ханой", ko:"하노이" },
+  et_concert:{ en:"Concert", es:"Concierto", zh:"演唱会", ja:"コンサート", ar:"حفل", ru:"Концерт", ko:"콘서트" },
+  et_award:{ en:"Award show", es:"Premios", zh:"颁奖礼", ja:"授賞式", ar:"حفل جوائز", ru:"Премия", ko:"시상식" },
+  et_fanmeeting:{ en:"Fan meeting", es:"Fanmeeting", zh:"粉丝见面会", ja:"ファンミーティング", ar:"لقاء معجبين", ru:"Фанмитинг", ko:"팬미팅" },
+  et_popup:{ en:"Pop-up store", es:"Pop-up", zh:"快闪店", ja:"ポップアップ", ar:"متجر مؤقت", ru:"Поп-ап", ko:"팝업 스토어" },
+  et_music_show:{ en:"Music show", es:"Programa musical", zh:"音乐节目", ja:"音楽番組", ar:"برنامج موسيقي", ru:"Музыкальное шоу", ko:"음악 방송" },
 };
 
 /* ---------- time label dictionaries ---------- */
@@ -949,7 +996,7 @@ var CATS = [
 var ZONES = [
   { id:'KST', off:540, name:{ en:'Seoul', es:'Seúl', zh:'首尔', ja:'ソウル', ar:'سيول', ru:'Сеул', ko:'서울' } },
   { id:'UTC', off:0, name:{ en:'UTC', es:'UTC', zh:'UTC', ja:'UTC', ar:'UTC', ru:'UTC', ko:'UTC' } },
-  { id:'EST', off:-300, name:{ en:'New York', es:'Nueva York', zh:'纽约', ja:'뉴욕', ar:'نيويورك', ru:'Нью-Йорк', ko:'뉴욕' } },
+  { id:'EST', off:-300, name:{ en:'New York', es:'Nueva York', zh:'纽约', ja:'ニューヨーク', ar:'نيويورك', ru:'Нью-Йорк', ko:'뉴욕' } },
   { id:'PST', off:-480, name:{ en:'Los Angeles', es:'Los Ángeles', zh:'洛杉矶', ja:'ロサンゼルス', ar:'لوس أنجلوس', ru:'Лос-Анджелес', ko:'로스앤젤레스' } },
   { id:'JST', off:540, name:{ en:'Tokyo', es:'Tokio', zh:'东京', ja:'東京', ar:'طوكيو', ru:'Токио', ko:'도쿄' } },
   { id:'WIB', off:420, name:{ en:'Jakarta', es:'Yakarta', zh:'雅加达', ja:'ジャカルタ', ar:'جاكرتا', ru:'Джакарта', ko:'자카르타' } }
@@ -960,7 +1007,7 @@ var POSTS = [
   {
     id:'a1', serial:'001', cat:'iglive', verified:true, groupType:'girl', mono:'LU', tint:'blue', latency:18,
     publishedAt:'2026-12-30T21:05:00+09:00',
-    source:{ name:{ en:'Instagram Story', es:'Historia de Instagram', zh:'Instagram 快拍', ja:'Instagram ストーリー', ar:'ستوري إنستغرام', ru:'Сторис в Instagram' }, handle:'@lumen8_official', url:'https://www.instagram.com/lumen8_official/', domain:'instagram.com' },
+    source:{ name:{ en:'Instagram Story', es:'Historia de Instagram', zh:'Instagram 快拍', ja:'Instagram ストーリー', ar:'ستوري إنستغرام', ru:'Сторис в Instagram', ko:'인스타그램 스토리' }, handle:'@lumen8_official', url:'https://www.instagram.com/lumen8_official/', domain:'instagram.com' },
     original:"새해 첫날 밤 10시, 하린이 인스타그램 라이브로 찾아옵니다!\n2027년 계획도 살짝 공개하고, 컴백 준비 중인 곡도 같이 들어봐요.\n1월 1일(금) 오후 10시(KST) 본계정에서 만나요.",
     title:{
       en:"LUMEN8's HARIN goes live on Instagram — Jan 1, 10 PM KST",
@@ -987,7 +1034,7 @@ var POSTS = [
   {
     id:'a2', serial:'002', cat:'comeback', verified:true, groupType:'girl', mono:'LU', tint:'blue', latency:42,
     publishedAt:'2026-12-30T20:10:00+09:00',
-    source:{ name:{ en:'Weverse Notice', es:'Aviso de Weverse', zh:'Weverse 公告', ja:'Weverse お知らせ', ar:'إشعار Weverse', ru:'Объявление Weverse' }, handle:'@LUMEN8', url:'https://weverse.io/lumen8/notice/1201', domain:'weverse.io' },
+    source:{ name:{ en:'Weverse Notice', es:'Aviso de Weverse', zh:'Weverse 公告', ja:'Weverse お知らせ', ar:'إشعار Weverse', ru:'Объявление Weverse', ko:'위버스 공지' }, handle:'@LUMEN8', url:'https://weverse.io/lumen8/notice/1201', domain:'weverse.io' },
     original:"안녕하세요, 루멘8입니다.\n루멘8 2nd 미니앨범 [GLASSHOUSE] 발매 안내드립니다.\n타이틀곡 'Prism Heart'는 2027년 1월 19일(화) 오후 6시(KST) 각종 음원사이트를 통해 공개되며, 컴백 티저 영상은 1월 5일(화) 0시에 공개됩니다.\n많은 기대 부탁드립니다.",
     title:{
       en:"LUMEN8 confirm 2nd mini album 'GLASSHOUSE' — 'Prism Heart' out Jan 19, 6 PM KST",
@@ -1014,7 +1061,7 @@ var POSTS = [
   {
     id:'a3', serial:'003', cat:'krfirst', verified:true, groupType:'boy', mono:'OZ', tint:'violet', latency:27,
     publishedAt:'2026-12-30T19:00:00+09:00',
-    source:{ name:{ en:'Instagram Post', es:'Publicación de Instagram', zh:'Instagram 帖子', ja:'Instagram 投稿', ar:'منشور إنستغرام', ru:'Пост в Instagram' }, handle:'@orbitz_official', url:'https://www.instagram.com/orbitz_official/', domain:'instagram.com' },
+    source:{ name:{ en:'Instagram Post', es:'Publicación de Instagram', zh:'Instagram 帖子', ja:'Instagram 投稿', ar:'منشور إنستغرام', ru:'Пост в Instagram', ko:'인스타그램 게시물' }, handle:'@orbitz_official', url:'https://www.instagram.com/orbitz_official/', domain:'instagram.com' },
     original:"[팝업스토어 안내]\n오비트지 'Tidal' 팝업스토어가 서울 성동구 성수동 에스팩토리 D동에서 열립니다.\n기간: 2027년 1월 9일(토)~1월 14일(목) 11시~21시(KST)\n입장 예약은 1월 3일(일) 오후 8시(KST)에 열리며, 예약 링크는 추후 공지됩니다.",
     title:{
       en:"ORBIT:Z 'Tidal' pop-up store opens in Seongsu, Seoul — Jan 9–14, 11 AM–9 PM KST",
@@ -1041,7 +1088,7 @@ var POSTS = [
   {
     id:'a4', serial:'004', cat:'krfirst', verified:true, groupType:'boy', mono:'OZ', tint:'violet', latency:15,
     publishedAt:'2026-12-30T18:30:00+09:00',
-    source:{ name:{ en:'X (Twitter) Post', es:'Publicación en X (Twitter)', zh:'X（Twitter）帖子', ja:'X（Twitter）投稿', ar:'منشور على X (تويتر)', ru:'Пост в X (Twitter)' }, handle:'@orbitz_official', url:'https://x.com/orbitz_official/status/2001234567890123456', domain:'x.com' },
+    source:{ name:{ en:'X (Twitter) Post', es:'Publicación en X (Twitter)', zh:'X（Twitter）帖子', ja:'X（Twitter）投稿', ar:'منشور على X (تويتر)', ru:'Пост в X (Twitter)', ko:'X(트위터) 게시물' }, handle:'@orbitz_official', url:'https://x.com/orbitz_official/status/2001234567890123456', domain:'x.com' },
     original:"[선공개 안내] 오비트지(ORBIT:Z) 신곡 'Tidal' 한국 선공개 무대가 2027년 1월 8일(금) 오후 6시(KST) Mnet <M COUNTDOWN>에서 최초 공개됩니다. 음원 선공개는 1월 9일(토) 0시(KST)입니다. 많은 관심 부탁드립니다.",
     title:{
       en:"ORBIT:Z to premiere 'Tidal' on M COUNTDOWN first in Korea — Jan 8, 6 PM KST",
@@ -1068,7 +1115,7 @@ var POSTS = [
   {
     id:'a5', serial:'005', cat:'xig', verified:true, groupType:'girl', mono:'A9', tint:'green', latency:31,
     publishedAt:'2026-12-30T12:00:00+09:00',
-    source:{ name:{ en:'X (Twitter) Post', es:'Publicación en X (Twitter)', zh:'X（Twitter）帖子', ja:'X（Twitter）投稿', ar:'منشور على X (تويتر)', ru:'Пост в X (Twitter)' }, handle:'@astrid9_official', url:'https://x.com/astrid9_official/status/2001987654321098765', domain:'x.com' },
+    source:{ name:{ en:'X (Twitter) Post', es:'Publicación en X (Twitter)', zh:'X（Twitter）帖子', ja:'X（Twitter）投稿', ar:'منشور على X (تويتر)', ru:'Пост в X (Twitter)', ko:'X(트위터) 게시물' }, handle:'@astrid9_official', url:'https://x.com/astrid9_official/status/2001987654321098765', domain:'x.com' },
     original:"[공지] 아스트리드9 첫 번째 월드투어 <ORBITAL> 개최 안내\n서울 공연: 2027년 2월 20일(토) 오후 6시(KST), KSPO DOME(올림픽체조경기장)\n서울 공연 티켓 오픈: 2027년 1월 7일(목) 오후 8시(KST), YES24 티켓\n* 해외 팬을 위한 글로벌 예매 일정은 추후 별도 공지됩니다.",
     title:{
       en:"ASTRID9 announce first world tour 'ORBITAL' — Seoul tickets open Jan 7, 8 PM KST",
@@ -1095,7 +1142,7 @@ var POSTS = [
   {
     id:'a6', serial:'006', cat:'xig', verified:false, groupType:'boy', mono:'VA', tint:'orange', latency:null,
     publishedAt:'2026-12-30T21:20:00+09:00',
-    source:{ name:{ en:'X · anonymous account', es:'X · cuenta anónima', zh:'X · 匿名账号', ja:'X・匿名アカウント', ar:'X · حساب مجهول', ru:'X · анонимный аккаунт' }, handle:'@k_rumor_daily', url:'https://x.com/k_rumor_daily/status/2001111222233334444', domain:'x.com' },
+    source:{ name:{ en:'X · anonymous account', es:'X · cuenta anónima', zh:'X · 匿名账号', ja:'X・匿名アカウント', ar:'X · حساب مجهول', ru:'X · анонимный аккаунт', ko:'X · 익명 계정' }, handle:'@k_rumor_daily', url:'https://x.com/k_rumor_daily/status/2001111222233334444', domain:'x.com' },
     original:"반타가 아스트리드9 월드투어 게스트로 선다는 얘기가 트위터에서 도는데요… 공식 계정 공지 전혀 없고, 출처는 익명 계정 한 곳뿐입니다. 확인되면 다시 정리해 드릴게요.",
     title:{
       en:"[Unconfirmed] VANTA as a guest on ASTRID9's 'ORBITAL' tour? No official notice yet",
@@ -1259,7 +1306,7 @@ var CHK_ITEMS = [
     t:{ en:'Source → post latency (+Xs) shown and mistranslation report button in the MVP', es:'Latencia fuente → publicación (+Xs) visible y botón de reporte de error en el MVP', zh:'原文→发布延迟（+Xs）显示及误译举报按钮已搭载于 MVP', ja:'原文→掲載の遅延（+Xs）表示と誤訳通報ボタンをMVPに搭載', ar:'عرض زمن الاستجابة من المصدر إلى النشر (+Xs) وزر الإبلاغ عن خطأ في MVP', ru:'Показ задержки «источник → пост» (+Xs) и кнопка жалобы на ошибку в MVP', ko:"원문 → 게시 지연(+Xs) 표시 및 오역 신고 버튼을 MVP에 탑재" },
     n:{ en:'Every verified row shows a +18s…+42s badge; the detail sheet has a working report form (time · noun · translation · rumour) saved to localStorage.', es:'Cada fila verificada muestra +18s…+42s; la hoja de detalle tiene un formulario de reporte (hora · nombre · traducción · rumor) guardado en localStorage.', zh:'每条验证行显示 +18s…+42s；详情页有可用举报表单（时间·专有名词·翻译·传闻），存入 localStorage。', ja:'検証済み行に+18s〜+42sバッジを表示。詳細シートには通報フォーム（時間・固有名詞・翻訳・うわさ）がありlocalStorageに保存。', ar:'كل صف موثّق يعرض شارة +18s…+42s؛ وورقة التفاصيل فيها نموذج بلاغ يعمل (وقت · اسم · ترجمة · شائعة) يُحفظ في localStorage.', ru:'Каждая Verified-строка показывает +18s…+42s; в листе деталей работает форма жалобы (время · имя · перевод · слух) с сохранением в localStorage.', ko:"검증된 모든 행에 +18s~+42s 배지가 표시됩니다. 상세 시트에는 신고 양식(시간·고유명사·번역·루머)이 있고 localStorage에 저장됩니다." } },
   { id:'trap-qa-20', badge:'design',
-    t:{ en:'Automated QA set of 20 K-pop trap sentences passes (midnight, slang, negation, rumour, altered times)', es:'Set QA automático de 20 frases trampa de K-pop superado (medianoche, jerga, negación, rumor, horas alteradas)', zh:'K-팝 陷阱句子 20 条自动测试集通过（午夜/缩略语/否定/传闻/时间篡改）', ja:'K-POPの罠文20件の自動テストセット通過（深夜0時・略語・否定・うわさ・時刻改変）', ar:'مجموعة اختبار تلقائية من 20 جملة خادعة في K-Pop (منتصف الليل، عامية، نفي، شائعة، أوقات معدلة)', ru:'Автонабор из 20 ловушек-фраз K-pop (полночь, сленг, отрицание, слух, искажённое время)', ko:"K-Pop 함정 문장 20문항 자동 QA 세트 통과 (자정·축약·부정·루머·시간 조작)" },
+    t:{ en:'Automated QA set of 20 K-pop trap sentences passes (midnight, slang, negation, rumour, altered times)', es:'Set QA automático de 20 frases trampa de K-pop superado (medianoche, jerga, negación, rumor, horas alteradas)', zh:'K-Pop 陷阱句子 20 条自动测试集通过（午夜/缩略语/否定/传闻/时间篡改）', ja:'K-POPの罠文20件の自動テストセット通過（深夜0時・略語・否定・うわさ・時刻改変）', ar:'مجموعة اختبار تلقائية من 20 جملة خادعة في K-Pop (منتصف الليل، عامية، نفي، شائعة، أوقات معدلة)', ru:'Автонабор из 20 ловушек-фраз K-pop (полночь, сленг, отрицание, слух, искажённое время)', ko:"K-Pop 함정 문장 20문항 자동 QA 세트 통과 (자정·축약·부정·루머·시간 조작)" },
     n:{ en:'Design stage: 20 adversarial sentences (00:00 vs 24:00, abbreviations, negative phrasing, rumour wording, timezone tampering) to be scripted as an automated QA suite.', es:'Etapa de diseño: 20 frases adversarias (00:00 vs 24:00, abreviaturas, negación, lenguaje de rumor, manipulación de zona horaria) a guionizar como suite QA.', zh:'设计阶段：把 20 条对抗句（00:00 与 24:00、缩略语、否定表达、传闻措辞、时区篡改）写成自动 QA 用例。', ja:'設計段階：20件の敵対文（00:00と24:00、略語、否定表現、うわさ表現、タイムゾーン改ざん）を自動QAスイート化予定。', ar:'مرحلة التصميم: 20 جملة خادعة (00:00 مقابل 24:00، اختصارات، نفي، صياغة شائعة، تلاعب بالمنطقة الزمنية) تُكتب كاختبار تلقائي.', ru:'Этап проектирования: 20 провокационных фраз (00:00 vs 24:00, сокращения, отрицания, слухи, подмена пояса) — оформить как автотесты QA.', ko:"설계 단계: 20개 대항 문장(00:00 vs 24:00, 줄임말, 부정 표현, 루머 표현, 시간대 조작)을 자동 QA 스위트로 작성할 예정입니다." } },
   { id:'rss-live-pipe', badge:'mvp',
     t:{ en:"Free official RSS live pipeline (Yonhap · Donga · Ilgan Sports · SBS · Soompi · Koreaboo · Google News + hash dedupe)", es:"Pipeline RSS oficial gratuito (Yonhap · Donga · Ilgan Sports · SBS · Soompi · Koreaboo · Google News + dedupe por hash)", zh:"免费官方 RSS 实时采集管道（联合 · 东亚 · 日刊体育 · SBS · Soompi · Koreaboo · Google News + 哈希去重）", ja:"無料の公式RSSライブ収集パイプライン（聯合・東亜・日刊スポーツ・SBS・Soompi・Koreaboo・Google News + ハッシュ重複防止）", ar:"خط أنابيب RSS الرسمي المجاني (يونهاب · دونغا · إلجان سبورتس · SBS · Soompi · Koreaboo · Google News + منع التكرار بالبصمة)", ru:"Бесплатный конвейер официальных RSS (Yonhap · Donga · Ilgan Sports · SBS · Soompi · Koreaboo · Google News + дедуп по хэшу)", ko:"무료 공식 RSS 실시간 수집 파이프라인 (연합 · 동아 · 일간스포츠 · SBS · Soompi · Koreaboo · Google News + 해시 중복 방지)" },
@@ -1474,6 +1521,7 @@ function applyLangAttrs(){
 function applyI18n(){
   $$('[data-i18n]').forEach(function(el){ el.textContent = T(el.getAttribute('data-i18n')); });
   $$('[data-i18n-ph]').forEach(function(el){ el.setAttribute('placeholder', T(el.getAttribute('data-i18n-ph'))); });
+  $$('[data-i18n-aria]').forEach(function(el){ el.setAttribute('aria-label', T(el.getAttribute('data-i18n-aria'))); });
 }
 function renderLangSeg(){
   /* flag + code for all 7 languages; AR sets dir=rtl, KO completes the set */
@@ -1692,6 +1740,7 @@ function openSheet(id){
   renderSheet(p);
   $('#overlay').classList.add('open');
   $('#sheet').classList.add('open');
+  $('#sheet').setAttribute('aria-hidden', 'false');
   document.body.classList.add('sheet-open');
   setTimeout(function(){ var b = $('#sheetClose'); if(b && b.focus) b.focus(); }, 80);
 }
@@ -1699,6 +1748,7 @@ function closeSheet(){
   state.openId = null;
   $('#overlay').classList.remove('open');
   $('#sheet').classList.remove('open');
+  $('#sheet').setAttribute('aria-hidden', 'true');
   document.body.classList.remove('sheet-open');
 }
 
@@ -1800,7 +1850,7 @@ function drawShareCard(post){
   ctx.textAlign = align; ctx.fillStyle = P.sub; ctx.font = font(26, 600);
   ctx.fillText((post.source.name[lang] || post.source.name.en) + (post.source.handle ? ' · ' + post.source.handle : ''), x0, 1010);
   ctx.textAlign = rtl ? 'left' : 'right'; ctx.fillStyle = P.sub; ctx.font = font(24, 600);
-  ctx.fillText('DEMO · 샘플 데이터 · ' + SITE_NAME, rtl ? 72 : W - 72, 1010);
+  ctx.fillText(Td('demoSample', lang) + ' · ' + SITE_NAME, rtl ? 72 : W - 72, 1010);
   return cv;
 }
 function buildShare(p){
@@ -2351,249 +2401,185 @@ var LIVE_RSS = {
    (LIVE_RSS is embedded above the script by the build.)
    ===================================================================== */
 
-/* ---------- interviews · live (DEMO sample data, 7 languages) ---------- */
-var INTERVIEWS = [
-  {
-    id:'iv1', group:'LUMEN8 · HARIN', groupType:'girl', mono:'LU', tint:'blue',
-    platform:'iglive', outlet:'Instagram · @lumen8_official', url:'https://www.instagram.com/lumen8_official/',
-    at:'2027-01-01T22:00:00+09:00', mins:45, fmt:'live', upcoming:true,
-    title:{
-      en:"LUMEN8 HARIN goes live on Instagram on New Year's Day — 2027 plans",
-      es:"HARIN de LUMEN8, en directo en Instagram el día de Año Nuevo — planes para 2027",
-      zh:"LUMEN8 HARIN 元旦 Instagram 直播 — 公开 2027 年计划",
-      ja:"LUMEN8 ハリン、元日にインスタライブ — 2027年の計画を公開",
-      ar:"هارين من LUMEN8 مباشرة على إنستغرام في يوم رأس السنة — خطط 2027",
-      ru:"Харин из LUMEN8 в прямом эфире Instagram в Новый год — планы на 2027",
-      ko:"LUMEN8 하린, 새해 첫날 인스타그램 라이브 — 2027 계획 공개"
-    },
-    points:{
-      en:["2027 plans and the latest on the album being prepared","First listen to a song from the upcoming comeback"],
-      es:["Planes para 2027 y novedades del álbum en preparación","Primera escucha de una canción del próximo comeback"],
-      zh:["分享 2027 年活动计划与新专辑筹备近况","在直播中率先试听回归准备中的新歌"],
-      ja:["2027年の活動計画とニューアルバムの準備状況を共有","カムバック準備中の曲をライブで先行試聴"],
-      ar:["خطط 2027 وآخر أخبار الألبوم قيد التحضير","استماع أول لأغنية من الكومباك القادم"],
-      ru:["Планы на 2027 год и свежие новости о готовящемся альбоме","Первое прослушивание песни с будущего камбэка"],
-      ko:["2027년 활동 계획과 새 앨범 준비 근황 공유","컴백 준비 중인 곡을 라이브에서 먼저 미리 듣기"]
-    }
-  },
-  {
-    id:'iv7', group:'LUMEN8', groupType:'girl', mono:'LU', tint:'blue',
-    platform:'tv', outlet:'KBS2 · 2026 Song Festival red carpet', url:'https://www.kbs.co.kr/',
-    at:'2026-12-30T18:30:00+09:00', mins:6, fmt:'tv', upcoming:false,
-    title:{
-      en:"LUMEN8 on the KBS '2026 Song Festival' red carpet — TV interview",
-      es:"LUMEN8 en la alfombra roja del '2026 Song Festival' de KBS — entrevista de TV",
-      zh:"LUMEN8 做客 KBS《2026 歌谣大祝祭》红毯电视采访",
-      ja:"LUMEN8、KBS『2026 歌謡大祝祭』レッドカーペットのテレビ取材",
-      ar:"LUMEN8 على السجادة الحمراء لمهرجان KBS '2026 Song Festival' — مقابلة تلفزيونية",
-      ru:"LUMEN8 на красной дорожке KBS «2026 Song Festival» — ТВ-интервью",
-      ko:"LUMEN8, KBS '2026 가요대축제' 레드카펫 TV 인터뷰"
-    },
-    points:{
-      en:["First on-camera mention of the 2027 comeback 'GLASSHOUSE'","Shared news of HARIN's New Year's Day Instagram Live"],
-      es:["Primera mención en cámara del comeback 'GLASSHOUSE' de 2027","Anunciaron el Instagram Live de HARIN el día de Año Nuevo"],
-      zh:["首次在镜头前预告 2027 年回归《GLASSHOUSE》","传达了 HARIN 元旦 Instagram 直播的消息"],
-      ja:["2027年カムバック『GLASSHOUSE』をカメラ前で初予告","ハリンの元日インスタライブ情報を伝達"],
-      ar:["أول إشارة أمام الكاميرا إلى كومباك 'GLASSHOUSE' في 2027","نقلوا خبر بث هارين المباشر على إنستغرام يوم رأس السنة"],
-      ru:["Первое упоминание на камеру о камбэке 'GLASSHOUSE' в 2027 году","Передали новость о прямом эфире Харин в Instagram в Новый год"],
-      ko:["2027년 컴백 'GLASSHOUSE' 첫 예고 멘트","새해 첫날 하린 인스타그램 라이브 소식 전달"]
-    }
-  },
-  {
-    id:'iv2', group:'ORBIT:Z', groupType:'boy', mono:'OZ', tint:'violet',
-    platform:'radio', outlet:'KBS Cool FM · Volume Up', url:'https://www.kbs.co.kr/radio/coolfm/volumeup/',
-    at:'2026-12-30T20:00:00+09:00', mins:22, fmt:'radio', upcoming:false,
-    title:{
-      en:"ORBIT:Z on KBS Cool FM 'Volume Up' — talking 'Tidal'",
-      es:"ORBIT:Z en KBS Cool FM 'Volume Up' — hablando de 'Tidal'",
-      zh:"ORBIT:Z 做客 KBS Cool FM《Volume Up》电台采访 — 聊《Tidal》",
-      ja:"ORBIT:Z、KBS Cool FM『Volume Up』ラジオ取材 — 「Tidal」を語る",
-      ar:"ORBIT:Z في راديو KBS Cool FM 'Volume Up' — حديث عن 'Tidal'",
-      ru:"ORBIT:Z на радио KBS Cool FM «Volume Up» — о песне 'Tidal'",
-      ko:"ORBIT:Z, KBS 쿨FM '볼륨을 높여요' 라디오 인터뷰 — 'Tidal' 이야기"
-    },
-    points:{
-      en:["Explained the ocean imagery behind the 'Tidal' lyrics","Confirmed the Jan 8 M COUNTDOWN stage and Jan 9 release"],
-      es:["Explicaron las imágenes marinas de la letra de 'Tidal'","Confirmaron el escenario del 8 de enero en M COUNTDOWN y el lanzamiento del 9 de enero"],
-      zh:["解释《Tidal》歌词中的海洋意象","确认 1 月 8 日 M COUNTDOWN 舞台与 1 月 9 日音源公开"],
-      ja:["「Tidal」歌詞に込めた海のイメージを説明","1月8日M COUNTDOWNのステージと1月9日の配信を予告"],
-      ar:["شرحوا صور البحر في كلمات 'Tidal'","أكدوا عرض 8 يناير على M COUNTDOWN وإصدار 9 يناير"],
-      ru:["Объяснили морские образы в тексте 'Tidal'","Подтвердили выступление на M COUNTDOWN 8 января и релиз 9 января"],
-      ko:["'Tidal' 가사에 담긴 바다 이미지 설명","1월 8일 M COUNTDOWN 무대와 1월 9일 음원 공개 예고"]
-    }
-  },
-  {
-    id:'iv3', group:'ORBIT:Z', groupType:'boy', mono:'OZ', tint:'violet',
-    platform:'ytlive', outlet:'YouTube · @orbitz_official', url:'https://www.youtube.com/@orbitz_official',
-    at:'2026-12-29T20:00:00+09:00', mins:38, fmt:'live', upcoming:false,
-    title:{
-      en:"ORBIT:Z YouTube Live — 'Tidal' comeback countdown Q&A",
-      es:"ORBIT:Z en YouTube Live — Q&A de cuenta atrás de 'Tidal'",
-      zh:"ORBIT:Z YouTube 直播 —《Tidal》回归倒计时问答",
-      ja:"ORBIT:Z YouTubeライブ — 「Tidal」カムバックカウントダウンQ&A",
-      ar:"ORBIT:Z على YouTube Live — أسئلة وأجوبة العد التنازلي لـ 'Tidal'",
-      ru:"ORBIT:Z на YouTube Live — вопросы и ответы в обратном отсчёте до 'Tidal'",
-      ko:"ORBIT:Z 유튜브 라이브 — 'Tidal' 컴백 카운트다운 Q&A"
-    },
-    points:{
-      en:["Spoiled the 'Tidal' point choreography and how it was made","Previewed the Jan 8 M COUNTDOWN premiere stage"],
-      es:["Adelantaron el punto clave de la coreografía de 'Tidal' y su preparación","Avance del estreno en M COUNTDOWN el 8 de enero"],
-      zh:["透露《Tidal》舞蹈亮点与准备过程","预告 1 月 8 日 M COUNTDOWN 首个舞台"],
-      ja:["「Tidal」のポイント振付と準備の裏話","1月8日M COUNTDOWNでの初舞台を予告"],
-      ar:["كشفوا عن نقطة رقص 'Tidal' وكيف حُضّرت","لمحة عن أول عرض على M COUNTDOWN في 8 يناير"],
-      ru:["Раскрыли ключевой элемент хореографии 'Tidal' и как готовились","Анонс премьеры на M COUNTDOWN 8 января"],
-      ko:["'Tidal' 안무 포인트와 준비 과정 이야기","1월 8일 M COUNTDOWN 첫 무대 예고"]
-    }
-  },
-  {
-    id:'iv4', group:'ASTRID9', groupType:'girl', mono:'A9', tint:'green',
-    platform:'magazine', outlet:'ELLE Korea · January issue', url:'https://www.elle.co.kr/',
-    at:'2026-12-29T10:00:00+09:00', pages:8, fmt:'article', upcoming:false,
-    title:{
-      en:"ASTRID9 in ELLE Korea's January issue — on the eve of their first world tour",
-      es:"ASTRID9 en el número de enero de ELLE Korea — a las puertas de su primera gira mundial",
-      zh:"ASTRID9 登上 ELLE Korea 1 月号画报采访 — 首次世界巡演前的心情",
-      ja:"ASTRID9、ELLE KOREA 1月号グラビアインタビュー — 初ワールドツアーを前にした心境",
-      ar:"ASTRID9 في عدد يناير من ELLE Korea — عشية أول جولة عالمية",
-      ru:"ASTRID9 в январском номере ELLE Korea — накануне первого мирового тура",
-      ko:"ASTRID9, ELLE 코리아 1월호 화보 인터뷰 — 첫 월드투어 앞둔 소감"
-    },
-    points:{
-      en:["On three years since debut and preparing the first world tour","Q&A on the moment they feel most confident on stage"],
-      es:["Sobre tres años desde el debut y la preparación de la primera gira","Preguntas y respuestas sobre su momento más seguro en el escenario"],
-      zh:["出道三年的记录与首次世界巡演的筹备过程","关于舞台上有自信瞬间的问答"],
-      ja:["デビュー3年目の歩みと初ワールドツアーの準備過程","ステージで一番自信がある瞬間についてのQ&A"],
-      ar:["عن ثلاث سنوات منذ الترسيم والتحضير لأول جولة عالمية","أسئلة وأجوبة عن اللحظة الأكثر ثقة لهم على المسرح"],
-      ru:["О трёх годах с дебюта и подготовке первого мирового тура","Вопросы и ответы о моменте, когда они чувствуют себя увереннее всего на сцене"],
-      ko:["데뷔 3년 차의 기록과 첫 월드투어 준비 과정","무대 위에서 가장 자신 있는 순간에 대한 질문·답변"]
-    }
-  },
-  {
-    id:'iv5', group:'ASTRID9', groupType:'girl', mono:'A9', tint:'green',
-    platform:'weverse', outlet:'Weverse Live · ASTRID9', url:'https://weverse.io/astrid9/live/77',
-    at:'2026-12-28T21:00:00+09:00', mins:51, fmt:'live', upcoming:false,
-    title:{
-      en:"ASTRID9 Weverse Live — right after announcing first world tour 'ORBITAL'",
-      es:"ASTRID9 en Weverse Live — justo tras anunciar su primera gira mundial 'ORBITAL'",
-      zh:"ASTRID9 Weverse 直播 — 首次世界巡演《ORBITAL》公布后",
-      ja:"ASTRID9 Weverseライブ — 初ワールドツアー『ORBITAL』発表直後",
-      ar:"ASTRID9 على Weverse Live — بعد إعلان أول جولة عالمية 'ORBITAL' مباشرة",
-      ru:"ASTRID9 на Weverse Live — сразу после анонса первого мирового тура 'ORBITAL'",
-      ko:"ASTRID9 위버스 라이브 — 첫 월드투어 'ORBITAL' 발표 직후"
-    },
-    points:{
-      en:["Talked through Seoul, Tokyo and Osaka dates and ticket plans","Teased the stage setlist and the opening track"],
-      es:["Repasaron las fechas en Seúl, Tokio y Osaka y el plan de entradas","Adelantaron el repertorio y la canción de apertura"],
-      zh:["谈及首尔、东京、大阪场次与售票计划","预告舞台歌单与开场曲"],
-      ja:["ソウル・東京・大阪公演の日程とチケット計画を説明","ステージのセットリストと一曲目を少し公開"],
-      ar:["استعرضوا مواعيد سيول وطوكيو وأوساكا وخطط التذاكر","لمحة عن قائمة الحفل وأول أغنية"],
-      ru:["Рассказали о датах в Сеуле, Токио и Осаке и планах по билетам","Подразнили сет-листом и первым треком"],
-      ko:["서울·도쿄·오사카 공연 일정과 티켓 계획 언급","무대 세트리스트와 첫 곡 스포일러"]
-    }
-  },
-  {
-    id:'iv6', group:'VANTA', groupType:'boy', mono:'VA', tint:'orange',
-    platform:'weverse', outlet:'Weverse Live · VANTA', url:'https://weverse.io/vanta/live/15',
-    at:'2026-12-27T21:00:00+09:00', mins:33, fmt:'live', upcoming:false,
-    title:{
-      en:"VANTA Weverse Live — year-end wrap-up & 2027 spoilers",
-      es:"VANTA en Weverse Live — balance de fin de año y adelantos de 2027",
-      zh:"VANTA Weverse 直播 — 年终总结 & 2027 预告",
-      ja:"VANTA Weverseライブ — 年末総括＆2027年の予告",
-      ar:"VANTA على Weverse Live — حصيلة نهاية العام ولمحات 2027",
-      ru:"VANTA на Weverse Live — итоги года и спойлеры 2027",
-      ko:"VANTA 위버스 라이브 — 연말 결산 & 2027 스포일러"
-    },
-    points:{
-      en:["Looked back on 2026 and previewed plans for 2027","Mentioned new song work while answering fan questions"],
-      es:["Repasaron 2026 y adelantaron los planes para 2027","Mencionaron el trabajo en nuevas canciones al responder a los fans"],
-      zh:["回顾 2026 年活动并预告 2027 年计划","回答粉丝提问时提到新歌制作"],
-      ja:["2026年の活動を振り返り2027年の計画を予告","ファンの質問に答えながら新曲制作の近況に言及"],
-      ar:["استعادوا ذكريات 2026 واستعرضوا خطط 2027","ذكروا العمل على أغانٍ جديدة أثناء الإجابة عن أسئلة المعجبين"],
-      ru:["Вспомнили 2026 год и анонсировали планы на 2027","Упомянули работу над новыми песнями, отвечая на вопросы фанатов"],
-      ko:["2026년 활동을 돌아보고 2027년 계획을 예고","팬 질문 답변에서 신곡 작업 소식 언급"]
-    }
-  }
+/* =====================================================================
+   REAL official data (replaces the v2 DEMO samples)
+   - Interviews · Live : data/interviews_live_real.json (11 items)
+   - Official schedule map : data/official_schedules_real.json (12 items,
+     real public-venue coordinates; private locations excluded)
+   The facts below are embedded as an instant fallback; the boot layer also
+   fetches ./data/*.json (fetch-first) and re-renders with fresh facts while
+   keeping these 7-language translations keyed by dataset id.
+   ===================================================================== */
+
+/* translated display fields by dataset id (7 languages) */
+var IV_X = {"iv-mbc-gayo-2026":{"group":{"en":"2026 MBC Gayo Daejejeon lineup","es":"Cartel del 2026 MBC Gayo Daejejeon","zh":"2026 MBC 歌谣大祭典演出阵容","ja":"2026 MBC 歌謡大祭典 出演陣","ar":"تشكيلة 2026 MBC Gayo Daejejeon","ru":"Лайнап 2026 MBC Gayo Daejejeon","ko":"2026 MBC 가요대제전 출연진"},"groupType":"mixed","mono":"MB","tint":"blue","platform":"tv","fmt":"tv","outlet":{"en":"MBC TV","es":"MBC TV","zh":"MBC TV","ja":"MBC TV","ar":"MBC TV","ru":"MBC TV","ko":"MBC TV"},"title":{"en":"2026 MBC Gayo Daejejeon: SHOUT OUT","es":"2026 MBC Gayo Daejejeon: SHOUT OUT","zh":"2026 MBC 歌谣大祭典：SHOUT OUT","ja":"2026 MBC 歌謡大祭典：SHOUT OUT","ar":"2026 MBC Gayo Daejejeon: SHOUT OUT","ru":"2026 MBC Gayo Daejejeon: SHOUT OUT","ko":"2026 MBC 가요대제전 : 샤라웃"},"points":{"en":["Live on MBC TV at 8:50 p.m. KST on Dec 31 — hosts SHINee's Minho, aespa's Karina and TWS's Dohoon","BESTie joins the 37 announced acts for 38 in total; Lotte World Tower's midnight countdown is simulcast"],"es":["En directo por MBC TV el 31 de diciembre a las 20:50 KST — presentan Minho (SHINee), Karina (aespa) y Dohoon (TWS)","BESTie se suma a los 37 artistas anunciados (38 en total); la cuenta atrás de medianoche de Lotte World Tower se emite en simulcast"],"zh":["12 月 31 日晚 8:50（KST）MBC TV 直播 · 主持：SHINee 珉豪、aespa Karina、TWS 道勋","37 组阵容加上 BESTie 共 38 组；乐天世界塔跨年倒计时同步直播"],"ja":["12月31日20時50分(KST) MBC TV 生放送 — MC：SHINee ミンホ、aespa カリナ、TWS ドフン","発表済み37組にBESTieが加わり計38組が出演。ロッテワールドタワーのカウントダウンも同時生中継"],"ar":["بث مباشر على MBC TV في 31 ديسمبر الساعة 8:50 مساءً بتوقيت KST — التقديم: مينهو من SHINee وكارينا من aespa ودوهون من TWS","تنضم BESTie إلى 37 فريقًا معلنًا ليصبح المجموع 38؛ ويُبث العد التنازلي لمنتصف الليل من برج لوتي وورلد بالتوازي"],"ru":["Прямой эфир на MBC TV 31 декабря в 20:50 KST — ведущие: Минхо (SHINee), Карина (aespa) и Дохун (TWS)","BESTie присоединились к 37 объявленным артистам — всего 38; полуночный обратный отсчёт Lotte World Tower идёт в параллельном эфире"],"ko":["12월 31일(목) 밤 8시 50분 MBC TV 생방송 · MC 샤이니 민호, 에스파 카리나, 투어스 도훈","37팀에 베스티 합류 → 38팀 출연 · 롯데월드타워 자정 카운트다운 이원 생중계"]}},"iv-sbs-gayo-2026":{"group":{"en":"2026 SBS Gayo Daejeon lineup","es":"Cartel del 2026 SBS Gayo Daejeon","zh":"2026 SBS 歌谣大战演出阵容","ja":"2026 SBS 歌謡大戦 出演陣","ar":"تشكيلة 2026 SBS Gayo Daejeon","ru":"Лайнап 2026 SBS Gayo Daejeon","ko":"2026 SBS 가요대전 출연진"},"groupType":"mixed","mono":"SB","tint":"violet","platform":"tv","fmt":"tv","outlet":{"en":"SBS TV","es":"SBS TV","zh":"SBS TV","ja":"SBS TV","ar":"SBS TV","ru":"SBS TV","ko":"SBS TV"},"title":{"en":"2026 SBS Gayo Daejeon 30th","es":"2026 SBS Gayo Daejeon 30th","zh":"2026 SBS 歌谣大战 30th","ja":"2026 SBS 歌謡大戦 30th","ar":"2026 SBS Gayo Daejeon 30th","ru":"2026 SBS Gayo Daejeon 30th","ko":"2026 SBS 가요대전 30th"},"points":{"en":["30th edition, first-ever two-day run (Dec 24–25, KINTEX). Day 1 main show 16:30, Day 2 17:30","Official lineup: 22 acts on Day 1, 23 on Day 2 (BOA, SHINee, Stray Kids, IVE and more)"],"es":["30.ª edición, primera con dos días (24–25 de diciembre, KINTEX). Show principal: día 1 a las 16:30, día 2 a las 17:30","Cartel oficial: 22 artistas el día 1 y 23 el día 2 (BOA, SHINee, Stray Kids, IVE y más)"],"zh":["30 周年 · 首次连办两天（12 月 24–25 日，KINTEX）。主演出：第 1 天 16:30，第 2 天 17:30","官方阵容：第 1 天 22 组、第 2 天 23 组（BoA、SHINee、Stray Kids、IVE 等）"],"ja":["30周年・初の2日間開催（12月24〜25日、KINTEX）。本公演は1日目16:30、2日目17:30開始","公式ラインナップ：1日目22組・2日目23組（BoA、SHINee、Stray Kids、IVE ほか）"],"ar":["النسخة الثلاثون وأول إقامة على يومين (24–25 ديسمبر، KINTEX). العرض الرئيسي: اليوم الأول 16:30 والثاني 17:30","الخط الرسمي: 22 فنانًا في اليوم الأول و23 في الثاني (BOA وSHINee وStray Kids وIVE وغيرهم)"],"ru":["30-й выпуск, впервые два дня (24–25 декабря, KINTEX). Основное шоу: 1-й день в 16:30, 2-й день в 17:30","Официальный лайнап: 22 артиста в первый день и 23 во второй (BOA, SHINee, Stray Kids, IVE и другие)"],"ko":["30주년 · 첫 양일 개최(12/24~25, 킨텍스). 1일차 16:30, 2일차 17:30 본공연","공식 라인업 1일차 22개·2일차 23개 팀 (보아·샤이니·스트레이 키즈·아이브 등)"]}},"iv-kbs-gayo-2026":{"group":{"en":"2026 KBS Song Festival lineup","es":"Cartel del 2026 KBS Song Festival","zh":"2026 KBS 歌谣大祝祭演出阵容","ja":"2026 KBS 歌謡大祝祭 出演陣","ar":"تشكيلة 2026 KBS Song Festival","ru":"Лайнап 2026 KBS Song Festival","ko":"2026 KBS 가요대축제 출연진"},"groupType":"mixed","mono":"KB","tint":"green","platform":"tv","fmt":"tv","outlet":{"en":"KBS 2TV","es":"KBS 2TV","zh":"KBS 2TV","ja":"KBS 2TV","ar":"KBS 2TV","ru":"KBS 2TV","ko":"KBS 2TV"},"title":{"en":"2026 KBS Song Festival Global Festival: PLAYVERSE","es":"2026 KBS Song Festival Global Festival: PLAYVERSE","zh":"2026 KBS 歌谣大祝祭 全球盛典：PLAYVERSE","ja":"2026 KBS 歌謡大祝祭 グローバルフェスティバル：PLAYVERSE","ar":"2026 KBS Song Festival Global Festival: PLAYVERSE","ru":"2026 KBS Song Festival Global Festival: PLAYVERSE","ko":"2026 KBS 가요대축제 글로벌 페스티벌 : PLAYVERSE"},"points":{"en":["Dec 18, 19:00 KST from KBS Arena, live on KBS 2TV — hosts Choo Young-woo and izna's Bang Ji-min","'K-POP multiverse PLAYVERSE' concept — lineup includes Kim Jae-joong, CL, MAMAMOO, TOMORROW X TOGETHER, NMIXX"],"es":["18 de diciembre a las 19:00 KST en KBS Arena, en directo por KBS 2TV — presentan Choo Young-woo y Bang Ji-min (izna)","Concepto «K-POP multiverso PLAYVERSE»: Kim Jae-joong, CL, MAMAMOO, TOMORROW X TOGETHER y NMIXX, entre otros"],"zh":["12 月 18 日 19:00（KST）KBS 竞技场，KBS 2TV 直播 — 主持：秋英宇、izna 方智敏","概念「K-POP 多元宇宙 PLAYVERSE」· 阵容：金在中、CL、MAMAMOO、TOMORROW X TOGETHER、NMIXX 等"],"ja":["12月18日19時(KST) KBSアリーナ、KBS 2TV生放送 — MC：チュ・ヨンウ、izna パン・ジミン","コンセプトは「K-POPマルチバース PLAYVERSE」— キム・ジェジュン、CL、MAMAMOO、TOMORROW X TOGETHER、NMIXX ら"],"ar":["18 ديسمبر الساعة 19:00 بتوقيت KST من KBS Arena، بث مباشر على KBS 2TV — التقديم: تشو يونغ-وو و بانغ جي-مين من izna","مفهوم «K-POP multiverse PLAYVERSE» — من التشكيلة: كيم جي-جونغ وCL وMAMAMOO وTOMORROW X TOGETHER وNMIXX"],"ru":["18 декабря в 19:00 KST, KBS Arena, прямой эфир на KBS 2TV — ведущие: Чу Ён-у и Пан Чи-мин (izna)","Концепция «K-POP мультивселенная PLAYVERSE» — в лайнапе Ким Джэ-джун, CL, MAMAMOO, TOMORROW X TOGETHER, NMIXX"],"ko":["12월 18일(금) 19:00 KBS아레나, KBS 2TV 생방송 — MC 추영우·이즈나 방지민","콘셉트 'K-POP 멀티버스 PLAYVERSE' · 라인업 김재중·CL·마마무·투모로우바이투게더·NMIXX 등"]}},"iv-iu-youquiz-375":{"group":{"en":"IU","es":"IU","zh":"IU","ja":"IU","ar":"IU","ru":"IU","ko":"아이유 (IU)"},"groupType":"solo","mono":"IU","tint":"orange","platform":"tv","fmt":"tv","outlet":{"en":"tvN","es":"tvN","zh":"tvN","ja":"tvN","ar":"tvN","ru":"tvN","ko":"tvN"},"title":{"en":"You Quiz on the Block Ep.375 — IU","es":"You Quiz on the Block Ep.375 — IU","zh":"You Quiz on the Block 第 375 期 — IU","ja":"ユ・クイズ ON THE BLOCK 第375回 — IU","ar":"You Quiz on the Block الحلقة 375 — IU","ru":"You Quiz on the Block, выпуск 375 — IU","ko":"유 퀴즈 온 더 블럭 375회 — 아이유"},"points":{"en":["Jan 6, 20:45 KST on tvN — her first appearance since the 100th-episode special in March 2021","Talks her sixth studio album 'Unknown Person' (out Jan 4); Noh Hee-kyung, Park Chan-gook and Kim Sung-eun join"],"es":["6 de enero a las 20:45 KST en tvN — su primera aparición desde el especial del episodio 100 en marzo de 2021","Habla de su sexto álbum de estudio 'Unknown Person' (4 de enero); también aparecen Noh Hee-kyung, Park Chan-gook y Kim Sung-eun"],"zh":["1 月 6 日 20:45（KST）tvN 播出 — 自 2021 年 3 月第 100 期特辑后时隔约 5 年 9 个月再出演","谈 30 代首张正规专辑《Unknown Person》（1 月 4 日发行）；卢熙京、朴赞国、金成恩同台"],"ja":["1月6日20時45分(KST) tvN放送 — 2021年3月の第100回特集以来、約5年9か月ぶりの出演","30代最初のフルアルバム『Unknown Person』（1月4日発売）を語る。ノ・ヒギョン、パク・チャングク、キム・ソンウンも出演"],"ar":["6 يناير الساعة 20:45 بتوقيت KST على tvN — أول ظهور لها منذ حلقة المئة في مارس 2021","تتحدث عن ألبومها السادس 'Unknown Person' (صادر في 4 يناير)؛ ويشارك نور هي-كيونغ وبارك تشان-غوك وكيم سونغ-أون"],"ru":["6 января в 20:45 KST на tvN — первое появление после спецвыпуска к сотому эпизоду в марте 2021 года","Разговор о шестом студийном альбоме 'Unknown Person' (выходит 4 января); также Но Хи-гён, Пак Чхан-гук и Ким Сон-ын"],"ko":["1월 6일 20:45 tvN 방송 · 2021년 100회 특집 이후 약 5년 9개월 만의 출연","30대 첫 정규앨범 'Unknown Person'(1월 4일 발매) 이야기 · 노희경·박찬국·김성은 동반 출연"]}},"iv-iu-teum-73":{"group":{"en":"IU","es":"IU","zh":"IU","ja":"IU","ar":"IU","ru":"IU","ko":"아이유 (IU)"},"groupType":"solo","mono":"IU","tint":"orange","platform":"tv","fmt":"tv","outlet":{"en":"SBS","es":"SBS","zh":"SBS","ja":"SBS","ar":"SBS","ru":"SBS","ko":"SBS"},"title":{"en":"Whenever Possible Ep.73 — IU & ILLIT's Wonhee","es":"Whenever Possible Ep.73 — IU y Wonhee (ILLIT)","zh":"Whenever Possible 第 73 期 — IU × ILLIT 沅禧","ja":"Whenever Possible 第73回 — IU × ILLIT ウォンヒ","ar":"Whenever Possible الحلقة 73 — IU ووونهي من ILLIT","ru":"Whenever Possible, выпуск 73 — IU и Вонхи из ILLIT","ko":"틈만나면, 73회 — 아이유 × 원희(아일릿)"},"points":{"en":["Jan 5, 21:00 KST on SBS — IU and ILLIT's Wonhee are the first guests of the new year","SBS's official page posted the preview clip on Dec 29"],"es":["5 de enero a las 21:00 KST en SBS — IU y Wonhee (ILLIT) son los primeros invitados del año","La página oficial de SBS publicó el avance el 29 de diciembre"],"zh":["1 月 5 日 21:00（KST）SBS 播出 — IU 与 ILLIT 沅禧为新年首位嘉宾","SBS 官方页面于 12 月 29 日公开预告片"],"ja":["1月5日21時(KST) SBS放送 — IUとILLIT ウォンヒが新年最初のゲスト","SBS公式サイトが12月29日に予告クリップを公開"],"ar":["5 يناير الساعة 21:00 بتوقيت KST على SBS — IU ووونهي من ILLIT أول ضيوف العام الجديد","نشر الموقع الرسمي لـ SBS مقطع التشويق في 29 ديسمبر"],"ru":["5 января в 21:00 KST на SBS — IU и Вонхи из ILLIT стали первыми гостями нового года","Официальный сайт SBS опубликовал превью-клип 29 декабря"],"ko":["1월 5일(화) 21:00 SBS 방송 · 아이유·아일릿 원희, 새해 첫 게스트","SBS 공식 홈페이지가 12월 29일 예고 클립 공개"]}},"iv-oftheblue-debut-showcase":{"group":{"en":"oftheblue","es":"oftheblue","zh":"oftheblue","ja":"oftheblue","ar":"oftheblue","ru":"oftheblue","ko":"오브더블루 (oftheblue)"},"groupType":"boy","mono":"OB","tint":"teal","platform":"showcase","fmt":"showcase","outlet":{"en":"Offline debut media showcase (Seoul)","es":"Showcase mediático presencial (Seúl)","zh":"线下出道媒体发布会（首尔）","ja":"オフライン・デビューメディアショーケース（ソウル）","ar":"عرض إعلامي حضوري للترسيم (سيول)","ru":"Офлайн медиа-шоукейс дебюта (Сеул)","ko":"오프라인 데뷔 미디어 쇼케이스 (서울)"},"title":{"en":"oftheblue Debut Media Showcase — 1st Mini Album 'out of the blue'","es":"Showcase mediático de debut de oftheblue — 1.er mini álbum 'out of the blue'","zh":"oftheblue 出道媒体发布会 — 首张迷你专辑《out of the blue》","ja":"oftheblue デビューメディアショーケース — 1stミニアルバム『out of the blue』","ar":"عرض إعلامي لأول ظهور لـ oftheblue — أول ألبوم مصغّر 'out of the blue'","ru":"Медиа-шоукейс дебюта oftheblue — первый мини-альбом 'out of the blue'","ko":"오브더블루(oftheblue) 데뷔 미디어 쇼케이스 — 첫 미니앨범 'out of the blue'"},"points":{"en":["Jan 11, 11:00 KST media showcase in Seoul; first mini album 'out of the blue' and title track '100 Beon Bye' drop at 6 p.m.","JYP's new boy group (Jaiden, Shane, Cha Min-jun, Kang Ian); SM's new boy group XTNS also holds its showcase the same day"],"es":["Showcase mediático el 11 de enero a las 11:00 KST en Seúl; el mini álbum 'out of the blue' y el tema '100 Beon Bye' salen a las 18:00","Nuevo grupo de chicos de JYP (Jaiden, Shane, Cha Min-jun, Kang Ian); el mismo día también debuta el grupo de SM, XTNS"],"zh":["1 月 11 日 11:00（KST）首尔媒体发布会；下午 6 点发行首张迷你专辑《out of the blue》及主打歌《100 Beon Bye》","JYP 新男团（Jaiden、Shane、车民俊、Kang Ian）；同日 SM 新男团 XTNS 也举行发布会"],"ja":["1月11日11時(KST) ソウルでデビューメディアショーケース。18時に1stミニアルバム『out of the blue』とタイトル曲「100 Beon Bye」を発売","JYPの新人ボーイグループ（ジェイデン、シェイン、チャ・ミンジュン、カン・イアン）。同日、SMの新人XTNSもショーケース開催"],"ar":["عرض إعلامي في 11 يناير الساعة 11:00 بتوقيت KST في سيول؛ أول ألبوم مصغّر 'out of the blue' والأغنية الرئيسية '100 Beon Bye' الساعة 6 مساءً","فرقة فتيان جديدة من JYP (جايدن، شين، تشا مين-جون، كانغ إيان)؛ وفي اليوم نفسه تقيم فرقة SM الجديدة XTNS عرضها"],"ru":["Медиа-шоукейс 11 января в 11:00 KST в Сеуле; первый мини-альбом 'out of the blue' и титульный трек '100 Beon Bye' выходят в 18:00","Новая бойз-группа JYP (Джейден, Шейн, Ча Мин-джун, Кан Иан); в тот же день шоукейс проводит и новая группа SM XTNS"],"ko":["1월 11일 11:00 서울 데뷔 미디어 쇼케이스 · 오후 6시 첫 미니앨범 'out of the blue'·타이틀곡 '100번 Bye' 발매","JYP 신인 보이그룹 (제이든·쉐인·차민준·강이안) · 같은 날 SM 신인 익스틴스(XTNS)도 쇼케이스"]}},"iv-zb1-comeback-theater":{"group":{"en":"ZEROBASEONE","es":"ZEROBASEONE","zh":"ZEROBASEONE","ja":"ZEROBASEONE","ar":"ZEROBASEONE","ru":"ZEROBASEONE","ko":"제로베이스원 (ZEROBASEONE)"},"groupType":"boy","mono":"ZB","tint":"blue","platform":"showcase","fmt":"showcase","outlet":{"en":"Mnet · M2 · Mnet Plus","es":"Mnet · M2 · Mnet Plus","zh":"Mnet · M2 · Mnet Plus","ja":"Mnet · M2 · Mnet Plus","ar":"Mnet · M2 · Mnet Plus","ru":"Mnet · M2 · Mnet Plus","ko":"Mnet · M2 · Mnet Plus"},"title":{"en":"ZEROBASEONE Comeback Theater: The Invitation","es":"ZEROBASEONE Comeback Theater: The Invitation","zh":"ZEROBASEONE 回归剧场：The Invitation","ja":"ZEROBASEONE カムバックシアター：The Invitation","ar":"ZEROBASEONE Comeback Theater: The Invitation","ru":"ZEROBASEONE Comeback Theater: The Invitation","ko":"제로베이스원 컴백 시어터: 디 인비테이션"},"points":{"en":["Opens Jan 18 (comeback day) on M2, Mnet and Mnet Plus — exact release time not yet announced","Seventh mini album 'FINE CONTROL' out Jan 18 at 6 p.m. KST; an immersive-theatre comeback show"],"es":["Se estrena el 18 de enero (día del comeback) en M2, Mnet y Mnet Plus — hora aún sin anunciar","Séptimo mini álbum 'FINE CONTROL' el 18 de enero a las 18:00 KST; un show de comeback con formato de teatro inmersivo"],"zh":["1 月 18 日（回归当天）通过 M2、Mnet、Mnet Plus 公开 — 公开时间尚未公布","第 7 张迷你专辑《FINE CONTROL》1 月 18 日 18:00 发行 · 沉浸式剧场形式的回归演出"],"ja":["1月18日（カムバック当日）M2・Mnet・Mnet Plusで公開 — 公開時刻は未発表","7thミニアルバム『FINE CONTROL』は1月18日18時発売。没入型シアター形式のカムバック公演"],"ar":["يُعرض في 18 يناير (يوم الكومباك) عبر M2 وMnet وMnet Plus — وقت العرض لم يُعلن بعد","الألبوم المصغّر السابع 'FINE CONTROL' في 18 يناير الساعة 6 مساءً بتوقيت KST؛ عرض كومباك بأسلوب المسرح التفاعلي"],"ru":["Премьера 18 января (в день камбэка) на M2, Mnet и Mnet Plus — точное время не объявлено","Седьмой мини-альбом 'FINE CONTROL' выходит 18 января в 18:00 KST; иммерсивное театральное шоу"],"ko":["1월 18일(컴백 당일) M2·Mnet·Mnet Plus 공개 — 공개 시각은 미발표","미니 7집 'FINE CONTROL' 1월 18일 18:00 발매 · 몰입형 연극 형식의 컴백 공연"]}},"iv-pippp-showcase":{"group":{"en":"PIPPP","es":"PIPPP","zh":"PIPPP","ja":"PIPPP","ar":"PIPPP","ru":"PIPPP","ko":"핍 (PIPPP)"},"groupType":"girl","mono":"PP","tint":"pink","platform":"showcase","fmt":"showcase","outlet":{"en":"Offline showcase (YES24 Live Hall, Seoul)","es":"Showcase presencial (YES24 Live Hall, Seúl)","zh":"线下发布会（YES24 Live Hall，首尔）","ja":"オフラインショーケース（YES24ライブホール、ソウル）","ar":"عرض حضوري (YES24 Live Hall، سيول)","ru":"Офлайн-шоукейс (YES24 Live Hall, Сеул)","ko":"오프라인 쇼케이스 (예스24 라이브홀, 서울)"},"title":{"en":"PIPPP 1st EP [PINK AURORA] Showcase","es":"Showcase del 1.er EP [PINK AURORA] de PIPPP","zh":"PIPPP 首张 EP《PINK AURORA》发行纪念发布会","ja":"PIPPP 1st EP『PINK AURORA』発売記念ショーケース","ar":"عرض بمناسبة إصدار أول EP لـ PIPPP '[PINK AURORA]'","ru":"Шоукейс к выходу 1-го EP [PINK AURORA] от PIPPP","ko":"PIPPP 1st EP [PINK AURORA] 발매기념 쇼케이스"},"points":{"en":["Jan 11, 20:00 KST at YES24 Live Hall, Gwangjin-gu, Seoul — entry by lottery for album buyers","ATRP's first girl group PIPPP; the EP arrives Jan 18 at 6 p.m. KST"],"es":["11 de enero a las 20:00 KST en YES24 Live Hall (Gwangjin-gu, Seúl) — acceso por sorteo entre compradores del álbum","PIPPP, el primer grupo femenino de ATRP; el EP sale el 18 de enero a las 18:00 KST"],"zh":["1 月 11 日 20:00（KST）首尔广津区 YES24 Live Hall · 专辑购买者抽选入场","ATRP 首个女团 PIPPP · EP 于 1 月 18 日 18:00 发行"],"ja":["1月11日20時(KST) ソウル・広津区 YES24ライブホール — アルバム購入者から抽選招待","ATRP初のガールグループPIPPP。EPは1月18日18時に発売"],"ar":["11 يناير الساعة 20:00 بتوقيت KST في YES24 Live Hall بمنطقة غوانغجين، سيول — الدخول بالقرعة لمشتري الألبوم","PIPPP، أول فرقة فتيات من ATRP؛ يصدر الـEP في 18 يناير الساعة 6 مساءً بتوقيت KST"],"ru":["11 января в 20:00 KST, YES24 Live Hall, Кванджин-гу, Сеул — вход по розыгрышу среди покупателей альбома","PIPPP — первая гёрл-группа ATRP; EP выходит 18 января в 18:00 KST"],"ko":["1월 11일 20:00 서울 광진구 예스24 라이브홀 · 앨범 구매자 추첨 초대","ATRP 첫 걸그룹 핍(PIPPP) · EP는 1월 18일 18:00 발매"]}},"iv-babydontcry-jp-showcase":{"group":{"en":"Baby DONT Cry","es":"Baby DONT Cry","zh":"Baby DONT Cry","ja":"Baby DONT Cry","ar":"Baby DONT Cry","ru":"Baby DONT Cry","ko":"Baby DONT Cry"},"groupType":"girl","mono":"BD","tint":"pink","platform":"showcase","fmt":"showcase","outlet":{"en":"Offline showcase (duo MUSIC EXCHANGE, Tokyo)","es":"Showcase presencial (duo MUSIC EXCHANGE, Tokio)","zh":"线下发布会（duo MUSIC EXCHANGE，东京）","ja":"オフラインショーケース（duo MUSIC EXCHANGE、東京）","ar":"عرض حضوري (duo MUSIC EXCHANGE، طوكيو)","ru":"Офлайн-шоукейс (duo MUSIC EXCHANGE, Токио)","ko":"오프라인 쇼케이스 (duo MUSIC EXCHANGE, 도쿄)"},"title":{"en":"Baby DONT Cry JAPAN DEBUT SHOWCASE 'DAYBREAK'","es":"Baby DONT Cry JAPAN DEBUT SHOWCASE 'DAYBREAK'","zh":"Baby DONT Cry 日本出道发布会「DAYBREAK」","ja":"Baby DONT Cry JAPAN DEBUT SHOWCASE「DAYBREAK」","ar":"Baby DONT Cry JAPAN DEBUT SHOWCASE 'DAYBREAK'","ru":"Baby DONT Cry JAPAN DEBUT SHOWCASE 'DAYBREAK'","ko":"Baby DONT Cry JAPAN DEBUT SHOWCASE 「DAYBREAK」"},"points":{"en":["Jan 19 at duo MUSIC EXCHANGE, Shibuya, Tokyo — doors 18:15, start 19:00 JST","P NATION girl group's first solo show in Japan; Japanese debut mini album follows on Jan 20"],"es":["19 de enero en duo MUSIC EXCHANGE, Shibuya, Tokio — apertura 18:15, inicio 19:00 JST","Primer concierto en solitario en Japón del grupo de P NATION; el mini álbum de debut japonés sale el 20 de enero"],"zh":["1 月 19 日 东京涩谷 duo MUSIC EXCHANGE · 18:15 入场，19:00 开演","P NATION 女团的首场日本单独演出 · 1 月 20 日发行日本出道迷你专辑"],"ja":["1月19日 東京・渋谷 duo MUSIC EXCHANGE — OPEN 18:15 / START 19:00","P NATIONのガールグループ初の日本単独公演。1月20日に日本デビューミニアルバムを発売"],"ar":["19 يناير في duo MUSIC EXCHANGE بشيبويا، طوكيو — الأبواب 18:15 والبداية 19:00 بتوقيت JST","أول عرض منفرد في اليابان لفرقة P NATION؛ ويصدر ألبوم الديبو المصغّر الياباني في 20 يناير"],"ru":["19 января в duo MUSIC EXCHANGE, Сибуя, Токио — двери 18:15, начало 19:00 JST","Первый сольный концерт гёрл-группы P NATION в Японии; японский дебютный мини-альбом выйдет 20 января"],"ko":["1월 19일(화) 도쿄 시부야 duo MUSIC EXCHANGE · 오픈 18:15, 공연 19:00","P NATION 걸그룹의 첫 일본 단독 공연 · 1월 20일 일본 데뷔 미니앨범 발매"]}},"iv-wonder-attack-showcase":{"group":{"en":"WONDER ATTACK","es":"WONDER ATTACK","zh":"WONDER ATTACK","ja":"WONDER ATTACK","ar":"WONDER ATTACK","ru":"WONDER ATTACK","ko":"원더어택 (WONDER ATTACK)"},"groupType":"boy","mono":"WA","tint":"violet","platform":"showcase","fmt":"showcase","outlet":{"en":"Offline showcase (Ilchi Art Hall, Seoul)","es":"Showcase presencial (Ilchi Art Hall, Seúl)","zh":"线下发布会（一智艺术厅，首尔）","ja":"オフラインショーケース（イルジアートホール、ソウル）","ar":"عرض حضوري (Ilchi Art Hall، سيول)","ru":"Офлайн-шоукейс (Ilchi Art Hall, Сеул)","ko":"오프라인 쇼케이스 (일지아트홀, 서울)"},"title":{"en":"WONDER ATTACK Debut Showcase 'DEAR TOMORROW'","es":"Showcase de debut de WONDER ATTACK 'DEAR TOMORROW'","zh":"WONDER ATTACK 出道发布会《DEAR TOMORROW》","ja":"WONDER ATTACK デビューショーケース『DEAR TOMORROW』","ar":"عرض ظهور WONDER ATTACK الأول 'DEAR TOMORROW'","ru":"Дебютный шоукейс WONDER ATTACK 'DEAR TOMORROW'","ko":"WONDER ATTACK DEBUT SHOWCASE ‘DEAR TOMORROW’"},"points":{"en":["Jan 4, 20:00 KST at Ilchi Art Hall, Gangnam-gu, Seoul — release day of debut single 'DEAR TOMORROW'","Running time 100 min; all seats 33,000 KRW via Melon Ticket only"],"es":["4 de enero a las 20:00 KST en Ilchi Art Hall (Gangnam-gu, Seúl) — día de lanzamiento del sencillo 'DEAR TOMORROW'","Duración 100 min; todas las localidades a 33.000 KRW, solo en Melon Ticket"],"zh":["1 月 4 日 20:00（KST）首尔江南区 一智艺术厅 · 出道单曲《DEAR TOMORROW》发行日","时长 100 分钟 · 全场 33,000 韩元 · Melon Ticket 独家售票"],"ja":["1月4日20時(KST) ソウル・江南区 イルジアートホール — デビューシングル「DEAR TOMORROW」発売日","鑑賞時間100分・全席33,000ウォン・Melon Ticket限定販売"],"ar":["4 يناير الساعة 20:00 بتوقيت KST في Ilchi Art Hall بمنطقة غانغنام، سيول — يوم إصدار الأغنية الأولى 'DEAR TOMORROW'","المدة 100 دقيقة؛ جميع المقاعد بـ33,000 وون عبر Melon Ticket فقط"],"ru":["4 января в 20:00 KST, Ilchi Art Hall, Каннам-гу, Сеул — день выхода дебютного сингла 'DEAR TOMORROW'","Длительность 100 минут; все места 33 000 вон, только на Melon Ticket"],"ko":["1월 4일 20:00 서울 강남구 일지아트홀 · 데뷔 싱글 'DEAR TOMORROW' 발매일","관람 100분 · 전석 33,000원 · 멜론티켓 단독 판매"]}},"iv-idolradio-countdown-2027":{"group":{"en":"THE BOYZ Sunwoo & Eric (DJs) · guests POW, WHIB, TUNEXX","es":"THE BOYZ Sunwoo y Eric (DJ) · invitados POW, WHIB, TUNEXX","zh":"THE BOYZ 善旴·Eric（DJ）· 嘉宾 POW、WHIB、TUNEXX","ja":"THE BOYZ ソヌ・エリック（DJ）／ゲスト POW・WHIB・TUNEXX","ar":"THE BOYZ سونو وإريك (DJ) · الضيوف POW وWHIB وTUNEXX","ru":"THE BOYZ Сону и Эрик (DJ) · гости POW, WHIB, TUNEXX","ko":"더보이즈 선우·에릭 (DJ), 게스트 파우·휘브·튜넥스"},"groupType":"boy","mono":"IR","tint":"teal","platform":"radio","fmt":"radio","outlet":{"en":"MBC FM4U 91.9MHz · YouTube IDOL RADIO Universe","es":"MBC FM4U 91.9MHz · YouTube IDOL RADIO Universe","zh":"MBC FM4U 91.9MHz · YouTube IDOL RADIO Universe","ja":"MBC FM4U 91.9MHz・YouTube『アイドルラジオ』ユニバース","ar":"MBC FM4U 91.9MHz · قناة YouTube IDOL RADIO Universe","ru":"MBC FM4U 91.9MHz · YouTube IDOL RADIO Universe","ko":"MBC FM4U 91.9MHz · YouTube 아이돌 라디오 유니버스"},"title":{"en":"IDOL RADIO 2027 Countdown (EP#262)","es":"IDOL RADIO 2027 Countdown (EP#262)","zh":"IDOL RADIO 2027 倒计时特辑（EP#262）","ja":"アイドルラジオ 2027 カウントダウン（EP#262）","ar":"IDOL RADIO 2027 Countdown (EP#262)","ru":"IDOL RADIO 2027 Countdown (EP#262)","ko":"아이돌 라디오 2027 카운트다운 (EP#262)"},"points":{"en":["Dec 31, 22:00–01:00 KST, three-hour live special (MBC FM4U 91.9MHz and YouTube simulcast)","DJs THE BOYZ's Sunwoo & Eric; POW, WHIB and TUNEXX join from 23:00"],"es":["31 de diciembre de 22:00 a 01:00 KST, especial en directo de tres horas (MBC FM4U 91.9MHz y YouTube)","DJ: Sunwoo y Eric (THE BOYZ); POW, WHIB y TUNEXX se suman desde las 23:00"],"zh":["12 月 31 日 22:00~次日 01:00（KST）3 小时直播（MBC FM4U 91.9MHz 与 YouTube 同步）","DJ：THE BOYZ 善旴·Eric · 嘉宾 POW、WHIB、TUNEXX 23:00 起登场"],"ja":["12月31日22時〜翌1時(KST) 3時間生放送（MBC FM4U 91.9MHz・YouTube同時）","DJ：THE BOYZ ソヌ・エリック／ゲスト：POW、WHIB、TUNEXX は23時から出演"],"ar":["31 ديسمبر من 22:00 إلى 01:00 بتوقيت KST، بث مباشر خاص لثلاث ساعات (MBC FM4U 91.9MHz ويوتيوب معًا)","الدي جي: سونو وإريك من THE BOYZ؛ وينضم POW وWHIB وTUNEXX من الساعة 23:00"],"ru":["31 декабря с 22:00 до 01:00 KST, трёхчасовой прямой спецвыпуск (MBC FM4U 91.9MHz и YouTube)","Ведущие: Сону и Эрик (THE BOYZ); POW, WHIB и TUNEXX присоединятся с 23:00"],"ko":["12월 31일 22:00~새벽 1:00 3시간 생방송 (MBC FM4U 91.9MHz·유튜브 동시)","DJ 더보이즈 선우·에릭 · 게스트 파우·휘브·튜넥스 23:00부터"]}}};
+
+/* embedded fallback facts (mirrors interviews_live_real.json) */
+var INTERVIEWS_REAL_CORE = [{"id":"iv-mbc-gayo-2026","event_at_kst":"2026-12-31T20:50:00+09:00","date_note":"","status":"upcoming","source_url":"https://program.imbc.com/2026gayo"},{"id":"iv-sbs-gayo-2026","event_at_kst":"2026-12-24T16:30:00+09:00","date_note":"양일 개최: 1일차 2026-12-24 16:30 / 2일차 2026-12-25 17:30 (현장 본공연 기준, SBS 공식 홈페이지)","status":"ended","source_url":"https://gayo.sbs.co.kr/"},{"id":"iv-kbs-gayo-2026","event_at_kst":"2026-12-18T19:00:00+09:00","date_note":"","status":"ended","source_url":"https://kstar.kbs.co.kr/list_view.html?idx=415016"},{"id":"iv-iu-youquiz-375","event_at_kst":"2027-01-06T20:45:00+09:00","date_note":"","status":"upcoming","source_url":"https://tvn.cjenm.com/ko/youquizontheblock/video/"},{"id":"iv-iu-teum-73","event_at_kst":"2027-01-05T21:00:00+09:00","date_note":"","status":"upcoming","source_url":"https://programs.sbs.co.kr/enter/teum/main"},{"id":"iv-oftheblue-debut-showcase","event_at_kst":"2027-01-11T11:00:00+09:00","date_note":"같은 날 18:00 첫 미니앨범 'out of the blue' 발매","status":"upcoming","source_url":"https://isplus.com/article/view/isp202612290078"},{"id":"iv-zb1-comeback-theater","event_at_kst":null,"date_note":"2027-01-18(컴백 당일) 공개, 공개 시각 미발표. 앨범 'FINE CONTROL'은 2027-01-18 18:00 KST 발매.","status":"upcoming","source_url":"https://www.joynews24.com/view/9991947"},{"id":"iv-pippp-showcase","event_at_kst":"2027-01-11T20:00:00+09:00","date_note":"","status":"upcoming","source_url":"https://weverse.io/pippp/notice/42172"},{"id":"iv-babydontcry-jp-showcase","event_at_kst":"2027-01-19T19:00:00+09:00","date_note":"","status":"upcoming","source_url":"https://babydontcryjapan.com/news/detail/97446"},{"id":"iv-wonder-attack-showcase","event_at_kst":"2027-01-04T20:00:00+09:00","date_note":"","status":"upcoming","source_url":"https://ticket.melon.com/performance/index.htm?prodId=214535"},{"id":"iv-idolradio-countdown-2027","event_at_kst":"2026-12-31T22:00:00+09:00","date_note":"","status":"upcoming","source_url":"https://www.imbc.com/broad/radio/fm4u/idolradio/"}];
+
+function buildIv(r){
+  var x = IV_X[r.id];
+  if(!x) return null;
+  return {
+    id: r.id,
+    group: x.group,
+    groupType: x.groupType,
+    mono: x.mono,
+    tint: x.tint,
+    platform: x.platform,
+    fmt: x.fmt,
+    outlet: x.outlet,
+    url: r.source_url,
+    at: (r.event_at_kst != null && r.event_at_kst !== '') ? r.event_at_kst : null,
+    dateNote: r.date_note || '',
+    status: r.status || 'upcoming',
+    title: x.title,
+    points: x.points
+  };
+}
+var INTERVIEWS = INTERVIEWS_REAL_CORE.map(buildIv).filter(Boolean);
+
+/* translated display fields by dataset id (7 languages) */
+var MAP_X = {"sch-straykids-run-it-seoul-special":{"group":{"en":"Stray Kids","es":"Stray Kids","zh":"Stray Kids","ja":"Stray Kids","ar":"ستري كيدز","ru":"Stray Kids","ko":"스트레이 키즈 (Stray Kids)"},"groupType":"boy","eventType":"concert","mono":"SK","tint":"blue","cityKey":"citySeoul","venue":{"en":"Gocheok Sky Dome","es":"Gocheok Sky Dome","zh":"高尺天空巨蛋","ja":"高尺スカイドーム","ar":"قبة جوتشيوك سكاي دوم","ru":"Gocheok Sky Dome","ko":"고척스카이돔"},"eventName":{"en":"Stray Kids World Tour 'RUN IT SEOUL SPECIAL'","es":"Stray Kids World Tour 'RUN IT SEOUL SPECIAL'","zh":"Stray Kids World Tour《RUN IT SEOUL SPECIAL》","ja":"Stray Kids World Tour『RUN IT SEOUL SPECIAL』","ar":"Stray Kids World Tour 'RUN IT SEOUL SPECIAL'","ru":"Stray Kids World Tour 'RUN IT SEOUL SPECIAL'","ko":"Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉"},"sourceName":{"en":"Stray Kids official site notice (JYP Entertainment)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"JYP엔터테인먼트 스트레이 키즈 공식 사이트 공지"}},"sch-mamamoo-4ward-finale-seoul":{"group":{"en":"MAMAMOO","es":"MAMAMOO","zh":"MAMAMOO","ja":"MAMAMOO","ar":"مامامو","ru":"MAMAMOO","ko":"마마무 (MAMAMOO)"},"groupType":"girl","eventType":"concert","mono":"MM","tint":"pink","cityKey":"citySeoul","venue":{"en":"Ticketlink Live Arena","es":"Ticketlink Live Arena","zh":"奥林匹克公园手球馆 (Ticketlink Live Arena)","ja":"チケットリンク・ライブアリーナ","ar":"صالة تيكتلينك لايف آرينا","ru":"Ticketlink Live Arena","ko":"티켓링크 라이브 아레나"},"eventName":{"en":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","es":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","zh":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","ja":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","ar":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","ru":"MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL","ko":"마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL"},"sourceName":{"en":"Ticketlink notice (official ticket open guide)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"티켓링크 공지사항 (공식 티켓 오픈 안내)"}},"sch-sjde-ode-venture-park-popup":{"group":{"en":"SUPER JUNIOR-D&E","es":"SUPER JUNIOR-D&E","zh":"SUPER JUNIOR-D&E","ja":"SUPER JUNIOR-D&E","ar":"سوبر جونيور-D&E","ru":"SUPER JUNIOR-D&E","ko":"슈퍼주니어-D&E (SUPER JUNIOR-D&E)"},"groupType":"boy","eventType":"popup","mono":"SJ","tint":"blue","cityKey":"citySeoul","venue":{"en":"mm SEONGSU","es":"mm SEONGSU","zh":"mm 圣水 (mm SEONGSU)","ja":"mm聖水（mm SEONGSU）","ar":"mm SEONGSU","ru":"mm SEONGSU","ko":"mm성수 (mmSEONGSU)"},"eventName":{"en":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","es":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","zh":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","ja":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","ar":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","ru":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK","ko":"SUPER JUNIOR-D&E 15th POP-UP STORE : ODE-VENTURE PARK"},"sourceName":{"en":"fromm store official reservation page","es":"","zh":"","ja":"","ar":"","ru":"","ko":"fromm store 공식 예약 페이지"}},"sch-golden-disc-awards-41":{"group":{"en":"Golden Disc Awards","es":"Golden Disc Awards","zh":"金唱片大奖","ja":"ゴールデンディスクアワード","ar":"جوائز Golden Disc","ru":"Golden Disc Awards","ko":"골든디스크어워즈"},"groupType":"mixed","eventType":"award","mono":"GD","tint":"green","cityKey":"cityHanoi","venue":{"en":"VEC (Vietnam Exposition Center) outdoor stage","es":"Escenario exterior del VEC (Vietnam Exposition Center)","zh":"VEC（越南展览中心）户外特设舞台","ja":"VEC（ベトナム国際展示場）屋外特設ステージ","ar":"المسرح الخارجي في VEC (مركز فيتنام للمعارض)","ru":"Открытая сцена VEC (вьетнамский выставочный центр)","ko":"VEC (Vietnam Exposition Center) 야외 특설무대"},"eventName":{"en":"The 41st Golden Disc Awards with MBBank","es":"41.º Golden Disc Awards with MBBank","zh":"第 41 届金唱片大奖 with MBBank","ja":"第41回ゴールデンディスクアワード with MBBank","ar":"حفل جوائز Golden Disc الـ41 with MBBank","ru":"41-я церемония Golden Disc Awards with MBBank","ko":"제41회 골든디스크어워즈 with MBBank"},"sourceName":{"en":"MBC News (iMBC) · ABEMA official press release","es":"","zh":"","ja":"","ar":"","ru":"","ko":"MBC 연예뉴스(iMBC) · ABEMA 공식 보도자료"}},"sch-inkigayo-iu-20270110":{"group":{"en":"IU","es":"IU","zh":"IU","ja":"IU","ar":"IU","ru":"IU","ko":"아이유 (IU)"},"groupType":"solo","eventType":"music_show","mono":"IU","tint":"violet","cityKey":"citySeoul","venue":{"en":"SBS Prism Tower, Sangam","es":"SBS Prism Tower, Sangam","zh":"SBS Prism Tower 公开厅（上岩）","ja":"SBSプリズムタワー公開ホール（上岩）","ar":"قاعة SBS Prism Tower، سانغام","ru":"SBS Prism Tower, Сангам","ko":"SBS 프리즘타워 공개홀 (상암)"},"eventName":{"en":"SBS Inkigayo — IU (Jan 10, 2027)","es":"SBS Inkigayo — IU (10 de enero de 2027)","zh":"SBS 人气歌谣 — IU 出演（2027 年 1 月 10 日）","ja":"SBS 人気歌謡 — IU 出演（2027年1月10日）","ar":"SBS Inkigayo — IU (10 يناير 2027)","ru":"SBS Inkigayo — IU (10 января 2027 г.)","ko":"SBS 인기가요 — 아이유 출연 (2027년 1월 10일)"},"sourceName":{"en":"Berriz · IU official fanclub (Uaena) notice","es":"","zh":"","ja":"","ar":"","ru":"","ko":"Berriz · 아이유 공식 팬클럽(유애나) 공지 (아이유 공식 채널)"}},"sch-nctwish-into-the-wish-seoul":{"group":{"en":"NCT WISH","es":"NCT WISH","zh":"NCT WISH","ja":"NCT WISH","ar":"NCT WISH","ru":"NCT WISH","ko":"엔시티 위시 (NCT WISH)"},"groupType":"boy","eventType":"concert","mono":"NW","tint":"blue","cityKey":"citySeoul","venue":{"en":"Gocheok Sky Dome","es":"Gocheok Sky Dome","zh":"高尺天空巨蛋","ja":"高尺スカイドーム","ar":"قبة جوتشيوك سكاي دوم","ru":"Gocheok Sky Dome","ko":"고척스카이돔"},"eventName":{"en":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","es":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","zh":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","ja":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","ar":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","ru":"NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN SEOUL","ko":"NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL"},"sourceName":{"en":"Weverse · NCT WISH official notice (SM ENTERTAINMENT)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"Weverse · NCT WISH 공식 공지 (SM ENTERTAINMENT)"}},"sch-taeyeon-fly-seoul":{"group":{"en":"TAEYEON","es":"TAEYEON","zh":"泰妍","ja":"テヨン","ar":"تايكون","ru":"Тхэён","ko":"태연 (TAEYEON)"},"groupType":"solo","eventType":"concert","mono":"TY","tint":"violet","cityKey":"citySeoul","venue":{"en":"KSPO DOME (Olympic Gymnastics Arena)","es":"KSPO DOME (Gimnasio Olímpico)","zh":"KSPO DOME（奥林匹克体操竞技场）","ja":"KSPO DOME（オリンピック体操競技場）","ar":"KSPO DOME (صالة الأولمبيك للجمباز)","ru":"KSPO DOME (Олимпийская арена гимнастики)","ko":"KSPO DOME (올림픽체조경기장)"},"eventName":{"en":"TAEYEON CONCERT - F.L.Y. in Seoul","es":"TAEYEON CONCERT - F.L.Y. in Seoul","zh":"TAEYEON CONCERT - F.L.Y. in Seoul","ja":"TAEYEON CONCERT - F.L.Y. in Seoul","ar":"TAEYEON CONCERT - F.L.Y. in Seoul","ru":"TAEYEON CONCERT - F.L.Y. in Seoul","ko":"TAEYEON CONCERT - F.L.Y. in Seoul"},"sourceName":{"en":"Weverse · TAEYEON official notice","es":"","zh":"","ja":"","ar":"","ru":"","ko":"Weverse · TAEYEON 공식 공지"}},"sch-d-awards-2027":{"group":{"en":"D Awards","es":"D Awards","zh":"D 大奖","ja":"Dアワード","ar":"جوائز D","ru":"D Awards","ko":"디 어워즈 (D AWARDS 2027)"},"groupType":"mixed","eventType":"award","mono":"DA","tint":"green","cityKey":"cityIncheon","venue":{"en":"Namdong Gymnasium, Incheon","es":"Gimnasio de Namdong, Incheon","zh":"仁川南洞体育馆","ja":"仁川 南洞体育館","ar":"صالة نامدونغ، إنتشون","ru":"Дворец спорта Намдон, Инчхон","ko":"인천 남동체육관"},"eventName":{"en":"D Awards 2027","es":"D Awards 2027","zh":"D Awards 2027（D 大奖）","ja":"Dアワード 2027","ar":"جوائز D 2027","ru":"D Awards 2027","ko":"디 어워즈 2027 (D AWARDS 2027)"},"sourceName":{"en":"D Awards official website","es":"","zh":"","ja":"","ar":"","ru":"","ko":"D Awards 공식 홈페이지"}},"sch-ateez-zero-to-all-incheon":{"group":{"en":"ATEEZ","es":"ATEEZ","zh":"ATEEZ","ja":"ATEEZ","ar":"إيتيز","ru":"ATEEZ","ko":"에이티즈 (ATEEZ)"},"groupType":"boy","eventType":"concert","mono":"AT","tint":"blue","cityKey":"cityIncheon","venue":{"en":"NAVER ARENA at INSPIRE","es":"NAVER ARENA at INSPIRE","zh":"NAVER ARENA at INSPIRE（仁川应斯派尔）","ja":"NAVER ARENA at INSPIRE","ar":"NAVER ARENA at INSPIRE","ru":"NAVER ARENA at INSPIRE","ko":"네이버 아레나 앳 인스파이어 (NAVER ARENA at INSPIRE)"},"eventName":{"en":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","es":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","zh":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","ja":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","ar":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","ru":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON","ko":"2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON"},"sourceName":{"en":"ATEEZ official site notice (KQ Entertainment)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"KQ엔터테인먼트 ATEEZ 공식 사이트 공지"}},"sch-fromis9-fanmeeting-2027":{"group":{"en":"fromis_9","es":"fromis_9","zh":"fromis_9","ja":"fromis_9","ar":"fromis_9","ru":"fromis_9","ko":"프로미스나인 (fromis_9)"},"groupType":"girl","eventType":"fanmeeting","mono":"F9","tint":"pink","cityKey":"citySeoul","venue":{"en":"Kyung Hee University Grand Peace Hall","es":"Gran Sala de la Paz, Universidad Kyung Hee","zh":"庆熙大学和平殿堂","ja":"慶熙大学 平和の殿堂","ar":"قاعة السلام الكبرى بجامعة كيونغ هي","ru":"Гранд-холл мира, Университет Кёнхи","ko":"경희대학교 평화의전당"},"eventName":{"en":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","es":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","zh":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","ja":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","ar":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","ru":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : Friend]","ko":"2027 fromis_9 2nd FANMEETING [FROMIS ON AIR : 친구]"},"sourceName":{"en":"Ticketlink notice (official ticket open guide)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"티켓링크 공지사항 (공식 티켓 오픈 안내)"}},"sch-ive-encore-seoul":{"group":{"en":"IVE","es":"IVE","zh":"IVE","ja":"IVE","ar":"آيف","ru":"IVE","ko":"아이브 (IVE)"},"groupType":"girl","eventType":"concert","mono":"IV","tint":"pink","cityKey":"citySeoul","venue":{"en":"KSPO DOME (Olympic Gymnastics Arena)","es":"KSPO DOME (Gimnasio Olímpico)","zh":"KSPO DOME（奥林匹克体操竞技场）","ja":"KSPO DOME（オリンピック体操競技場）","ar":"KSPO DOME (صالة الأولمبيك للجمباز)","ru":"KSPO DOME (Олимпийская арена гимнастики)","ko":"KSPO DOME (올림픽체조경기장)"},"eventName":{"en":"IVE WORLD TOUR 'SHOW WHAT I AM' ENCORE","es":"IVE WORLD TOUR 'SHOW WHAT I AM' ENCORE","zh":"IVE WORLD TOUR《SHOW WHAT I AM》ENCORE","ja":"IVE WORLD TOUR『SHOW WHAT I AM』ENCORE","ar":"IVE WORLD TOUR 'SHOW WHAT I AM' ENCORE","ru":"IVE WORLD TOUR 'SHOW WHAT I AM' ENCORE","ko":"IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE"},"sourceName":{"en":"Melon Ticket official performance page (exclusive sales)","es":"","zh":"","ja":"","ar":"","ru":"","ko":"멜론티켓 공식 공연 정보 (단독판매)"}},"sch-hanteo-music-awards-2026":{"group":{"en":"Hanteo Music Awards","es":"Hanteo Music Awards","zh":"韩特音乐大奖","ja":"ハント音楽大賞","ar":"جوائز هانتيو للموسيقى","ru":"Hanteo Music Awards","ko":"한터뮤직어워즈"},"groupType":"mixed","eventType":"award","mono":"HM","tint":"green","cityKey":"cityGoyang","venue":{"en":"KINTEX Exhibition Hall 1","es":"KINTEX, Pabellón 1","zh":"KINTEX 第 1 展馆 1 厅","ja":"KINTEX 第1展示場 1ホール","ar":"قاعة 1 في مركز KINTEX للمعارض","ru":"KINTEX, выставочный зал 1","ko":"킨텍스 제1전시장 1홀"},"eventName":{"en":"34th Hanteo Music Awards 2026 (HMA 2026)","es":"34.º Hanteo Music Awards 2026 (HMA 2026)","zh":"第 34 届韩特音乐大奖 2026（HMA 2026）","ja":"第34回ハント音楽大賞 2026（HMA 2026）","ar":"جوائز هانتيو للموسيقى الـ34 لعام 2026 (HMA 2026)","ru":"34-я церемония Hanteo Music Awards 2026 (HMA 2026)","ko":"34주년 한터뮤직어워즈 2026 (HMA 2026)"},"sourceName":{"en":"Hanteo Music Awards official website · Hanteo News","es":"","zh":"","ja":"","ar":"","ru":"","ko":"34주년 한터뮤직어워즈 2026 공식 홈페이지 · 한터뉴스"}}};
+
+/* embedded fallback facts (mirrors official_schedules_real.json, chronological) */
+var SCHED_REAL_CORE = [{"id":"sch-straykids-run-it-seoul-special","lat":37.4980629,"lng":126.8670625,"event_at_kst":"2027-01-01T18:00:00+09:00","date_note":"2027-01-01(금) 18:00, 2027-01-02(토) 17:00 — 총 2회","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://straykids.jype.com/notice/b6bj5grg"},{"id":"sch-sjde-ode-venture-park-popup","lat":37.54131,"lng":127.0598727,"event_at_kst":"2027-01-02T11:00:00+09:00","date_note":"2027-01-02(토) ~ 2027-01-06(수), 매일 11:00~20:45 (fromm 공지 기준). 회차당 40명, 45분 운영.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://store.frommyarti.com/en/bundle/31455"},{"id":"sch-mamamoo-4ward-finale-seoul","lat":37.5173557,"lng":127.1262224,"event_at_kst":"2027-01-02T17:00:00+09:00","date_note":"2027-01-02(토) 17:00, 2027-01-03(일) 16:00","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://www.ticketlink.co.kr/help/notice/66663"},{"id":"sch-golden-disc-awards-41","lat":21.0865613,"lng":105.8627933,"event_at_kst":"2027-01-09T20:00:00+09:00","date_note":"2027-01-09(토)~10(일) 양일. 본편 20:00 KST(하노이 18:00), 레드카펫 18:00 KST.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://enews.imbc.com/News/RetrieveNewsInfo/517096"},{"id":"sch-inkigayo-iu-20270110","lat":37.5764972,"lng":126.8909117,"event_at_kst":"2027-01-10T15:20:00+09:00","date_note":"2027-01-10(일) 15:20 방송(SBS 인기가요 편성). 아이유 사전 녹화는 1월 4일, 인원 체크 장소는 SBS 프리즘 타워 앞. 인기가요는 12/13~1/3 결방 후 1/10 재개.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://berriz.in/ko/IU/notice/3087/"},{"id":"sch-nctwish-into-the-wish-seoul","lat":37.4980629,"lng":126.8670625,"event_at_kst":"2027-01-14T19:00:00+09:00","date_note":"2027-01-14(목) 19:00 추가 회차, 2027-01-15(금) 18:00, 2027-01-16(토) 17:00 — 총 3회","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://weverse.io/nctwish/notice/41332"},{"id":"sch-taeyeon-fly-seoul","lat":37.5191503,"lng":127.1273644,"event_at_kst":"2027-01-15T19:00:00+09:00","date_note":"2027-01-15(금) 19:00, 2027-01-16(토) 17:00, 2027-01-17(일) 17:00","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://weverse.io/taeyeon/notice/41092?hl=ko"},{"id":"sch-d-awards-2027","lat":37.4345875,"lng":126.7335833,"event_at_kst":"2027-01-16T17:30:00+09:00","date_note":"2027-01-16(토). 레드카펫 16:00, 본식 17:30 KST.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://d-awards.world/?hl=ko-KR"},{"id":"sch-ateez-zero-to-all-incheon","lat":37.4667363,"lng":126.3906251,"event_at_kst":"2027-01-22T19:00:00+09:00","date_note":"2027-01-22(금) 19:00, 2027-01-23(토) 17:00, 2027-01-24(일) 16:00","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65"},{"id":"sch-fromis9-fanmeeting-2027","lat":37.5986474,"lng":127.0527525,"event_at_kst":"2027-01-23T18:00:00+09:00","date_note":"2027-01-23(토) 18:00, 2027-01-24(일) 16:00. 24일 공연은 온라인 스트리밍 병행.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://www.ticketlink.co.kr/help/notice/66796"},{"id":"sch-ive-encore-seoul","lat":37.5191503,"lng":127.1273644,"event_at_kst":"2027-01-29T19:30:00+09:00","date_note":"2027-01-29(금) 19:30, 2027-01-30(토) 18:00, 2027-01-31(일) 16:00","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://ticket.melon.com/performance/index.htm?prodId=214368"},{"id":"sch-hanteo-music-awards-2026","lat":37.6689863,"lng":126.745887,"event_at_kst":"2027-01-29","date_note":"2027-01-29(금) 개최. 공식 홈페이지에 시작 시각은 아직 미표기.","last_official_check_at":"2026-12-31T11:15:00+09:00","source_url":"https://awards.hanteo.com/"}];
+
+function pinKey(iso){ if(!iso) return '9999'; return String(iso).length <= 10 ? (iso + 'T23:59:59') : String(iso); }
+function pinTimeSort(a, b){ var ka = pinKey(a.at), kb = pinKey(b.at); return ka < kb ? -1 : ka > kb ? 1 : 0; }
+
+function buildPin(r){
+  var x = MAP_X[r.id];
+  if(!x) return null;
+  return {
+    id: r.id,
+    lat: r.lat,
+    lng: r.lng,
+    group: x.group,
+    groupType: x.groupType,
+    eventType: x.eventType,
+    mono: x.mono,
+    tint: x.tint,
+    cityKey: x.cityKey,
+    venue: x.venue,
+    eventName: x.eventName,
+    dateNote: r.date_note || '',
+    at: (r.event_at_kst != null && r.event_at_kst !== '') ? r.event_at_kst : null,
+    checkedAt: r.last_official_check_at || '',
+    source: { name: x.sourceName, url: r.source_url }
+  };
+}
+var MAP_PINS = SCHED_REAL_CORE.map(buildPin).filter(Boolean).sort(pinTimeSort);
+
+/* ---------- map projection: REAL lat/lng → 420×320 SVG viewBox ---------- */
+var MAP_PROJ = null;
+function mapProj(){
+  if(MAP_PROJ) return MAP_PROJ;
+  var latMin = 90, latMax = -90, lngMin = 180, lngMax = -180;
+  MAP_PINS.forEach(function(p){
+    if(p.lat < latMin) latMin = p.lat; if(p.lat > latMax) latMax = p.lat;
+    if(p.lng < lngMin) lngMin = p.lng; if(p.lng > lngMax) lngMax = p.lng;
+  });
+  var padL = 46, padR = 46, padT = 90, padB = 44;
+  var kx = Math.cos((latMin + latMax) / 2 * Math.PI / 180);
+  var s = Math.min((420 - padL - padR) / ((lngMax - lngMin) * kx), (320 - padT - padB) / (latMax - latMin));
+  var x0 = padL + ((420 - padL - padR) - (lngMax - lngMin) * kx * s) / 2;
+  var y0 = padT + ((320 - padT - padB) - (latMax - latMin) * s) / 2;
+  MAP_PROJ = { latMin: latMin, latMax: latMax, lngMin: lngMin, lngMax: lngMax, kx: kx, s: s, x0: x0, y0: y0,
+    px: function(lat, lng){ return [x0 + (lng - lngMin) * kx * s, y0 + (latMax - lat) * s]; } };
+  return MAP_PROJ;
+}
+
+/* schematic land outlines in [lng, lat] — public geography only (draws the frame; pins use real coordinates) */
+var MAP_LAND = [
+  [[95,45],[131,45],[130.6,41.2],[129.7,40.1],[129.4,39.4],[129.4,38.4],[129.5,37.6],[129.4,36.8],[129.3,36.0],[129.0,35.4],[128.5,34.9],[127.9,34.6],[127.2,34.35],[126.6,34.35],[126.2,34.65],[126.4,35.3],[126.55,35.9],[126.3,36.4],[126.6,36.9],[126.35,37.3],[126.15,37.7],[125.5,37.9],[125.0,38.05],[124.6,38.5],[124.1,38.95],[123.2,39.55],[122.2,39.3],[121.2,39.0],[121.0,38.8],[121.8,38.55],[122.6,37.85],[122.2,37.35],[121.0,36.9],[120.5,36.0],[120.0,34.5],[121.0,32.5],[121.9,30.8],[121.0,28.0],[119.6,25.6],[117.0,23.5],[114.0,22.4],[110.6,21.2],[108.3,21.5],[106.8,20.8],[105.9,19.7],[105.7,18.7],[106.6,17.5],[107.6,16.5],[108.3,16.0],[108.9,15.0],[109.2,13.8],[109.3,12.5],[108.8,11.2],[107.3,10.4],[106.3,9.6],[105.0,8.7],[105.1,9.5],[105.5,10.8],[105.0,11.5],[105.7,12.4],[106.6,13.6],[107.5,14.6],[107.3,16.0],[106.5,17.1],[105.6,18.2],[104.8,18.9],[104.0,19.4],[103.2,20.0],[102.5,20.7],[101.8,21.2],[101.1,21.7],[100.4,22.3],[99.6,22.8],[98.8,23.6],[98.0,24.2],[95,24.6]],
+  [[126.2,33.5],[126.6,33.55],[126.95,33.4],[126.9,33.25],[126.5,33.2],[126.2,33.3]]
 ];
 
-/* ---------- official schedule map pins — official public venues ONLY ----------
-   Coordinates are in the 420×320 SVG viewBox (East Asia stylised map).
-   Seoul pins sit on a spider-fan around the Seoul dot (190,130) with leader lines. */
-var MAP_PINS = [
-  {
-    id:'kspo', x:181.0, y:78.8, group:'ASTRID9', groupType:'girl', mono:'A9', tint:'green', cityKey:'citySeoul',
-    checkedAt:'2026-12-30T12:25:00+09:00',
-    venue:{ en:"KSPO DOME, Olympic Park", es:"KSPO DOME, Parque Olímpico", zh:"KSPO DOME · 奥林匹克公园", ja:"KSPO DOME（オリンピック体操競技場）・オリンピック公園", ar:"KSPO DOME، حديقة الأولمبيك", ru:"KSPO DOME, Олимпийский парк", ko:"KSPO DOME (올림픽체조경기장) · 올림픽공원" },
-    schedules:[
-      { at:'2027-01-07T20:00:00+09:00', label:{ en:"Seoul show tickets open (YES24)", es:"Apertura de entradas para Seúl (YES24)", zh:"首尔场门票开售（YES24）", ja:"ソウル公演チケット発売（YES24）", ar:"فتح تذاكر حفل سيول (YES24)", ru:"Старт продаж билетов на Сеул (YES24)", ko:"서울 공연 티켓 오픈 (YES24)" } },
-      { at:'2027-02-20T18:00:00+09:00', label:{ en:"First world tour 'ORBITAL' — Seoul show", es:"Primera gira mundial 'ORBITAL' — concierto en Seúl", zh:"首次世界巡演《ORBITAL》首尔场", ja:"初ワールドツアー『ORBITAL』ソウル公演", ar:"أول جولة عالمية 'ORBITAL' — حفل سيول", ru:"Первый мировой тур 'ORBITAL' — концерт в Сеуле", ko:"첫 월드투어 'ORBITAL' 서울 공연" } }
-    ],
-    source:{ name:"X · @astrid9_official", url:"https://x.com/astrid9_official/status/2001987654321098765" }
-  },
-  {
-    id:'olymhall', x:235.9, y:105.6, group:'PRISM9', groupType:'boy', mono:'P9', tint:'blue', cityKey:'citySeoul',
-    checkedAt:'2026-12-30T21:30:00+09:00',
-    venue:{ en:"Olympic Hall, Olympic Park", es:"Olympic Hall, Parque Olímpico", zh:"奥林匹克大厅 · 奥林匹克公园", ja:"オリンピックホール・オリンピック公園", ar:"Olympic Hall، حديقة الأولمبيك", ru:"Olympic Hall, Олимпийский парк", ko:"올림픽홀 · 올림픽공원" },
-    schedules:[
-      { at:'2027-01-05T20:00:00+09:00', label:{ en:"Interpark Ticket sales open", es:"Apertura de entradas en Interpark", zh:"Interpark 门票开售", ja:"インターパークチケット発売", ar:"فتح بيع التذاكر على Interpark", ru:"Старт продаж билетов на Interpark", ko:"인터파크 티켓 오픈" } },
-      { at:'2027-02-06T19:00:00+09:00', label:{ en:"'HELIOS' first solo concert — Day 1 (Day 2: Feb 7, 17:00)", es:"Primer concierto en solitario 'HELIOS' — día 1 (día 2: 7 feb, 17:00)", zh:"《HELIOS》首次单独演唱会第 1 场（第 2 场：2 月 7 日 17:00）", ja:"『HELIOS』初単独コンサート初日（2日目：2月7日17:00）", ar:"أول حفل منفرد 'HELIOS' — اليوم الأول (اليوم الثاني: 7 فبراير 17:00)", ru:"Первый сольный концерт 'HELIOS' — день 1 (день 2: 7 февраля, 17:00)", ko:"'HELIOS' 첫 단독 콘서트 1일차 (2일차 2/7 17:00)" } }
-    ],
-    source:{ name:"Weverse · PRISM9", url:"https://weverse.io/prism9/notice/311" }
-  },
-  {
-    id:'kbs', x:227.4, y:166.1, group:'LUMEN8', groupType:'girl', mono:'LU', tint:'blue', cityKey:'citySeoul',
-    checkedAt:'2026-12-30T20:31:00+09:00',
-    venue:{ en:"KBS Yeouido Hall", es:"KBS Yeouido Hall", zh:"KBS 汝矣岛公开厅", ja:"KBS 汝矣島ホール", ar:"قاعة KBS في يوييدو", ru:"KBS Yeouido Hall", ko:"KBS 여의도 신관 공개홀" },
-    schedules:[
-      { at:'2027-01-22T18:00:00+09:00', label:{ en:"KBS2 'Music Bank' comeback stage — 'Prism Heart'", es:"Escenario de comeback en KBS2 'Music Bank' — 'Prism Heart'", zh:"KBS2《音乐银行》回归舞台 —《Prism Heart》", ja:"KBS2『ミュージックバンク』カムバックステージ — 「Prism Heart」", ar:"عرض الكومباك على KBS2 'Music Bank' — 'Prism Heart'", ru:"Камбэк-сцена на KBS2 «Music Bank» — 'Prism Heart'", ko:"KBS2 '뮤직뱅크' 컴백 무대 — 'Prism Heart'" } }
-    ],
-    source:{ name:"Weverse · LUMEN8", url:"https://weverse.io/lumen8/notice/1201" }
-  },
-  {
-    id:'seongsu', x:167.2, y:176.7, group:'ORBIT:Z', groupType:'boy', mono:'OZ', tint:'violet', cityKey:'citySeoul',
-    checkedAt:'2026-12-30T19:22:00+09:00',
-    venue:{ en:"ESFACTORY Bldg D, Seongsu-dong", es:"ESFACTORY Edificio D, Seongsu-dong", zh:"圣水 ESFACTORY D 栋", ja:"聖水 エスファクトリーD棟", ar:"ESFACTORY مبنى D، سيونغسو-دونغ", ru:"ESFACTORY корпус D, Сонсу-дон", ko:"성수 에스팩토리 D동" },
-    schedules:[
-      { at:'2027-01-03T20:00:00+09:00', label:{ en:"Entry booking opens (link announced later)", es:"Abre la reserva de entrada (enlace se anunciará después)", zh:"入场预约开放（预约链接另行公告）", ja:"入場予約開始（予約リンクは後日告知）", ar:"فتح حجز الدخول (يُعلن الرابط لاحقًا)", ru:"Открытие записи на вход (ссылка позже)", ko:"입장 예약 오픈 (예약 링크 추후 공지)" } },
-      { at:'2027-01-09T11:00:00+09:00', label:{ en:"'Tidal' pop-up store, Jan 9–14, 11:00–21:00", es:"Tienda pop-up 'Tidal', 9–14 de enero, 11:00–21:00", zh:"《Tidal》快闪店 1 月 9–14 日 11:00–21:00", ja:"「Tidal」ポップアップストア 1/9〜1/14 11:00〜21:00", ar:"متجر 'Tidal' المؤقت، 9–14 يناير، 11:00–21:00", ru:"Поп-ап 'Tidal', 9–14 января, 11:00–21:00", ko:"'Tidal' 팝업스토어 1/9~1/14 11:00~21:00" } }
-    ],
-    source:{ name:"Instagram · @orbitz_official", url:"https://www.instagram.com/orbitz_official/" }
-  },
-  {
-    id:'mcd', x:138.5, y:122.8, group:'ORBIT:Z', groupType:'boy', mono:'OZ', tint:'violet', cityKey:'citySeoul',
-    checkedAt:'2026-12-30T18:44:00+09:00',
-    venue:{ en:"CJ ENM Center Sangam · M COUNTDOWN studio", es:"CJ ENM Center Sangam · estudio de M COUNTDOWN", zh:"上岩 CJ ENM 中心 · M COUNTDOWN 演播室", ja:"上岩 CJ ENMセンター・M COUNTDOWNスタジオ", ar:"مركز CJ ENM سانغام · استوديو M COUNTDOWN", ru:"CJ ENM Center Сангам · студия M COUNTDOWN", ko:"상암 CJ ENM 센터 · M COUNTDOWN 스튜디오" },
-    schedules:[
-      { at:'2027-01-08T18:00:00+09:00', label:{ en:"'Tidal' Korean premiere stage (M COUNTDOWN)", es:"Estreno en Corea de 'Tidal' (M COUNTDOWN)", zh:"《Tidal》韩国先行公开舞台（M COUNTDOWN）", ja:"「Tidal」韓国先行公開ステージ（M COUNTDOWN）", ar:"أول عرض كوري لـ 'Tidal' (M COUNTDOWN)", ru:"Премьера 'Tidal' в Корее (M COUNTDOWN)", ko:"'Tidal' 한국 선공개 무대 (M COUNTDOWN)" } }
-    ],
-    source:{ name:"X · @orbitz_official", url:"https://x.com/orbitz_official/status/2001234567890123456" }
-  },
-  {
-    id:'tokyodome', x:332, y:170, group:'ASTRID9', groupType:'girl', mono:'A9', tint:'green', cityKey:'cityTokyo',
-    checkedAt:'2026-12-30T12:25:00+09:00',
-    venue:{ en:"Tokyo Dome", es:"Tokyo Dome", zh:"东京巨蛋", ja:"東京ドーム", ar:"طوكيو دوم", ru:"Tokyo Dome", ko:"도쿄 돔" },
-    schedules:[
-      { at:'2027-03-06T17:00:00+09:00', label:{ en:"'ORBITAL' world tour — Tokyo Dome show", es:"Gira mundial 'ORBITAL' — concierto en Tokyo Dome", zh:"《ORBITAL》世界巡演东京巨蛋场", ja:"『ORBITAL』ワールドツアー 東京ドーム公演", ar:"جولة 'ORBITAL' العالمية — حفل طوكيو دوم", ru:"Мировой тур 'ORBITAL' — концерт на Tokyo Dome", ko:"'ORBITAL' 월드투어 도쿄 돔 공연" } }
-    ],
-    source:{ name:"X · @astrid9_official", url:"https://x.com/astrid9_official/status/2001987654321098765" }
-  },
-  {
-    id:'kyocera', x:297, y:203, group:'ASTRID9', groupType:'girl', mono:'A9', tint:'green', cityKey:'cityOsaka',
-    checkedAt:'2026-12-30T12:25:00+09:00',
-    venue:{ en:"Kyocera Dome Osaka", es:"Kyocera Dome Osaka", zh:"大阪京瓷巨蛋", ja:"京セラドーム大阪", ar:"كيوسيرا دوم أوساكا", ru:"Kyocera Dome Осака", ko:"교세라 돔 오사카" },
-    schedules:[
-      { at:'2027-03-13T17:00:00+09:00', label:{ en:"'ORBITAL' world tour — Osaka show", es:"Gira mundial 'ORBITAL' — concierto en Osaka", zh:"《ORBITAL》世界巡演大阪场", ja:"『ORBITAL』ワールドツアー 大阪公演", ar:"جولة 'ORBITAL' العالمية — حفل أوساكا", ru:"Мировой тур 'ORBITAL' — концерт в Осаке", ko:"'ORBITAL' 월드투어 오사카 공연" } }
-    ],
-    source:{ name:"X · @astrid9_official", url:"https://x.com/astrid9_official/status/2001987654321098765" }
+function mapGridSVG(){
+  var pr = mapProj(), out = '';
+  for(var la = 22; la <= 38; la += 2){ var y = pr.px(la, pr.lngMin)[1]; out += '<line x1="0" y1="' + y.toFixed(1) + '" x2="420" y2="' + y.toFixed(1) + '"/>'; }
+  for(var lo = 106; lo <= 126; lo += 2){ var x = pr.px(pr.latMin, lo)[0]; out += '<line x1="' + x.toFixed(1) + '" y1="0" x2="' + x.toFixed(1) + '" y2="320"/>'; }
+  return out;
+}
+function mapTicksSVG(){
+  var pr = mapProj(), out = '';
+  for(var la = 22; la <= 38; la += 4){
+    var q = pr.px(la, pr.lngMin);
+    out += '<text class="map-tick" x="4" y="' + (q[1] + 3).toFixed(1) + '">' + la + '°N</text>';
   }
-];
+  for(var lo = 106; lo <= 126; lo += 4){
+    var q2 = pr.px(pr.latMin, lo);
+    out += '<text class="map-tick" x="' + (q2[0] + 2).toFixed(1) + '" y="316" text-anchor="middle" stroke="var(--map-sea)" stroke-width="2.4" paint-order="stroke">' + lo + '°E</text>';
+  }
+  return out;
+}
+function mapLandSVG(){
+  var pr = mapProj();
+  return MAP_LAND.map(function(poly){
+    var pts = poly.map(function(p){ var q = pr.px(p[1], p[0]); return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(' ');
+    return '<polygon points="' + pts + '"/>';
+  }).join('');
+}
 
-/* city labels on the map: [i18n key, x, y in SVG viewBox] */
-var MAP_CITY_LABELS = [
-  ['citySeoul', 190, 143],
-  ['cityTokyo', 336, 132],
-  ['cityOsaka', 290, 232]
-];
+/* pins anchored at their real projected coordinate; pins that land within 22px of each other
+   are spread on two rings around the cluster with leader lines (Seoul metro has 11 of 12). */
+function layoutPins(){
+  var pr = mapProj();
+  MAP_PINS.forEach(function(p){ var q = pr.px(p.lat, p.lng); p._tx = q[0]; p._ty = q[1]; });
+  var clusters = [];
+  MAP_PINS.forEach(function(p){
+    var hit = null;
+    for(var i = 0; i < clusters.length; i++){
+      var c = clusters[i], dx = p._tx - c.cx, dy = p._ty - c.cy;
+      if(Math.sqrt(dx * dx + dy * dy) < 22){ hit = c; break; }
+    }
+    if(!hit){ hit = { cx: p._tx, cy: p._ty, items: [] }; clusters.push(hit); }
+    hit.items.push(p);
+  });
+  clusters.forEach(function(c){
+    var mx = 0, my = 0;
+    c.items.forEach(function(p){ mx += p._tx; my += p._ty; });
+    c.cx = mx / c.items.length; c.cy = my / c.items.length;
+    var n = c.items.length;
+    if(n === 1){ var p0 = c.items[0]; p0._x = p0._tx; p0._y = p0._ty; p0._fan = false; return; }
+    var outerN = Math.ceil(n / 2), innerN = n - outerN, R1 = 64, R2 = 34;
+    c.items.forEach(function(p, i){
+      p._fan = true;
+      var R, k, total, a0;
+      if(i < outerN){ R = R1; k = i; total = outerN; a0 = -Math.PI / 2; }
+      else { R = R2; k = i - outerN; total = innerN; a0 = -Math.PI / 2 + Math.PI / innerN; }
+      var ang = a0 + k * 2 * Math.PI / total;
+      p._x = Math.max(22, Math.min(398, c.cx + R * Math.cos(ang)));
+      p._y = Math.max(22, Math.min(298, c.cy + R * Math.sin(ang)));
+    });
+  });
+  MAP_PINS.forEach(function(p){ p.x = p._x; p.y = p._y; });
+  return clusters;
+}
+function clusterCityLabel(c){
+  var seen = {}, keys = [];
+  c.items.forEach(function(p){ if(!seen[p.cityKey]){ seen[p.cityKey] = 1; keys.push(p.cityKey); } });
+  var order = ['citySeoul', 'cityIncheon', 'cityGoyang', 'cityHanoi'];
+  keys.sort(function(a, b){ return order.indexOf(a) - order.indexOf(b); });
+  return keys.map(function(k){ return T(k); }).join(' · ');
+}
+function mapLeaderSVG(){
+  var out = '';
+  MAP_PINS.forEach(function(p){
+    if(p._fan){
+      out += '<line x1="' + p._x.toFixed(1) + '" y1="' + p._y.toFixed(1) + '" x2="' + p._tx.toFixed(1) + '" y2="' + p._ty.toFixed(1) + '"/>';
+    }
+  });
+  return out;
+}
+function mapAnchorSVG(clusters){
+  var out = '';
+  clusters.forEach(function(c){
+    out += '<circle class="map-anchor" cx="' + c.cx.toFixed(1) + '" cy="' + c.cy.toFixed(1) + '" r="' + (c.items.length > 1 ? 3.2 : 2.4) + '"/>';
+  });
+  return out;
+}
 
 /* ---------- helpers ---------- */
 function artTile(mono, tint, size){
@@ -2608,19 +2594,19 @@ function pinById(id){
   return null;
 }
 
-/* ---------- render: real RSS snapshot (today 2026-12-30) ---------- */
+/* ---------- render: live RSS feed (./data/live_feed.json fetch-first → embedded snapshot fallback) ---------- */
 function renderRss(){
   var el = $('#rssSection'); if(!el) return;
   var lang = state.lang, zone = zoneById(state.tz);
-  var meta = LIVE_RSS.meta, items = LIVE_RSS.items;
-  var titleTxt = T('rssTitle').replace('{date}', meta.run_date_kst).replace('{n}', String(items.length));
+  var meta = LIVE_RSS.meta || {}, items = LIVE_RSS.items || [];
+  var titleTxt = T('rssTitle').replace('{date}', meta.run_date_kst || '').replace('{n}', String(items.length));
   var statsTxt = T('rssStats')
     .replace('{feeds}', meta.feeds_ok + '/' + meta.feeds_configured)
     .replace('{parsed}', meta.items_parsed)
     .replace('{matched}', meta.items_keyword_matched)
     .replace('{shown}', meta.items_output)
     .replace('{dedupe}', meta.duplicates_removed_by_title);
-  var gp = shiftParts(Date.parse(meta.generated_at), zone.off);
+  var gp = shiftParts(Date.parse(meta.generated_at || ''), zone.off);
   var snapTxt = T('rssSnap') + ' ' + fmtDateFull(gp, lang) + ' ' + fmtTime(gp, lang) + ' ' + zone.id;
 
   var html = '<div class="sec-head">' +
@@ -2639,11 +2625,13 @@ function renderRss(){
     var catKey = it.topic_category === 'comeback' ? 'c_comeback' : it.topic_category === 'award' ? 'rssCatAward' : 'rssCatOther';
     var sl = (it.source_lang || 'ko').toLowerCase();
     var host = hostOf(it.source_url);
+    var rumor = it.is_rumor === true;
     html += '<article class="rss-item" data-rss-idx="' + i + '">' +
       '<div class="rss-meta">' +
         '<span class="badge rsssrc">' + esc(it.source_name) + '</span>' +
         '<span class="badge rsslang" lang="' + (sl === 'ko' ? 'ko' : 'en') + '">' + esc(sl.toUpperCase()) + '</span>' +
         '<span class="badge rsscat">' + esc(T(catKey)) + '</span>' +
+        (rumor ? '<span class="badge warn rssunconf">' + IC.alert + '<span>' + esc(T('rssUnconfirmed')) + '</span></span>' : '') +
       '</div>' +
       '<h4 class="rss-title" dir="auto" lang="' + (sl === 'ko' ? 'ko' : 'en') + '">' + esc(it.raw_title) + '</h4>' +
       (it.raw_summary ? '<p class="rss-sum" dir="auto" lang="' + (sl === 'ko' ? 'ko' : 'en') + '">' + esc(it.raw_summary) + '</p>' : '') +
@@ -2657,43 +2645,80 @@ function renderRss(){
   el.innerHTML = html;
 }
 
-/* ---------- render: interviews · live ---------- */
+/* header line: "RSS updated <date> · N items" (follows the selected time zone) */
+function renderRssUpd(){
+  var el = $('#rssUpd'); if(!el) return;
+  var meta = LIVE_RSS.meta || {};
+  var ms = Date.parse(meta.generated_at || '');
+  if(isNaN(ms)){ el.innerHTML = ''; return; }
+  var zone = zoneById(state.tz), lang = state.lang, lp = shiftParts(ms, zone.off);
+  var when = fmtDateFull(lp, lang) + ' ' + fmtTime(lp, lang) + ' ' + zone.id;
+  var txt = T('rssUpdated').replace('{date}', when).replace('{n}', String((LIVE_RSS.items || []).length));
+  el.innerHTML = '<i class="livedot" aria-hidden="true"></i><bdi>' + esc(txt) + '</bdi>';
+}
+
+/* ---------- render: interviews · live (real official data) ---------- */
+function localOr(v, lang){ return (v && (v[lang] || v.en)) || ''; }
 function ivFmtLabel(it){
   if(it.fmt === 'article') return T('ivFmtArticle');
   if(it.fmt === 'tv') return T('ivFmtTv');
   if(it.fmt === 'radio') return T('ivFmtRadio');
   if(it.fmt === 'video') return T('ivFmtVideo');
+  if(it.fmt === 'showcase') return T('ivFmtShowcase');
   return T('ivFmtLive');
 }
+function ivGroupBadge(t){
+  if(t === 'boy') return T('gb_short');
+  if(t === 'girl') return T('gg_short');
+  if(t === 'solo') return T('gs_short');
+  return T('gm_short');
+}
+function ivTimeMs(iso){
+  if(!iso) return null;
+  if(String(iso).length <= 10) return kstToMs(+iso.slice(0,4), +iso.slice(5,7), +iso.slice(8,10), 0, 0);
+  return Date.parse(iso);
+}
+function ivWhenHTML(it, zone, lang){
+  if(!it.at){
+    return '<div class="iv-when one"><div class="iv-wcol"><span class="iv-wk">' + esc(T('ivWhen')) + '</span><span class="iv-wv"><bdi lang="ko" dir="auto">' + esc(it.dateNote || '') + '</bdi></span></div></div>';
+  }
+  var dateOnly = String(it.at).length <= 10;
+  var ms = ivTimeMs(it.at);
+  var kp = shiftParts(ms, 540), lp = shiftParts(ms, zone.off);
+  var kTxt = fmtDateFull(kp, lang) + (dateOnly ? '' : ' ' + fmtTime(kp, lang));
+  var lTxt = fmtDateFull(lp, lang) + (dateOnly ? '' : ' ' + fmtTime(lp, lang));
+  if(zone.off === 540){
+    return '<div class="iv-when one"><div class="iv-wcol"><span class="iv-wk">KST</span><span class="iv-wv"><bdi>' + esc(kTxt) + '</bdi></span></div></div>';
+  }
+  return '<div class="iv-when">' +
+    '<div class="iv-wcol"><span class="iv-wk">KST</span><span class="iv-wv"><bdi>' + esc(kTxt) + '</bdi></span></div>' +
+    '<span class="iv-arrow flip">' + IC.arrow + '</span>' +
+    '<div class="iv-wcol"><span class="iv-wk">' + esc(zone.id + ' · ' + T('localCol')) + '</span><span class="iv-wv blue"><bdi>' + esc(lTxt) + '</bdi></span></div>' +
+    '</div>';
+}
 function ivCardHTML(it, now, zone, lang){
-  var ms = Date.parse(it.at), kp = shiftParts(ms, 540), lp = shiftParts(ms, zone.off);
-  var upcoming = !!(it.upcoming && ms > now);
+  var ms = ivTimeMs(it.at);
+  var upcoming = it.status === 'upcoming' && (ms == null || ms > now);
   var platLbl = T('plat_' + it.platform);
   var pts = (it.points && (it.points[lang] || it.points.en)) || [];
   var host = hostOf(it.url);
   var lenLbl = it.mins != null ? T('ivLenMin').replace('{n}', String(it.mins)) : (it.pages != null ? T('ivPages').replace('{n}', String(it.pages)) : '');
-  var whenBlock;
-  if(zone.off === 540){
-    whenBlock = '<div class="iv-when one"><div class="iv-wcol"><span class="iv-wk">KST</span><span class="iv-wv"><bdi>' + esc(fmtDateFull(kp, lang) + ' ' + fmtTime(kp, lang)) + '</bdi></span></div></div>';
-  } else {
-    whenBlock = '<div class="iv-when">' +
-      '<div class="iv-wcol"><span class="iv-wk">KST</span><span class="iv-wv"><bdi>' + esc(fmtDateFull(kp, lang) + ' ' + fmtTime(kp, lang)) + '</bdi></span></div>' +
-      '<span class="iv-arrow flip">' + IC.arrow + '</span>' +
-      '<div class="iv-wcol"><span class="iv-wk">' + esc(zone.id + ' · ' + T('localCol')) + '</span><span class="iv-wv blue"><bdi>' + esc(fmtDateFull(lp, lang) + ' ' + fmtTime(lp, lang)) + '</bdi></span></div>' +
-      '</div>';
-  }
+  var outletTxt = (typeof it.outlet === 'string') ? it.outlet : localOr(it.outlet, lang);
+  var titleTxt = (it.title && (it.title[lang] || it.title.en)) || it.id;
   return '<article class="iv-card" data-iv="' + it.id + '" data-iv-group="' + it.groupType + '" data-iv-plat="' + it.platform + '">' +
     '<div class="iv-top">' + artTile(it.mono, it.tint, 56) +
       '<div class="iv-head">' +
-        '<div class="iv-meta"><span class="plat">' + esc(platLbl) + '</span><span class="gtype">' + esc(T(it.groupType === 'boy' ? 'gb_short' : 'gg_short')) + '</span>' +
+        '<div class="iv-meta"><span class="plat">' + esc(platLbl) + '</span><span class="gtype">' + esc(ivGroupBadge(it.groupType)) + '</span>' +
           '<span class="iv-state ' + (upcoming ? 'up' : 'done') + '">' + esc(T(upcoming ? 'ivUpcoming' : 'ivEnded')) + '</span></div>' +
-        '<h3 class="iv-title">' + esc(it.title[lang] || it.title.en) + '</h3>' +
-        '<div class="iv-group"><b>' + esc(it.group) + '</b></div>' +
-        '<div class="iv-outlet">' + esc(it.outlet) + '</div>' +
+        '<h3 class="iv-title">' + esc(titleTxt) + '</h3>' +
+        '<div class="iv-group"><b>' + esc(localOr(it.group, lang)) + '</b></div>' +
+        '<div class="iv-outlet">' + esc(outletTxt) + '</div>' +
       '</div>' +
     '</div>' +
-    whenBlock +
-    '<div class="iv-chips"><span class="iv-chip">' + esc(lenLbl) + '</span><span class="iv-chip">' + esc(ivFmtLabel(it)) + '</span><span class="iv-chip">' + esc(platLbl) + '</span></div>' +
+    ivWhenHTML(it, zone, lang) +
+    (it.at && it.dateNote ? '<p class="iv-note" lang="ko" dir="auto">' + esc(it.dateNote) + '</p>' : '') +
+    '<div class="iv-chips">' + (lenLbl ? '<span class="iv-chip">' + esc(lenLbl) + '</span>' : '') +
+      '<span class="iv-chip">' + esc(ivFmtLabel(it)) + '</span><span class="iv-chip">' + esc(platLbl) + '</span></div>' +
     '<div class="iv-key"><div class="iv-key-h">' + esc(T('ivKey')) + '</div><ul class="iv-pts">' +
       pts.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join('') +
     '</ul></div>' +
@@ -2703,10 +2728,13 @@ function ivCardHTML(it, now, zone, lang){
 function renderLive(){
   var host = $('#liveList'); if(!host) return;
   var lang = state.lang, zone = zoneById(state.tz), now = Date.now();
-  var plats = ['all','iglive','ytlive','weverse','tv','radio','magazine'];
+  var allPlats = ['iglive','ytlive','weverse','tv','radio','showcase','magazine'];
+  var present = allPlats.filter(function(p){ return INTERVIEWS.some(function(it){ return it.platform === p; }); });
+  var plats = ['all'].concat(present);
+  if(plats.indexOf(state.livePlat) < 0) state.livePlat = 'all';
   var byGender = INTERVIEWS.filter(function(it){ return state.gender === 'all' || it.groupType === state.gender; });
   var counts = { all: byGender.length };
-  plats.slice(1).forEach(function(p){ counts[p] = byGender.filter(function(it){ return it.platform === p; }).length; });
+  present.forEach(function(p){ counts[p] = byGender.filter(function(it){ return it.platform === p; }).length; });
   var platRow = $('#livePlatRow');
   if(platRow){
     platRow.innerHTML = plats.map(function(p){
@@ -2718,27 +2746,56 @@ function renderLive(){
   host.innerHTML = list.length ? list.map(function(it){ return ivCardHTML(it, now, zone, lang); }).join('') : '<p class="empty">' + esc(T('ivEmpty')) + '</p>';
 }
 
-/* ---------- render: official schedule map ---------- */
+/* ---------- render: official schedule map (real public-venue coordinates) ---------- */
+function pinGroupLabel(p){ return localOr(p.group, state.lang); }
+function pinEventLabel(p){ return localOr(p.eventName, state.lang) || p.id; }
+function mapTimeBlock(iso, zone, lang){
+  if(!iso) return '';
+  var dateOnly = String(iso).length <= 10;
+  var ms = dateOnly ? kstToMs(+iso.slice(0,4), +iso.slice(5,7), +iso.slice(8,10), 0, 0) : Date.parse(iso);
+  if(isNaN(ms)) return '';
+  var kp = shiftParts(ms, 540), lp = shiftParts(ms, zone.off);
+  var kTxt = fmtDateFull(kp, lang) + (dateOnly ? '' : ' ' + fmtTime(kp, lang));
+  var lTxt = fmtDateFull(lp, lang) + (dateOnly ? '' : ' ' + fmtTime(lp, lang));
+  if(zone.off === 540) return '<span class="pin-st"><b>KST</b><bdi>' + esc(kTxt) + '</bdi></span>';
+  return '<span class="pin-st"><b>KST</b><bdi>' + esc(kTxt) + '</bdi></span>' +
+         '<span class="pin-st"><b>' + esc(zone.id) + '</b><bdi>' + esc(lTxt) + '</bdi></span>';
+}
+function pinTypeBadge(t){
+  if(t === 'boy') return T('g_boy');
+  if(t === 'girl') return T('g_girl');
+  if(t === 'solo') return T('g_solo');
+  return T('g_mixed');
+}
 function renderMap(){
   var pinsEl = $('#mapPins'); if(!pinsEl) return;
-  var lang = state.lang, zone = zoneById(state.tz), now = Date.now();
-  var leaders = '';
+  var lang = state.lang, zone = zoneById(state.tz);
+  var clusters = layoutPins();
+  var grid = $('#mapGrid'), land = $('#mapLand'), ticks = $('#mapTicks'), leaders = $('#mapLeaders'), anchors = $('#mapAnchors');
+  if(grid) grid.innerHTML = mapGridSVG();
+  if(land) land.innerHTML = mapLandSVG();
+  if(ticks) ticks.innerHTML = mapTicksSVG();
+  if(leaders) leaders.innerHTML = mapLeaderSVG();
+  if(anchors) anchors.innerHTML = mapAnchorSVG(clusters);
+
   var html = '';
   MAP_PINS.forEach(function(pin, i){
     var xp = (pin.x / 420 * 100).toFixed(3), yp = (pin.y / 320 * 100).toFixed(3);
     var sel = state.pinId === pin.id;
-    var venue = pin.venue[lang] || pin.venue.en;
-    if(pin.cityKey === 'citySeoul'){
-      leaders += '<line x1="' + pin.x + '" y1="' + pin.y + '" x2="190" y2="130"/>';
-    }
-    html += '<button type="button" class="pin g-' + pin.groupType + '" data-pin="' + pin.id + '" aria-pressed="' + (sel ? 'true' : 'false') + '" aria-label="' + esc(venue + ' · ' + pin.group) + '" style="left:' + xp + '%;top:' + yp + '%"><span class="pin-dot">' + (i + 1) + '</span></button>';
+    var venue = localOr(pin.venue, lang);
+    html += '<button type="button" class="pin g-' + pin.groupType + '" data-pin="' + pin.id + '" aria-pressed="' + (sel ? 'true' : 'false') + '" aria-label="' + esc(pinEventLabel(pin) + ' · ' + venue) + '" style="left:' + xp + '%;top:' + yp + '%"><span class="pin-dot">' + (i + 1) + '</span></button>';
   });
-  MAP_CITY_LABELS.forEach(function(l){
-    html += '<span class="maplabel" style="left:' + (l[1] / 420 * 100).toFixed(2) + '%;top:' + (l[2] / 320 * 100).toFixed(2) + '%">' + esc(T(l[0])) + '</span>';
+  clusters.forEach(function(c){
+    var lbl = clusterCityLabel(c);
+    if(!lbl) return;
+    if(c.items.length > 1){
+      html += '<span class="maplabel city c-right" style="left:' + ((c.cx - 70) / 420 * 100).toFixed(2) + '%;top:' + (c.cy / 320 * 100).toFixed(2) + '%">' + esc(lbl) + '</span>';
+    } else {
+      var p0 = c.items[0];
+      html += '<span class="maplabel city" style="left:' + ((p0._x + 22) / 420 * 100).toFixed(2) + '%;top:' + (p0._y / 320 * 100).toFixed(2) + '%;transform:translate(0,-50%)">' + esc(lbl) + '</span>';
+    }
   });
   pinsEl.innerHTML = html;
-  var lEl = $('#mapLeaders');
-  if(lEl) lEl.innerHTML = leaders;
 
   var dEl = $('#mapDetail'); if(!dEl) return;
   var pin = pinById(state.pinId);
@@ -2758,31 +2815,22 @@ function renderMap(){
       '<div class="pin-checkcol"><span class="pin-ck">' + esc(zone.id + ' · ' + T('localCol')) + '</span><span class="pin-cv blue"><bdi>' + esc(fmtDateFull(clp, lang) + ' ' + fmtTime(clp, lang)) + '</bdi></span></div>' +
       '</div>';
   }
-  var scheds = pin.schedules.slice().sort(function(a, b){ return Date.parse(a.at) - Date.parse(b.at); });
-  var schedHTML = scheds.map(function(s){
-    var sm = Date.parse(s.at), skp = shiftParts(sm, 540), slp = shiftParts(sm, zone.off);
-    var times;
-    if(zone.off === 540){
-      times = '<span class="pin-st"><b>KST</b><bdi>' + esc(fmtDateFull(skp, lang) + ' ' + fmtTime(skp, lang)) + '</bdi></span>';
-    } else {
-      times = '<span class="pin-st"><b>KST</b><bdi>' + esc(fmtDateFull(skp, lang) + ' ' + fmtTime(skp, lang)) + '</bdi></span>' +
-              '<span class="pin-st"><b>' + esc(zone.id) + '</b><bdi>' + esc(fmtDateFull(slp, lang) + ' ' + fmtTime(slp, lang)) + '</bdi></span>';
-    }
-    return '<div class="pin-scheditem"><div class="pin-sl">' + esc(s.label[lang] || s.label.en) + '</div>' + times + '</div>';
-  }).join('');
-
   dEl.innerHTML = '<article class="pin-card" data-pin-card="' + pin.id + '">' +
     '<div class="pin-head">' + artTile(pin.mono, pin.tint, 56) +
       '<div class="pin-headmain">' +
-        '<div class="pin-meta"><span class="gtype">' + esc(T(pin.groupType === 'boy' ? 'g_boy' : 'g_girl')) + '</span><span class="badge official">' + esc(T('mapOfficialTag')) + '</span></div>' +
-        '<h3 class="pin-title">' + esc(pin.group) + '</h3>' +
-        '<div class="pin-venue"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>' + esc((pin.venue[lang] || pin.venue.en) + ' · ' + T(pin.cityKey)) + '</span></div>' +
+        '<div class="pin-meta"><span class="gtype">' + esc(pinTypeBadge(pin.groupType)) + '</span><span class="badge temp">' + esc(T('et_' + pin.eventType)) + '</span><span class="badge official">' + esc(T('mapOfficialTag')) + '</span></div>' +
+        '<h3 class="pin-title">' + esc(pinEventLabel(pin)) + '</h3>' +
+        '<div class="pin-group">' + esc(pinGroupLabel(pin)) + '</div>' +
+        '<div class="pin-venue"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>' + esc(localOr(pin.venue, lang) + ' · ' + T(pin.cityKey)) + '</span></div>' +
       '</div>' +
     '</div>' +
     '<div class="pin-rows">' +
       '<div class="pin-row"><div class="pin-row-k">' + esc(T('mapChecked')) + '</div>' + checkBlock + '</div>' +
-      '<div class="pin-row"><div class="pin-row-k">' + esc(T('mapNext')) + '</div><div class="pin-sched">' + schedHTML + '</div></div>' +
-      '<div class="pin-row"><div class="pin-row-k">' + esc(T('mapSource')) + '</div><div class="pin-srcname"><bdi>' + esc(pin.source.name) + '</bdi></div>' +
+      '<div class="pin-row"><div class="pin-row-k">' + esc(T('mapNext')) + '</div>' +
+        (pin.at ? '<div class="pin-sched"><div class="pin-scheditem">' + mapTimeBlock(pin.at, zone, lang) + '</div></div>' : '') +
+        (pin.dateNote ? '<div class="pin-sl" lang="ko" dir="auto">' + esc(pin.dateNote) + '</div>' : '') +
+      '</div>' +
+      '<div class="pin-row"><div class="pin-row-k">' + esc(T('mapSource')) + '</div><div class="pin-srcname"><bdi>' + esc(localOr(pin.source.name, lang)) + '</bdi></div>' +
         '<a class="pin-srclink" href="' + esc(pin.source.url) + '" target="_blank" rel="noopener">' + IC.link + '<span>' + esc(T('mapOpenSource')) + ' · ' + esc(hostOf(pin.source.url)) + '</span>' + IC.ext + '</a></div>' +
     '</div>' +
   '</article>';
@@ -2820,12 +2868,14 @@ function setTab(tab){
 function renderAll(){
   applyLangAttrs();
   applyI18n();
+  document.title = SITE_NAME + ' — ' + T('docTitle');
   renderLangSeg();
   renderTzRow();
   renderGenderSeg();
   renderTicker();
   renderNextUp();
   renderRss();
+  renderRssUpd();
   renderFilters();
   renderFeed();
   renderLive();
@@ -2974,9 +3024,71 @@ window.addEventListener('resize', function(){ /* layout is CSS-driven */ });
 
 /* ---------- boot ---------- */
 $('#logo').innerHTML = esc(SITE_NAME.slice(0, -1)) + '<span class="logo-k">' + esc(SITE_NAME.slice(-1)) + '</span>';
-document.title = SITE_NAME + ' — K-Pop Live Feed';
 renderAll();
 setInterval(tick, 1000);
+
+/* ---------- live data layer: fetch ./data/*.json first, quietly keep the embedded copies on any failure ---------- */
+(function liveData(){
+  if(typeof fetch !== 'function' || location.protocol === 'file:') return;   // file:// preview / mini-app → embedded data stays
+  var opts = { cache: 'no-store' };
+
+  /* 1) RSS live feed → project to LIVE_RSS {meta, items} (contract: collector/LIVE_FEED_CONTRACT.md) */
+  fetch('./data/live_feed.json', opts)
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){
+      var st = d.stats || {};
+      var items = (d.items || []).filter(function(it){ return it && it.source_url && it.source_posted_at; });
+      if(!items.length) throw new Error('empty feed');
+      LIVE_RSS = {
+        meta: {
+          run_date_kst: d.run_date_kst, generated_at: d.generated_at,
+          feeds_configured: st.feeds_configured, feeds_ok: st.feeds_ok,
+          items_parsed: st.items_parsed, items_keyword_matched: st.items_keyword_matched,
+          items_output: st.items_output, duplicates_removed_by_title: st.duplicates_removed_by_title
+        },
+        items: items.map(function(it){
+          return {
+            source_name: it.source_name, source_lang: it.source_lang, source_url: it.source_url,
+            source_posted_at: it.source_posted_at, raw_title: it.raw_title, raw_summary: it.raw_summary || '',
+            category: it.category, topic_category: it.topic_category, is_rumor: !!it.is_rumor
+          };
+        })
+      };
+      renderRss();
+      renderRssUpd();
+    })
+    .catch(function(){ /* offline / 404 / bad JSON → embedded snapshot stays */ });
+
+  /* 2) real official interviews & live (11) — facts refreshed, 7-language fields kept by id */
+  fetch('./data/interviews_live_real.json', opts)
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){
+      var list = (d.items || []).map(buildIv).filter(Boolean);
+      if(!list.length) throw new Error('empty interviews');
+      INTERVIEWS = list;
+      renderLive();
+    })
+    .catch(function(){});
+
+  /* 3) real official schedules (12) — real public-venue coordinates */
+  fetch('./data/official_schedules_real.json', opts)
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){
+      var list = (d.items || []).map(buildPin).filter(Boolean).sort(pinTimeSort);
+      if(!list.length) throw new Error('empty schedules');
+      MAP_PINS = list;
+      MAP_PROJ = null;
+      renderMap();
+    })
+    .catch(function(){});
+})();
+
+/* ---------- Service Worker (relative paths → works at / and /firstk/) ---------- */
+if('serviceWorker' in navigator){
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function(){});
+  });
+}
 </script>
 </body>
 </html>

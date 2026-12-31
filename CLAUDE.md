@@ -33,8 +33,10 @@
    - X / Instagram / IG Live / Weverse → **semi-automated URL paste Fast Queue** until paid APIs are justified by user growth/revenue.
 
 ## Repository Map
-- `index.html` — Single-file responsive web app & PWA entry (`<html data-wide>`, 5 tabs: Feed w/ live RSS snapshot · Interviews/Live · Official Schedule Map · Fast Queue · More[Alerts+32-item Checklist])
+- `index.html` — Single-file responsive web app & PWA entry (`<html data-wide>`, 5 tabs: Feed w/ live RSS · Interviews/Live · Official Schedule Map · Fast Queue · More[Alerts+32-item Checklist]). v2.1 fetches `data/live_feed.json` (50-item live RSS), `data/interviews_live_real.json` (11) and `data/official_schedules_real.json` (12) with 7-language embedded fallbacks; links manifest/icons/SW.
 - `manifest.json` — PWA app manifest (installable on iOS/Android home screen)
+- `sw.js` + `icons/` — Service Worker (network-first data + shell cache) and PWA icons (192/512 any+maskable, apple-touch-icon)
+- `data/live_feed.json` — live RSS output refreshed by `.github/workflows/firstk-rss-sync.yml` (30 min); `data/interviews_live_real.json` · `data/official_schedules_real.json` — verified official items (official public venues only)
 - `schema.sql` — PostgreSQL 13+ / Supabase immutable relational schema (`schema.sqlite.sql` local mirror)
 - `schema.json` — JSON Schema Draft 2020-12 for gate input/output bundles
 - `gate/verify_gate.py` — Stdlib Python publish-blocking QA gate & KST→UTC/EST/PST/JST/WIB DST converter
@@ -50,7 +52,7 @@ python3 tests/run_trap_tests.py
 python3 tests/check_sql.py
 ```
 If `index.html` is edited, verify JS syntax and confirm:
-- 6 languages switch cleanly (`ar` sets `dir="rtl"`)
+- 7 languages switch cleanly (`ar` sets `dir="rtl"`)
 - `boy_group` / `girl_group` filter works
 - Zero external unapproved CDN/font requests when offline, or explicitly list any CDN added later
 - No `alert()`, `confirm()`, or `prompt()` calls

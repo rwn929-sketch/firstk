@@ -1,0 +1,84 @@
+# FirstK — $0 RSS live feed sync (GitHub Actions schedule)
+#
+# Repo root == FirstK site root (index.html, collector/, data/, gate/, tests/).
+# Triggers: every 30 minutes (UTC cron) + manual workflow_dispatch.
+# Cost: $0 — public repo standard GitHub-hosted runners are free, no secrets,
+#       no paid API. Public RSS feeds only (GET), stdlib Python only.
+#
+# What it does
+#   1. Offline unit tests (tests/test_rss_collector.py, 24 tests)
+#   2. collector/rss_collector.py -> data/live_feed.json (24h window, capped)
+#   3. Refuses to commit an empty feed
+#   4. Commits + pushes ONLY when data/live_feed.json actually changed
+#      ("[bot] Update live_feed.json"); GitHub Pages then redeploys the site.
+#   No "[skip ci]" tag is used. Pushes made with the workflow GITHUB_TOKEN do
+#   not re-trigger this workflow, so there is no loop; the Pages build still
+#   runs on the new commit.
+#
+# Free-tier notes (verified 2026-12-30, collector/DEPLOY_FREE_CRON.md):
+#   - Scheduled workflows run only from the default branch (main).
+#   - GitHub's shortest schedule interval is 5 minutes; scheduled runs can be
+#     delayed or dropped at busy times (top of the hour is worst).
+#   - Public repo: schedules pause after 60 days without repository activity.
+name: firstk-rss-sync
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: firstk-rss-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Offline unit tests (collector + dispatch formatter)
+        run: python3 -m unittest discover -s tests -p "test_rss_collector.py"
+
+      - name: Collect free RSS feeds -> data/live_feed.json
+        run: |
+          python3 collector/rss_collector.py \
+            --output data/live_feed.json \
+            --max-items 50 --per-source 10 --max-age-hours 24
+
+      - name: Validate output (never publish an empty feed)
+        run: |
+          python3 - <<'PY'
+          import json
+          with open("data/live_feed.json", encoding="utf-8") as fh:
+              doc = json.load(fh)
+          stats = doc.get("stats") or {}
+          n = int(stats.get("items_output") or 0)
+          assert isinstance(doc.get("items"), list) and n > 0, \
+              "data/live_feed.json has 0 items - refusing to commit"
+          print("live_feed.json items_output=%d feeds_ok=%s/%s generated_at=%s" % (
+              n, stats.get("feeds_ok"), stats.get("feeds_configured"), doc.get("generated_at")))
+          PY
+
+      - name: Commit and push only when data/live_feed.json changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live_feed.json
+          if git diff --cached --quiet -- data/live_feed.json; then
+            echo "No change in data/live_feed.json — skipping commit."
+            exit 0
+          fi
+          git commit -m "[bot] Update live_feed.json"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "generator": "firstk-schedule-lifecycle",
   "generator_version": "1.0.0",
-  "generated_at": "2027-01-01T20:48:45+09:00",
-  "now_kst": "2027-01-01T20:48:45+09:00",
+  "generated_at": "2027-01-01T21:44:58+09:00",
+  "now_kst": "2027-01-01T21:44:58+09:00",
   "today_kst": "2027-01-01",
   "timezone": "Asia/Seoul",
   "sources": {
@@ -33,8 +33,8 @@
   ],
   "counts": {
     "total": 23,
-    "LIVE": 1,
-    "UPCOMING": 17,
+    "LIVE": 0,
+    "UPCOMING": 18,
     "TBD": 1,
     "PAST": 4
   },
@@ -48,57 +48,13 @@
     },
     "schedules": {
       "total": 12,
-      "LIVE": 1,
-      "UPCOMING": 11,
+      "LIVE": 0,
+      "UPCOMING": 12,
       "TBD": 0,
       "PAST": 0
     }
   },
   "items": [
-    {
-      "id": "sch-straykids-run-it-seoul-special",
-      "artist": "스트레이 키즈 (Stray Kids)",
-      "group_type": "boy_group",
-      "event_name_kr": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-      "event_name_en": "Stray Kids World Tour 'RUN IT SEOUL SPECIAL'",
-      "event_type": "concert",
-      "venue_name": "고척스카이돔",
-      "venue_name_en": "Gocheok Sky Dome",
-      "city": "서울",
-      "city_en": "Seoul",
-      "country": "대한민국",
-      "country_en": "South Korea",
-      "lat": 37.4980629,
-      "lng": 126.8670625,
-      "event_at_kst": "2027-01-01T18:00:00+09:00",
-      "date_note": "2027-01-01(금) 18:00, 2027-01-02(토) 17:00 — 총 2회",
-      "last_official_check_at": "2026-12-31T11:15:00+09:00",
-      "source_name": "JYP엔터테인먼트 스트레이 키즈 공식 사이트 공지",
-      "source_url": "https://straykids.jype.com/notice/b6bj5grg",
-      "supporting_urls": [
-        "https://www.yna.co.kr/view/AKR20261125094500005"
-      ],
-      "raw_kr": "Stray Kids(스트레이 키즈) World Tour / 2027.01.01 FRI 6PM / 2027.01.02 SAT 5PM / @ GOCHEOK SKY DOME / 티켓 오픈: 팬클럽 선예매 2026.12.07, 일반예매 2026.12.09",
-      "address_for_coords": "서울특별시 구로구 경인로 430 (고척스카이돔)",
-      "coords_source": "Google Maps geocode (2026-12-31)",
-      "verified_official": true,
-      "uid": "sch:sch-straykids-run-it-seoul-special",
-      "dataset": "schedules",
-      "source_id": "sch-straykids-run-it-seoul-special",
-      "status": "LIVE",
-      "dday": 0,
-      "dday_label": "LIVE",
-      "has_time": true,
-      "today_kst": "2027-01-01",
-      "event_start_kst": "2027-01-01T18:00:00+09:00",
-      "event_start_utc": "2027-01-01T09:00:00+00:00",
-      "event_end_kst": "2027-01-01T21:00:00+09:00",
-      "sessions_kst": [
-        "2027-01-01T18:00:00+09:00",
-        "2027-01-02T17:00:00+09:00"
-      ],
-      "live_window_minutes": 180
-    },
     {
       "id": "sch-sjde-ode-venture-park-popup",
       "artist": "슈퍼주니어-D&E (SUPER JUNIOR-D&E)",
@@ -141,6 +97,50 @@
         "2027-01-02T11:00:00+09:00"
       ],
       "live_window_minutes": 600
+    },
+    {
+      "id": "sch-straykids-run-it-seoul-special",
+      "artist": "스트레이 키즈 (Stray Kids)",
+      "group_type": "boy_group",
+      "event_name_kr": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
+      "event_name_en": "Stray Kids World Tour 'RUN IT SEOUL SPECIAL'",
+      "event_type": "concert",
+      "venue_name": "고척스카이돔",
+      "venue_name_en": "Gocheok Sky Dome",
+      "city": "서울",
+      "city_en": "Seoul",
+      "country": "대한민국",
+      "country_en": "South Korea",
+      "lat": 37.4980629,
+      "lng": 126.8670625,
+      "event_at_kst": "2027-01-01T18:00:00+09:00",
+      "date_note": "2027-01-01(금) 18:00, 2027-01-02(토) 17:00 — 총 2회",
+      "last_official_check_at": "2026-12-31T11:15:00+09:00",
+      "source_name": "JYP엔터테인먼트 스트레이 키즈 공식 사이트 공지",
+      "source_url": "https://straykids.jype.com/notice/b6bj5grg",
+      "supporting_urls": [
+        "https://www.yna.co.kr/view/AKR20261125094500005"
+      ],
+      "raw_kr": "Stray Kids(스트레이 키즈) World Tour / 2027.01.01 FRI 6PM / 2027.01.02 SAT 5PM / @ GOCHEOK SKY DOME / 티켓 오픈: 팬클럽 선예매 2026.12.07, 일반예매 2026.12.09",
+      "address_for_coords": "서울특별시 구로구 경인로 430 (고척스카이돔)",
+      "coords_source": "Google Maps geocode (2026-12-31)",
+      "verified_official": true,
+      "uid": "sch:sch-straykids-run-it-seoul-special",
+      "dataset": "schedules",
+      "source_id": "sch-straykids-run-it-seoul-special",
+      "status": "UPCOMING",
+      "dday": 1,
+      "dday_label": "D-1",
+      "has_time": true,
+      "today_kst": "2027-01-01",
+      "event_start_kst": "2027-01-02T17:00:00+09:00",
+      "event_start_utc": "2027-01-02T08:00:00+00:00",
+      "event_end_kst": "2027-01-02T20:00:00+09:00",
+      "sessions_kst": [
+        "2027-01-01T18:00:00+09:00",
+        "2027-01-02T17:00:00+09:00"
+      ],
+      "live_window_minutes": 180
     },
     {
       "id": "sch-mamamoo-4ward-finale-seoul",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-01T20:48:45+09:00",
+  "updated_at": "2027-01-01T21:44:35+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 96,
+  "entry_count": 99,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -6925,15 +6925,231 @@
           "is_original": false
         }
       }
+    },
+    "8b924091a502491a805aba2c768fd84242bb9327174b30ff891369fe6f7dd5d7": {
+      "source_url_hash": "8b924091a502491a805aba2c768fd84242bb9327174b30ff891369fe6f7dd5d7",
+      "source_url": "https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser",
+      "text_sha256": "8048678ad6ddf8486515701adf25faabaf97c4249df1c078da0edc2df6ebb878",
+      "source_lang": "en",
+      "original_title": "Watch: Kim Moo Yul's Secret Agent Past Is Filled With Classified Codes In \"Mr. Barcode\" Teaser",
+      "original_summary": "SBS's upcoming drama \"Mr. Barcode\" has released its first teaser! During the 2026 SBS Drama Awards, SBS aired a sneak peek of its upcoming drama \"Mr. Barcode.\" \"Mr. Barcode\" is a refreshing hero story about Yoon Jung Kook (Kim Moo Yul), a former top-secret intelligence assassin who is forced into r…",
+      "translated_at": "2027-01-01T21:44:35+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Watch: Kim Moo Yul's Secret Agent Past Is Filled With Classified Codes In \"Mr. Barcode\" Teaser",
+          "summary": "SBS's upcoming drama \"Mr. Barcode\" has released its first teaser! During the 2026 SBS Drama Awards, SBS aired a sneak peek of its upcoming drama \"Mr. Barcode.\" \"Mr. Barcode\" is a refreshing hero story about Yoon Jung Kook (Kim Moo Yul), a former top-secret intelligence assassin who is forced into r…",
+          "lang": "en",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        },
+        "es": {
+          "title": "Vídeo: El pasado de Kim Moo Yul como agente secreto está repleto de códigos clasificados en el tráiler de «Mr. Barcode»",
+          "summary": "¡El próximo drama de SBS, «Mr. Barcode», ha publicado su primer tráiler! Durante los SBS Drama Awards de 2026, SBS emitió un avance de su próximo drama «Mr. Barcode». «Mr. Barcode» es una original historia de héroes sobre Yoon Jung Kook (Kim Moo Yul), un antiguo asesino de los servicios de inteligencia de máxima confidencialidad que se ve obligado a...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "观看：《条形码先生》预告片：金武烈饰演的秘密特工的过去充满了机密代码",
+          "summary": "SBS即将播出的电视剧《条形码先生》发布了首支预告片！在2026年SBS电视剧大奖期间，SBS播出了即将播出的电视剧《条形码先生》的预告片。《条形码先生》是一部令人耳目一新的英雄故事，讲述了尹正国（金武烈饰）的故事。他曾是一名绝密情报刺客，被迫……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "動画：キム・ムヨルのスパイとしての過去が極秘コードで満たされた「ミスター・バーコード」の予告編",
+          "summary": "SBSの新作ドラマ「ミスター・バーコード」の最初の予告編が公開されました！2026年のSBSドラマアワードで、SBSは新作ドラマ「ミスター・バーコード」の予告映像を公開しました。「ミスター・バーコード」は、かつて極秘情報機関の暗殺者であったユン・ジョンクク（キム・ムヨル）が、ある事情により…に追い込まれるという、爽快なヒーロードラマです。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "شاهد: ماضي كيم مو يول كعميل سري مليء بالرموز السرية في الإعلان التشويقي لمسلسل \"السيد باركود\"",
+          "summary": "أصدر المسلسل الدرامي القادم من SBS \"السيد باركود\" إعلانًا تشويقيًا أولًا له! خلال حفل جوائز SBS للدراما لعام 2026، عرضت SBS لمحة سريعة عن مسلسلها الدرامي القادم \"السيد باركود\". \"السيد باركود\" هي قصة بطل منعشة عن يون جونغ كوك (كيم مو يول)، وهو قاتل سابق في جهاز استخبارات سري للغاية يُجبر على...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Смотрите: прошлое Ким Му Юля в роли секретного агента наполнено секретными кодами в тизере «Мистера Штрихкода»",
+          "summary": "Вышел первый тизер предстоящей дорамы SBS «Мистер Штрих-код»! Во время церемонии SBS Drama Awards 2026 года SBS показал тизер своей новой драмы «Мистер Штрих-код». «Мистер Штрих-код» — это свежая история о герое Юн Чон Гуке (Ким Му Ёль), бывшем секретном агенте-убийце, который вынужден…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "시청: '미스터 바코드' 티저에서 김무열의 비밀 요원 과거가 기밀 코드들로 가득 차 있다",
+          "summary": "SBS의 차기 드라마 '미스터 바코드'가 첫 티저를 공개했습니다! 2026년 SBS 연기대상 시상식에서 SBS는 차기 드라마 '미스터 바코드'의 예고편을 공개했습니다. '미스터 바코드'는 최고 기밀 정보기관의 암살 요원 출신으로 어쩔 수 없이 …에 뛰어든 윤정국(김무열)의 신선한 영웅 이야기입니다.",
+          "lang": "ko",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        }
+      }
+    },
+    "208ae014468b1639bdc35c51a9b5379e908ac092cd95c35306fe3f623021aff6": {
+      "source_url_hash": "208ae014468b1639bdc35c51a9b5379e908ac092cd95c35306fe3f623021aff6",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UcDBuWjduMThDVlI4X1ZJN2RjY21jSmlQdk1iOFQ2d3lmUGwwLUxnSk94SGlKbW5wMXZKeUl0MzlnQ2t1SUp5VEJfVVM3T2J2REUwUGg1NXprUHZJckZsREtFcmpMQQ?oc=5",
+      "text_sha256": "eebdb3c001ab5f6494fa5059f48ffdf4de5668e60b8b9962d2cec83a309f2b54",
+      "source_lang": "ko",
+      "original_title": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 - 뉴스엔",
+      "original_summary": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 뉴스엔",
+      "translated_at": "2027-01-01T21:44:35+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Lee Ye-ji, returning on the 13th, makes a strong impression with her debut goal on 'Goal-Scoring Women' - Newsen",
+          "summary": "Lee Ye-ji, returning on the 13th to 'Goal-Scoring Women,' makes a strong impression with her debut goal as the youngest member - Newsen",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Lee Ye-ji vuelve el día 13 a «Goal Sisters» y marca su primer gol, llamando la atención como la más joven del equipo - Newsen",
+          "summary": "Lee Ye-ji vuelve el día 13 a «Golde Nữ» y marca su primer gol, llamando la atención como la más joven Newsen",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "李艺智，13日回归《女子足球团》，小妹妹的处子球让人印象深刻 - Newsen",
+          "summary": "李艺知，13日回归《女子足球团》，小妹妹的处子球大放异彩 - Newsen",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "イ・イェジ、13日に「ゴールを決める女」カムバック。最年少のデビューゴールで強烈な印象を残す - ニュースエン",
+          "summary": "イ・イェジ、13日に「ゴールを決める女」にカムバック。最年少のデビューゴールで強烈な印象を残す。ニュースエン",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "إي يي جي، تعود في الثالث عشر من الشهر الحالي في برنامج \"الفتيات اللواتي يسجلن الأهداف\"، وتسجل هدفها الأول، وتترك انطباعًا قويًا كأصغر لاعبة - نيوز إن",
+          "summary": "إي يي جي، تعود في الثالث عشر من الشهر الحالي في برنامج \"الفتيات اللواتي يسجلن الأهداف\"، وتسجل هدفها الأول، وتترك انطباعًا قويًا كأصغر لاعبة في الفريق - نيوز إن",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Ли Е Чжи возвращается 13-го числа в шоу «Женщины, забивающие голы» и забивает свой первый гол, привлекая к себе внимание — Newsen",
+          "summary": "И Е Чжи возвращается 13-го числа в «Женщинах, забивающих голы». Дебютный гол самой младшей участницы. Новость на Newsen.",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 - 뉴스엔",
+          "summary": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 뉴스엔",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "e1ea77bba36635895f26de52510193321c068761ddbd5394ae02453ef24b2e5e": {
+      "source_url_hash": "e1ea77bba36635895f26de52510193321c068761ddbd5394ae02453ef24b2e5e",
+      "source_url": "https://www.koreaboo.com/news/multiple-reporters-slam-boy-group-poor-attitude/",
+      "text_sha256": "ebc0050aa5043cad56e76f3d8a2ce59a9f4eb4467098fec8aced69b2389d5f59",
+      "source_lang": "en",
+      "original_title": "Multiple Reporters Slam Boy Group For Poor Attitude",
+      "original_summary": "An anonymous survey conducted with media reporters in Taiwan revealed the K-Pop group with the best and worst attitude while being interviewed. According to Taiwan's Liberty Times on December 31st,…",
+      "translated_at": "2027-01-01T21:44:35+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Multiple Reporters Slam Boy Group For Poor Attitude",
+          "summary": "An anonymous survey conducted with media reporters in Taiwan revealed the K-Pop group with the best and worst attitude while being interviewed. According to Taiwan's Liberty Times on December 31st,…",
+          "lang": "en",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        },
+        "es": {
+          "title": "Varios periodistas critican a un grupo masculino por su mala actitud",
+          "summary": "Una encuesta anónima realizada entre periodistas de los medios de comunicación de Taiwán reveló qué grupo de K-Pop tiene la mejor y la peor actitud durante las entrevistas. Según el periódico taiwanés Liberty Times del 31 de diciembre,…",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "多名记者炮轰某男团态度恶劣",
+          "summary": "一项针对台湾媒体记者的匿名调查揭示了在接受采访时态度最好和最差的K-Pop组合。据台湾《自由时报》12月31日报道，……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "複数の記者が、態度が悪いとしてあるボーイズグループを非難",
+          "summary": "台湾のメディア記者を対象に実施された匿名のアンケート調査で、インタビューを受ける際の態度が最も良いK-POPグループと最も悪いK-POPグループが明らかになりました。台湾の自由時報によると、12月31日に…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عدة صحفيين ينتقدون فرقة أولادية بسبب سلوكها السيئ",
+          "summary": "كشف استطلاع رأي مجهول أُجري مع مراسلي وسائل الإعلام في تايوان عن فرقة K-Pop ذات أفضل وأسوأ سلوك أثناء إجراء المقابلات معها. وفقًا لصحيفة Liberty Times التايوانية في 31 ديسمبر،...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Несколько журналистов раскритиковали бойз-бэнд за плохое отношение",
+          "summary": "Анонимный опрос, проведенный среди журналистов СМИ на Тайване, выявил K-Pop-группу с лучшим и худшим отношением во время интервью. По данным тайваньской газеты Liberty Times от 31 декабря,…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "여러 기자들이 보이그룹의 불량한 태도를 비난하다",
+          "summary": "대만 언론 기자들을 대상으로 실시한 익명 설문조사에서 인터뷰 시 태도가 가장 좋았던 K-팝 그룹과 가장 나빴던 K-팝 그룹이 밝혀졌습니다. 12월 31일 대만의 자유시보에 따르면,…",
+          "lang": "ko",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-01T20:48:45+09:00",
+    "ran_at": "2027-01-01T21:44:35+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 46,
-    "items_examined": 46,
-    "items_translated": 0,
+    "items_in_feed": 49,
+    "items_examined": 49,
+    "items_translated": 3,
     "items_reused_cached": 46,
     "items_partial": 0,
     "items_fallback": 0,
@@ -6941,25 +7157,25 @@
     "items_unchanged": 0,
     "items_over_cap": 0,
     "cache_hits": 46,
-    "cache_misses": 0,
-    "new_articles_attempted": 0,
-    "language_calls_ok": 0,
+    "cache_misses": 3,
+    "new_articles_attempted": 3,
+    "language_calls_ok": 18,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 0,
-      "ok": 0,
-      "failed": 0,
+      "requests": 21,
+      "ok": 18,
+      "failed": 3,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
           "ok": 0,
-          "failed": 0,
-          "disabled": false
+          "failed": 3,
+          "disabled": true
         },
         "mymemory": {
           "requests": 0,
-          "ok": 0,
+          "ok": 18,
           "failed": 0,
           "disabled": false
         }

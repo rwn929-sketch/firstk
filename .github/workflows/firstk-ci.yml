@@ -1,0 +1,171 @@
+# FirstK — CI auto-checks (free, $0)
+#
+# Runs on every push / pull request to main + manual dispatch. Read-only.
+#   1. JSON syntax validation for every *.json in the repo (+ required data JSONs)
+#   2. Required files existence (backend, data, feeds, SEO/OG assets, gate, tests)
+#   3. Offline unit tests: tests/test_rss_collector.py (collector + dispatch)
+#   4. Offline unit tests: tests/test_v22_backend.py (translation cache, schedule
+#      lifecycle, feed/sitemap/robots generator, OG image, notify bot, workflows)
+#   5. gate/verify_gate.py smoke test: PASS (0) / BLOCK (1) / QUARANTINE (2)
+#   6. tests/run_trap_tests.py — 20 tricky K-pop trap sentences (must stay 20/20)
+#
+# Public repo standard GitHub-hosted runners are free; stdlib Python only.
+name: firstk-ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firstk-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: JSON syntax validation
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import sys
+
+          SKIP_DIRS = {".git", "node_modules", "__pycache__"}
+          bad = []
+          checked = 0
+          for p in sorted(pathlib.Path(".").rglob("*.json")):
+              if any(part in SKIP_DIRS for part in p.parts):
+                  continue
+              try:
+                  json.loads(p.read_text(encoding="utf-8"))
+                  checked += 1
+              except Exception as exc:  # noqa: BLE001
+                  bad.append("%s: %s" % (p, exc))
+          print("JSON files parsed OK: %d" % checked)
+          if bad:
+              print("\n".join(bad))
+              sys.exit(1)
+
+          required_json = [
+              "data/live_feed.json",
+              "data/interviews_live_real.json",
+              "data/official_schedules_real.json",
+              "data/schedules_status.json",
+              "data/translation_cache.json",
+              "manifest.json",
+              "schema.json",
+          ]
+          missing = [f for f in required_json if not pathlib.Path(f).is_file()]
+          if missing:
+              print("MISSING required JSON:", missing)
+              sys.exit(1)
+          PY
+
+      - name: Required files exist
+        run: |
+          set -e
+          for f in \
+            index.html manifest.json sw.js \
+            feed.xml sitemap.xml robots.txt og-image.png \
+            data/live_feed.json data/translation_cache.json data/schedules_status.json \
+            data/interviews_live_real.json data/official_schedules_real.json \
+            collector/rss_collector.py collector/translate_cache.py \
+            collector/schedule_lifecycle.py collector/generate_feeds.py \
+            collector/generate_og_image.py collector/notify_bot.py \
+            gate/verify_gate.py \
+            tests/test_rss_collector.py tests/test_v22_backend.py \
+            .github/workflows/firstk-rss-sync.yml .github/workflows/firstk-ci.yml; do
+            test -s "$f" || { echo "MISSING/EMPTY: $f"; exit 1; }
+          done
+          # v2.2 modular frontend (Track 2): if index_v22.html is present its assets must exist too.
+          if [ -f index_v22.html ]; then
+            for f in assets/styles.css assets/app.js assets/i18n.json; do
+              test -s "$f" || { echo "MISSING/EMPTY (index_v22 assets): $f"; exit 1; }
+            done
+          fi
+          echo "All required files present."
+
+      - name: Offline unit tests — RSS collector + dispatch formatter
+        run: python3 -m unittest discover -s tests -p "test_rss_collector.py"
+
+      - name: Offline unit tests — v2.2 backend
+        run: python3 -m unittest discover -s tests -p "test_v22_backend.py"
+
+      - name: Publish gate smoke test (gate/verify_gate.py)
+        run: |
+          python3 - <<'PY'
+          import copy
+          import json
+          import os
+          import subprocess
+          import sys
+          import tempfile
+
+          LANGS = ["en-US", "es", "zh", "ja", "ar", "ru"]
+
+          def run_gate(bundle):
+              fd, path = tempfile.mkstemp(suffix=".json")
+              os.close(fd)
+              try:
+                  with open(path, "w", encoding="utf-8") as fh:
+                      json.dump(bundle, fh, ensure_ascii=False)
+                  res = subprocess.run(
+                      [sys.executable, "gate/verify_gate.py", path, "--compact"],
+                      capture_output=True, text=True)
+              finally:
+                  os.unlink(path)
+              return res.returncode, res.stdout
+
+          base = {
+              "source_item": {
+                  "raw_kr": "에스파가 새 미니앨범으로 컴백한다",
+                  "source_url": "https://example.com/firstk-ci-smoke",
+                  "group_type": "girl_group",
+                  "source_posted_at": "2027-01-01T10:00:00+09:00",
+              },
+              "translations": {
+                  lang: {"title": "aespa comeback with a new mini album",
+                         "summary": "aespa returns with a new mini album."}
+                  for lang in LANGS
+              },
+          }
+
+          code, out = run_gate(base)
+          assert code == 0, "expected PASS(0), got %d: %s" % (code, out[:400])
+
+          blocked = copy.deepcopy(base)
+          blocked["translations"].pop("ru")
+          code, out = run_gate(blocked)
+          assert code == 1, "expected BLOCK(1) for missing ru, got %d" % code
+
+          rumor = copy.deepcopy(base)
+          rumor["source_item"]["raw_kr"] = "관계자에 따르면 에스파가 컴백한다"
+          rumor["translations"] = {
+              lang: {"title": "aespa reportedly makes a comeback",
+                     "summary": "aespa reportedly makes a comeback."}
+              for lang in LANGS
+          }
+          code, out = run_gate(rumor)
+          assert code == 2, "expected QUARANTINE(2) for rumor, got %d" % code
+
+          print("verify_gate smoke: PASS(0) / BLOCK(1) / QUARANTINE(2) OK")
+          PY
+
+      - name: Trap sentences (must stay 20/20 PASS)
+        run: python3 tests/run_trap_tests.py

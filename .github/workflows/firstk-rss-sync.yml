@@ -1,19 +1,33 @@
-# FirstK — $0 RSS live feed sync (GitHub Actions schedule)
+# FirstK — $0 RSS live feed sync (GitHub Actions schedule) · v2.2
 #
 # Repo root == FirstK site root (index.html, collector/, data/, gate/, tests/).
 # Triggers: every 30 minutes (UTC cron) + manual workflow_dispatch.
-# Cost: $0 — public repo standard GitHub-hosted runners are free, no secrets,
-#       no paid API. Public RSS feeds only (GET), stdlib Python only.
+# Cost: $0 — public repo standard GitHub-hosted runners are free, no paid API.
+#       Free public RSS feeds (GET), free Google gtx / MyMemory translation
+#       endpoints (no key), free Telegram Bot API / Discord webhook (optional
+#       secrets), stdlib Python only (no pip install).
 #
 # What it does
-#   1. Offline unit tests (tests/test_rss_collector.py, 24 tests)
+#   1. Offline unit tests (tests/test_rss_collector.py)
 #   2. collector/rss_collector.py -> data/live_feed.json (24h window, capped)
 #   3. Refuses to commit an empty feed
-#   4. Commits + pushes ONLY when data/live_feed.json actually changed
-#      ("[bot] Update live_feed.json"); GitHub Pages then redeploys the site.
+#   4. collector/translate_cache.py -> 7-language translations for NEW articles
+#      only (--max-new 25; cached articles = 0 requests; non-fatal on failure)
+#   5. collector/schedule_lifecycle.py -> data/schedules_status.json
+#      (LIVE / UPCOMING / TBD / PAST + D-Day, sources untouched)
+#   6. collector/generate_feeds.py -> feed.xml · sitemap.xml · robots.txt
+#   7. collector/notify_bot.py -> optional Telegram/Discord breaking alert
+#      (no-op exit 0 unless TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID or
+#       DISCORD_WEBHOOK_URL secrets are configured)
+#   8. Commits + pushes ONLY when one of the tracked outputs actually changed
+#      ("[bot] ..."); GitHub Pages then redeploys the site.
 #   No "[skip ci]" tag is used. Pushes made with the workflow GITHUB_TOKEN do
 #   not re-trigger this workflow, so there is no loop; the Pages build still
 #   runs on the new commit.
+#
+# Optional secrets (Settings -> Secrets and variables -> Actions):
+#   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   and/or   DISCORD_WEBHOOK_URL
+#   Nothing else is required. With no secrets the bot step silently skips.
 #
 # Free-tier notes (verified 2026-12-30, collector/DEPLOY_FREE_CRON.md):
 #   - Scheduled workflows run only from the default branch (main).
@@ -37,7 +51,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -70,15 +84,50 @@ jobs:
               n, stats.get("feeds_ok"), stats.get("feeds_configured"), doc.get("generated_at")))
           PY
 
-      - name: Commit and push only when data/live_feed.json changed
+      # Free 7-language translation cache. Only NEW articles hit the network
+      # (cap 25/run; cached articles = 0 requests; failures keep the original
+      # text with translation_status "fallback"/"partial"). Never fatal.
+      - name: Translate new articles -> translations in data/live_feed.json
+        continue-on-error: true
+        run: |
+          python3 collector/translate_cache.py \
+            --feed data/live_feed.json \
+            --cache data/translation_cache.json \
+            --max-new 25 --interval 0.3 --timeout 10
+
+      # LIVE / UPCOMING / TBD / PAST + D-Day; reads the two source JSONs and
+      # writes data/schedules_status.json (the originals are never modified).
+      - name: Schedule & interview lifecycle -> data/schedules_status.json
+        run: python3 collector/schedule_lifecycle.py
+
+      # Standard RSS 2.0 (latest 30) + sitemap.xml + robots.txt at the site root.
+      - name: Generate feed.xml / sitemap.xml / robots.txt
+        run: python3 collector/generate_feeds.py
+
+      # Optional $0 breaking-news bot. Without secrets the script prints a skip
+      # line and exits 0; the step never fails the sync workflow.
+      - name: Notify breaking news (Telegram/Discord, secrets optional)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 collector/notify_bot.py --max-per-run 5
+
+      - name: Commit and push only when tracked outputs changed
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/live_feed.json
-          if git diff --cached --quiet -- data/live_feed.json; then
-            echo "No change in data/live_feed.json — skipping commit."
+          TRACKED="data/live_feed.json data/translation_cache.json data/schedules_status.json data/notified_hashes.json feed.xml sitemap.xml robots.txt"
+          for f in $TRACKED; do
+            if [ -f "$f" ]; then
+              git add -- "$f"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No change in tracked outputs — skipping commit."
             exit 0
           fi
-          git commit -m "[bot] Update live_feed.json"
+          git commit -m "[bot] Update live_feed.json (translations, schedules_status, feed.xml)"
           git push origin "HEAD:${GITHUB_REF_NAME}"

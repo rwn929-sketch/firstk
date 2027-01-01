@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T06:29:00+09:00",
+  "updated_at": "2027-01-02T08:02:10+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 102,
+  "entry_count": 108,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -7357,41 +7357,473 @@
           "is_original": true
         }
       }
+    },
+    "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d": {
+      "source_url_hash": "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16?oc=5",
+      "text_sha256": "09eb3a516f2cfc48cccd9b96d21e275aa428fdd336ff3ff1ed271858436943e7",
+      "source_lang": "ko",
+      "original_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
+      "original_summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "BTS' Jin Claims 'Throne' as Best Idol for 2 Consecutive Weeks.. No. 1 in the Male Category for the 4th Week of December - Star News",
+          "summary": "BTS's Jin holds the 'throne' of Best Idol for two consecutive weeks... No. 1 in the male category for the fourth week of December - Star News",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre - Star News",
+          "summary": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre StarNews",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "防弹少年团的 JIN 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
+          "summary": "防弹少年团 Jin 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BTSのジン、ベストアイドルで2週連続「王座」…男性部門で12月第4週1位 - STARNEWS",
+          "summary": "BTSのジン、ベストアイドルで2週連続「王座」..男性部門12月第4週1位 スターニュース",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "جين من فرقة BTS يحتل \"العرش\" في تصنيف \"أفضل أيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الرجال للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
+          "summary": "جين من فرقة BTS، \"على العرش\" في تصنيف \"بست آيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الذكور للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Джин из BTS две недели подряд занимает «трон» в рейтинге Best Idol... 1-е место в мужской категории на 4-й неделе декабря - Star News",
+          "summary": "Джин из BTS занимает «трон» в рейтинге «Лучший айдол» 2 недели подряд... 1-е место в мужской категории за 4-ю неделю декабря. Star News",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
+          "summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "5a34a07fcceb8f212e538607f96fed17844402e74794fab7f116f2b2365014e0": {
+      "source_url_hash": "5a34a07fcceb8f212e538607f96fed17844402e74794fab7f116f2b2365014e0",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304825/1",
+      "text_sha256": "396ddef2363fa4ad9450198b98f9727ca8e2cfb4b08c6e44d5d028f9ae38a503",
+      "source_lang": "ko",
+      "original_title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
+      "original_summary": "[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는…",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Kazuha wants to be a \"woman who gets on people's nerves\" in the new year… \"Is my time finally coming?\" (Empty House Daesung)",
+          "summary": "[Sports Donga, Reporter Jeong-yeon Lee] Kazuha from the group Le Sserafim humorously chose \"annoying woman\" as the label she wants to be associated with in the new year. Born in 2003 under the zodiac sign of the Sheep, Kazuha appeared on the YouTube channel \"Jipdaesung\" on January 1st, specifically on the segment \"Empty House Daesung,\" where she celebrated the New Year with fellow Sheep-born stars such as Apink's Park Chorong, MeloMance's Kim Min-seok, and TWS's Shin Yoo. Kazuha shared her thoughts on the New Year, saying, \"They say that as you get older, you become more and more beautiful. I'm looking forward to having an adult aura,\" she said, sharing her feelings about the New Year. When she received the invitation, she said, \"Is my time finally coming?\"She said she thought, \"Is my time finally coming?\" and the label she wants to be known by this year is \"annoying...\"",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Kazuha quiere ser una «mujer molesta» en el nuevo año... «¿Por fin ha llegado mi momento?» («Jipdaesung: La casa vacía»)",
+          "summary": "[Reportera Lee Jeong-yeon de Sports Donga] Kazuha, del grupo LE SSERAFIM, provocó risas al mencionar que el adjetivo que le gustaría que se le atribuyera en el nuevo año es «mujer molesta». Kazuha, nacida en 2003 bajo el signo del carnero, apareció el día 1 en el programa «Binjip Daesung» del canal de YouTube «Jip Daesung» y celebró el Año Nuevo con otras estrellas nacidas bajo el signo del carnero, como Park Chorong de Apink, Kim Min-seok de MeloMance y Shin Yoo de TWS. Kazuha comentó: «Dicen que una se vuelve más bella a medida que envejece. «Tengo ganas de que empiece a desprender el aroma de una adulta», expresó sobre sus impresiones de cara al nuevo año. Cuando recibió la invitación para participar, pensó: «¿Por fin está llegando mi momento?».Dijo que tuvo esa sensación, y que el adjetivo que le gustaría que se le atribuyera este año es «molesta...».",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "KAZUHA 希望在新的一年里成为“惹人厌的女人”……“终于轮到我了吗？”（《空屋大成》）",
+          "summary": "【体育东亚记者李贞妍】LE SSERAFIM组合的KAZUHA表示，她希望在新的一年里被冠以“惹人厌的女人”的称号，引发笑声。2003年出生的KAZUHA属羊，1月1日，她出演了YouTube频道“大成家”的《空屋大成》，与Apink的朴初珑、MeloMance的金敏锡、TWS的申有等属羊的明星一起迎接新年。KAZUHA表示：“听说人随着年龄的增长会变得越来越漂亮。我期待着散发出成熟的气息。”她这样表达了对新年的感受。在接到邀请时，她曾想：“终于轮到我了吗？”她还表示，今年她希望获得的标签是“惹人厌的……”。",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "カズハ、新年には「うっとうしい女」になりたい…「ついに私の時代？」(空き家大成)",
+          "summary": "【スポーツ東亜 イ・ジョンヨン記者】グループLE SSERAFIMのカズハが、新年につけられたい形容詞として「うっとうしい女」を挙げて笑いを誘った。2003年生まれの羊年であるカズハは、1日にYouTubeチャンネル「ジプ・デソン」の「ビンジプ・デソン」に出演し、Apinkのパク・チョロン、MeloManceのキム・ミンソク、TWSのシンユなど羊年のスターたちと新年を迎えた。カズハは「年を取るごとにどんどんきれいになると言われた。大人の雰囲気が漂うような気がして楽しみです」と新年を迎える感想を述べた。出演依頼の連絡を受けたときは「ついに私の時代が来るのかな？」「という気がした」と語り、今年得たい形容詞としては「うざい…」を挙げた。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كازوها: \"أريد أن أصبح \"امرأة مزعجة\" في العام الجديد...\" هل حان دوري أخيرًا؟\" (بين جيب داي سونغ)",
+          "summary": "[صحيفة سبورتس دونجا، الكاتبة لي جونغ-يون] أثارت كازوها من فرقة \"لي سرافيم\" الضحك عندما اختارت عبارة \"المرأة المزعجة\" كلقب ترغب في الحصول عليه في العام الجديد. ظهرت كازوها، المولودة في عام 2003 (عام الثور)، في حلقة \"بيت داي سونغ الفارغ\" على قناة اليوتيوب \"بيت داي سونغ\" في الأول من يناير، واحتفلت بالعام الجديد مع نجوم مولودين في عام الثور مثل بارك تشو-رونغ من فرقة \"أ-بينك\"، وكيم مين-سوك من فرقة \"ميلومانز\"، وشين يو من فرقة \"تورس\". قالت كازوها: \"يقولون إن المرأة تصبح أكثر جمالًا كلما تقدمت في العمر. وأعربت عن مشاعرها حيال العام الجديد قائلة: \"أشعر بالحماس لأنني سأتمتع برائحة البالغين\". وعندما تلقت اتصالاً للدعوة، قالت: \"هل حان دوري أخيرًا؟\"وقالت إنها فكرت في ذلك، والصفة التي ترغب في الحصول عليها هذا العام هي \"امرأة مزعجة...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Кадзуха: «В новом году я хочу стать «раздражающей девушкой»… «Наконец-то настало мое время?» (Шоу «Пустой дом Дэсона»)",
+          "summary": "[Репортер Ли Чжон Ён, «Спорт Донъа»] Кадзуха из группы Le Sserafim вызвала смех, назвав «раздражающую женщину» эпитетом, который она хотела бы получить в новом году. Кадзуха, родившаяся в 2003 году в год Овцы, 1 января появилась в программе «Пустой дом Дэсона» на YouTube-канале «Дом Дэсона» и встретила Новый год со звездами, рожденными в год Овцы, такими как Пак Чхо Рон из Apink, Ким Мин Сок из MeloMance и Син Ю из TWS. Кадзуха сказала: «Говорят, что с возрастом люди становятся все красивее. Я с нетерпением жду, когда от меня будет исходить аромат взрослой женщины», — поделилась она своими впечатлениями о наступлении Нового года. Когда ей позвонили с приглашением, она подумала: «Неужели наконец-то настало мое время?»Она также сказала, что эпитетом, который она хотела бы получить в этом году, является «раздражающая…»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
+          "summary": "[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "d10a0992d9a1addafe48d4a79856c5dc9e9b44e87646b0439d8c14b7ac76be92": {
+      "source_url_hash": "d10a0992d9a1addafe48d4a79856c5dc9e9b44e87646b0439d8c14b7ac76be92",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OcmpRM2owYmtOc3BRVmU5YUtxVTkyWDFKZGZ0aHJ1Q2tOdWJpSFBJX2FQV0VtSXhCSzhBUk45T3VwTG5MVVhPeEJxRG1GRVVGQWR2Nzh5VQ?oc=5",
+      "text_sha256": "a3851fe70f2f6d90c7f4dd804a7cbb215e18cf1652f0309fadc17b003634a5cd",
+      "source_lang": "ko",
+      "original_title": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1",
+      "original_summary": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] 뉴스1",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "From fine dining to theater… ZEROBASEONE's bold attempt for their 'January comeback' [N-Issue] - News1",
+          "summary": "From fine dining to theater… ZEROBASEONE's bold attempt for their 'January comeback' [N-Issue] News1",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Desde alta cocina hasta teatro… El atrevido intento de ZEROBASEONE para su «regreso en enero» [N-Issue] - News1",
+          "summary": "Desde alta cocina hasta teatro... El atrevido intento de ZEROBASEONE para su «regreso en enero» [N-Issue] News1",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从精致餐饮到戏剧表演……“1月回归”的ZEROBASEONE大胆尝试【N热点】 - News1",
+          "summary": "从精致餐饮到戏剧表演……“1月回归”的ZEROBASEONE大胆尝试【N热点】News1",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "高級レストランから演劇まで…「1月カムバック」ZEROBASEONEの大胆な挑戦 [Nイシュー] - ニュース1",
+          "summary": "高級レストランから演劇まで…「1月カムバック」ZEROBASEONEの大胆な試み［Nイシュー］ニュース1",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من المطاعم الفاخرة إلى المسرحيات... محاولة جريئة من فرقة زيروبيسوان \"العودة في يناير\" [N-Issue] - نيوز 1",
+          "summary": "من المطاعم الفاخرة إلى المسرحيات... محاولة جريئة من فرقة زيروبيسوان التي \"ستعود في يناير\" [N-Issue] نيوز 1",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От изысканной кухни до театрального представления… Смелый эксперимент группы ZEROBASEONE, которая «вернется в январе» [N-новости] - News1",
+          "summary": "От изысканной кухни до театральной постановки… Смелый эксперимент группы ZEROBASEONE, «возвращающейся в январе» [N-новости] News1",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1",
+          "summary": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] 뉴스1",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6": {
+      "source_url_hash": "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304787/1",
+      "text_sha256": "b3c199090798f32b143afea0b2046a36b28eeff7d82f74db03d897b01a324afd",
+      "source_lang": "ko",
+      "original_title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+      "original_summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Karina always heads straight to the couch when she gets home before showering… Never the bed.",
+          "summary": "[Sports Donga, Reporter Lee Jeong-yeon] Karina from the group aespa confessed that when she returns home, she doesn't immediately shower but instead lies down on the sofa. She brought laughter with her candid remark that she only showers once a day. Karina appeared as a guest in the video titled \"[Nuisance Show] It's someone's birthday on January 1st, but I don't know who it is;\" which was released on Yoo Byung-jae's YouTube channel on the 1st. On that day, an anonymous informant revealed about Karina's usual lifestyle, saying, \"I don't think she's the type to shower right after coming home. She really likes to lie down,\" he revealed. In response, Karina said, \"It's not that I don't shower often, but there are people who shower as soon as they get home…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Karina, al llegar a casa, siempre se va al sofá antes de ducharse... Nunca se va a la cama.",
+          "summary": "[Periodista Lee Jeong-yeon de Sports Donga] Karina, del grupo aespa, confesó que cuando llega a casa, no se ducha inmediatamente y se acuesta en el sofá. Su sincera afirmación de que solo se ducha una vez al día provocó risas. Karina apareció como invitada en el vídeo titulado «[Nuiso] Es mi cumpleaños el 1 de enero, pero no sé quién es», publicado el día 1 en el canal de YouTube de Yoo Byung-jae. Ese día, una fuente anónima reveló sobre los hábitos cotidianos de Karina: «No creo que sea de las que se ducha nada más llegar a casa. Le encanta tumbarse». Ante esto, Karina comentó: «No es que no me duche mucho, sino que hay gente que se ducha nada más llegar a casa...».",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Karina，回家后在洗漱前一定会先躺到沙发上……绝对不会躺到床上。",
+          "summary": "【体育东亚记者李贞妍】女子组合aespa的Karina坦言，她回到家后不会马上洗澡，而是会躺在沙发上。她坦率地表示自己一天只洗一次澡，引发了笑声。1月1日，通过刘炳宰的YouTube频道发布的名为“【Nuiso】1月1日是某人的生日，但不知道是谁；”的视频中，Karina作为嘉宾出镜。当天，一位匿名爆料人就Karina的日常习惯爆料称：“她好像不是一进家门就马上洗澡的那种人。她非常喜欢躺着。”对此，Karina表示：“不是说我不常洗澡，而是有些人一进家门就会马上洗澡……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "カリナ、帰宅したら洗う前に必ずソファへ…ベッドは絶対ダメ",
+          "summary": "[スポーツ東亜 イ・ジョンヨン記者] グループaespaのカリナが、家に帰ったらすぐにシャワーを浴びずにソファに横になることを告白した。シャワーは1日に1回しか浴びないという正直な発言で笑いを誘った。1日、ユ・ビョンジェのYouTubeチャンネルを通じて公開された「[ニュショー] 1月1日が誕生日なのに誰だかわからない；」というタイトルの動画に、カリナがゲストとして出演した。この日、匿名の情報提供者はカリナの普段の生活習慣について「家に帰ってすぐにシャワーを浴びるタイプではないようだ。横になるのがすごく好きなんです」と暴露した。これに対し、カリナは「あまりシャワーを浴びないんじゃなくて、家に帰ったらすぐにシャワーを浴びる人もいるじゃないですか……」と答えた。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كارينا، عندما تعود إلى المنزل، تذهب إلى الأريكة دائمًا قبل الاستحمام... لا يجوز لها الذهاب إلى السرير أبدًا",
+          "summary": "[صحيفة سبورتس دونجا، مراسلة لي جونغ-يون] اعترفت كارينا من فرقة إسبا بأنها عندما تعود إلى المنزل، لا تستحم على الفور، بل تستلقي على الأريكة. أثارت ضحكًا بتصريحها الصريح بأنها تستحم مرة واحدة فقط في اليوم. ظهرت كارينا كضيفة في الفيديو بعنوان \"[نيشو] عيد ميلادي في 1 يناير، لكنني لا أعرف من هو؛\" الذي نُشر على قناة يو بيونغ جاي على اليوتيوب في الأول من الشهر. في ذلك اليوم، كشف مصدر مجهول عن عادات كارينا اليومية قائلاً: \"لا يبدو أنها تميل إلى الاستحمام فور عودتها إلى المنزل. وكشف قائلًا: \"إنها تحب الاستلقاء كثيرًا\". فردت كارينا قائلة: \"ليس الأمر أنها لا تستحم جيدًا، ولكن هناك أشخاص يستحمون فور دخولهم المنزل...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Карина, придя домой, обязательно ложится на диван, прежде чем принять душ... На кровать — ни в коем случае",
+          "summary": "[Репортер Ли Чжон Ён, Sports Donga] Карина из группы aespa призналась, что, когда она возвращается домой, она не сразу идет мыться, а ложится на диван. Она вызвала смех своим откровенным заявлением о том, что принимает душ только один раз в день. В видео под названием «[Nuis Show] У кого-то день рождения 1 января, но мы не знаем, у кого», опубликованном 1 января на YouTube-канале Ю Бён Чжэ, Карина выступила в качестве гостьи. В этот день анонимный информатор рассказал о привычках Карины: «Похоже, она не из тех, кто, придя домой, сразу идет в душ. Она очень любит лежать», — признался он. На это Карина ответила: «Дело не в том, что я не люблю мыться, просто есть люди, которые, приходя домой, сразу идут в душ...»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+          "summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "131020f800ac3ee721b77e3db2544ab51d68e6de490c7a1cf7815da8f953822a": {
+      "source_url_hash": "131020f800ac3ee721b77e3db2544ab51d68e6de490c7a1cf7815da8f953822a",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304775/1",
+      "text_sha256": "874c215681c53b07b49a46f124a9d4a91a32bbc07bd45057ee68de0835690f9a",
+      "source_lang": "ko",
+      "original_title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
+      "original_summary": "[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베…",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "BESTie's Dahye, how much weight did she lose?... She promised to gain 5 kg and even had Jjamppong and soju.",
+          "summary": "[Sports Donga, Reporter Jeong-yeon Lee] Da-hye from the group BESTie promised her fans, who were concerned about her weight loss since the group's reunion, that she would gain 5 kg. On the 1st, a video titled \"BESTie's First Fan Meeting | Precious Moments I Wouldn't Want to Wake Up From If It Were a Dream\" was posted on Da-hye's YouTube channel, \"Da-hye Did It.\" The video showed Da-hye fulfilling her year-end schedule, from the fan meeting in Macau to MBC's \"Gayo Daejejeon.\" Da-hye turned on the camera at 5:52 a.m. on the day of her departure for Macau and said, \"I haven't slept at all. I went home after rehearsing for the Gayo Daejejeon stage and the fan meeting, but I couldn't fall asleep,\" she confessed. In Macau…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Da-hye de BESTie, ¿cuánto peso ha perdido?... Promete ganar 5 kg y llega a comer «jjamppong» y beber «soju»",
+          "summary": "[Reportera Lee Jeong-yeon de Sports Donga] Dahye, del grupo BESTie, prometió a sus fans, preocupados por su pérdida de peso tras la reunión del grupo, que engordaría 5 kg. El 1 de enero, en el canal de YouTube de Dahye, «Dahye lo ha hecho todo», se publicó un vídeo titulado «Primer encuentro de fans de BESTie | Momentos preciosos de los que no querría despertar si fuera un sueño». El vídeo mostraba a Dahye cumpliendo con su agenda de fin de año, desde el encuentro de fans en Macao hasta el «Festival de Música» de MBC. Dahye encendió la cámara a las 5:52 de la madrugada del día de su salida hacia Macao y comentó: «No he podido pegar ojo. Después de ensayar para el escenario del Festival de Música y para el encuentro con los fans, me fui a casa, pero no conseguía dormir», confesó. En Macao...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "BESTie的多惠，到底瘦了多少……为了兑现增重5公斤的承诺，竟然连杂烩面和烧酒都喝上了",
+          "summary": "【体育东亚记者李贞妍】组合BESTIE的UJI向担心她组合重组后变瘦的粉丝们承诺将增重5公斤。1日，UJI的YouTube频道“UJI做了”发布了一段名为“BESTIE首次粉丝见面会丨如果这是梦，我也不想醒来的宝贵时刻”的视频。视频中记录了UJI从澳门粉丝见面会到MBC《歌谣大战》等年末行程的忙碌身影。UJI在前往澳门的当天凌晨5点52分打开了摄像头，说道：“我一分钟都没睡。我参加了歌谣大战的舞台彩排和粉丝见面会的彩排，然后回家了，但怎么也睡不着。”她坦言道。在澳门，贝……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BESTieのダヘ、どれだけ痩せたのか…5kg増量の約束にチャンポン麺と焼酎まで",
+          "summary": "【スポーツ東亜 イ・ジョンヨン記者】グループBESTieのダヘが、再結成後に痩せた姿を心配するファンに対して5kgの体重増加を約束した。1日、ダヘのYouTubeチャンネル「ダヘがやった」に「BESTie初のファンミーティングㅣ夢なら覚めたくない大切な瞬間たち」というタイトルの動画が公開された。動画には、マカオでのファンミーティングからMBC「歌謡大祭典」まで、年末のスケジュールをこなすダヘの姿が収められている。マカオ出発当日の午前5時52分にカメラをつけたダヘは「全く眠れなかった。歌謡大祭典のステージリハーサルとファンミーティングのリハーサルをして帰宅したのですが、全然眠れなかったんです」と打ち明けた。マカオでは…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كم فقدت داهي من فرقة بيستي من وزنها... حتى أنها وعدت بزيادة وزنها 5 كجم وأكلت طبق \"تشامبونغ\" وشربت السوجو",
+          "summary": "[صحيفة سبورتس دونجا، الكاتبة الصحفية لي جونغ-يون] وعدت داهي من فرقة بيستي بزيادة وزنها 5 كجم للمعجبين الذين كانوا قلقين بشأن فقدانها للوزن بعد عودة الفرقة. في الأول من الشهر، تم نشر فيديو بعنوان \"أول لقاء للمعجبين مع فرقة بيستي | لحظات ثمينة لا أريد الاستيقاظ منها إن كانت حلمًا\" على قناة داهي على اليوتيوب \"داهي غادا هيتا\". يظهر الفيديو داهي وهي تؤدي جدول أعمالها في نهاية العام، بدءًا من لقاء المعجبين في ماكاو وحتى \"مهرجان الأغاني\" على قناة إم بي سي. قامت داهي بتشغيل الكاميرا في الساعة 5:52 صباحًا في يوم مغادرتها إلى ماكاو، وقالت: \"لم أنم ولو للحظة. بعد أن تدربت على أداء مهرجان الأغاني الكورية وعلى اللقاء مع المعجبين، عدت إلى المنزل، لكنني لم أستطع النوم على الإطلاق\". في ماكاو...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Насколько похудела Дахэ из группы «Бести»… Она пообещала набрать 5 кг и даже ела чамппон и пила соджу",
+          "summary": "[Репортер Ли Чжон Ён, Sports DongA] Дахэ из группы BESTie пообещала фанатам, которые беспокоятся о ее похудении после воссоединения группы, что она наберет 5 кг. 1 декабря на YouTube-канале Дахэ «Дахэ сделала всё» было опубликовано видео под названием «Первая встреча BESTie с фанатами | Ценные моменты, от которых не хочется просыпаться, если это сон». В видео показано, как Дахэ выполняет свой график на конец года, начиная с встречи с фанатами в Макао и заканчивая «Музыкальным фестивалем» на MBC. Дахэ включила камеру в 5:52 утра в день отъезда в Макао и сказала: «Я совсем не спала. Я репетировала выступление на Музыкальном фестивале и фан-встречу, а потом пошла домой, но никак не могла заснуть», — призналась она. В Макао…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
+          "summary": "[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "009fe23f4d442b4873195930385f4f85ae1f9a659a76b989730dd309193f1f7d": {
+      "source_url_hash": "009fe23f4d442b4873195930385f4f85ae1f9a659a76b989730dd309193f1f7d",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3cjdPaW9fb1FMVl9OOW1rcUsySDE0Q0xkdVhpMldySjRWbEVaWDN5V3FCT2hsOXQzc21iMmNuaWROZW0tanRORFgyN2o4SzBEdjJyazdZbndwOE9lZUZ6Sw?oc=5",
+      "text_sha256": "9dc2e721fadab400e437d971359815b167f06cabc8ac2aad6017c24c9946567e",
+      "source_lang": "ko",
+      "original_title": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1",
+      "original_summary": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② 뉴스1",
+      "translated_at": "2027-01-02T08:02:10+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "\"Unnies\" Comeback → Continued Popularity of Cooking Shows and Intellectual Survival Programs… The Entertainment Landscape for the New Year [New Year Special - Broadcasting] 2 - News1",
+          "summary": "\"Unnies\" Comeback → Continued Popularity of Cooking Shows and Intellectual Survival Programs… The Entertainment Landscape in the New Year [New Year Special - Broadcasting] 2 News1",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El regreso de las hermanas → Continúa la fiebre de los programas de cocina y los concursos de inteligencia… El panorama de los programas de variedades del nuevo año [Especial de Año Nuevo - Programas de televisión] 2 - News1",
+          "summary": "El regreso de las «Unnies» → Continúa la fiebre de los programas de cocina y los concursos de inteligencia… El panorama de los programas de variedades en el nuevo año [Especial de Año Nuevo - Programas de televisión] 2 News1",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "《姐姐们》回归→烹饪节目、脑力竞技类节目热度持续……新年综艺格局【新年特辑-综艺】2 - News1",
+          "summary": "《姐姐们》回归→烹饪节目、脑力竞技类节目热度持续……新年综艺格局【新年特辑-综艺】2 News1",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「オンニたち」のカムバック→クッキング番組・頭脳サバイバル番組の人気が継続…新年のバラエティ番組の勢力図［新年特集-放送］2 - ニュース1",
+          "summary": "「オンニたち」のカムバック→クッキング番組・頭脳サバイバル番組の人気が継続…新年のバラエティ番組の勢力図【新春特集-放送】2 ニュース1",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة برنامج \"أونّي دول\"→ استمرار شعبية برامج الطبخ وبرامج المسابقات الذهنية... مشهد البرامج الترفيهية في العام الجديد [خاص بالعام الجديد - البث]2 - نيوز وان",
+          "summary": "عودة برنامج \"أونني دول\"→ استمرار رواج برامج الطبخ وبرامج المسابقات الذهنية... مشهد البرامج الترفيهية في العام الجديد [خاص بالعام الجديد - برامج تلفزيونية]2 نيوز وان",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение «Сестричек» → Продолжается бум кулинарных шоу и интеллектуальных игр на выживание… Ландшафт развлекательных шоу в новом году [Новогодний выпуск — Телевидение]2 — News1",
+          "summary": "Возвращение «Сестричек» → Продолжается бум кулинарных шоу и интеллектуальных игр на выживание… Ландшафт развлекательных шоу в новом году [Новогодний выпуск — Телевидение]2 News1",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1",
+          "summary": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② 뉴스1",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T06:29:00+09:00",
+    "ran_at": "2027-01-02T08:02:10+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 41,
-    "items_examined": 41,
-    "items_translated": 2,
-    "items_reused_cached": 39,
+    "items_in_feed": 44,
+    "items_examined": 44,
+    "items_translated": 6,
+    "items_reused_cached": 38,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 39,
-    "cache_misses": 2,
-    "new_articles_attempted": 2,
-    "language_calls_ok": 12,
+    "cache_hits": 38,
+    "cache_misses": 6,
+    "new_articles_attempted": 6,
+    "language_calls_ok": 36,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 12,
-      "ok": 12,
-      "failed": 0,
+      "requests": 39,
+      "ok": 36,
+      "failed": 3,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 12,
-          "failed": 0,
-          "disabled": false
+          "ok": 0,
+          "failed": 3,
+          "disabled": true
         },
         "mymemory": {
           "requests": 0,
-          "ok": 0,
+          "ok": 36,
           "failed": 0,
           "disabled": false
         }

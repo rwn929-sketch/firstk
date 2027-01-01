@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "collector": "firstk-rss-collector",
   "collector_version": "1.0.0",
-  "generated_at": "2027-01-02T06:28:52+09:00",
+  "generated_at": "2027-01-02T08:01:57+09:00",
   "run_date_kst": "2027-01-02",
   "window": {
     "max_age_hours": 24.0,
-    "cutoff_kst": "2027-01-01T06:28:52+09:00",
+    "cutoff_kst": "2027-01-01T08:01:57+09:00",
     "max_items": 50,
     "per_source_cap": 10
   },
@@ -14,29 +14,29 @@
     "feeds_configured": 7,
     "feeds_ok": 7,
     "items_parsed": 469,
-    "items_keyword_matched": 151,
+    "items_keyword_matched": 155,
     "duplicates_removed_by_url_hash": 0,
     "duplicates_removed_by_title": 1,
-    "items_output": 41,
+    "items_output": 44,
     "unconfirmed_flagged": 0,
     "by_source": {
+      "Google News (K-pop 검색)": 10,
+      "동아일보 연예": 7,
       "일간스포츠": 10,
       "Soompi": 6,
-      "Google News (K-pop 검색)": 9,
       "Koreaboo": 1,
       "SBS 연예": 6,
-      "동아일보 연예": 5,
       "연합뉴스 연예": 4
     },
     "by_category": {
-      "live": 5,
+      "other": 18,
       "comeback": 15,
-      "other": 16,
+      "live": 6,
       "broadcast": 2,
       "schedule": 3
     },
     "by_gate_category": {
-      "kr_first": 26,
+      "kr_first": 29,
       "comeback": 15
     }
   },
@@ -47,14 +47,14 @@
       "url": "https://www.yna.co.kr/rss/entertainment.xml",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 101009,
-      "duration_sec": 1.1,
+      "bytes": 101944,
+      "duration_sec": 1.36,
       "ok": true,
       "items_in_feed": 120,
       "items_matched": 35,
       "items_kept": 4,
       "error": null,
-      "response_sha256": "dbbee1ccb6fa9d46f9b5cdb9d6e77ba870a2adfd3c723bda87fdb61c04deaf53"
+      "response_sha256": "53b2f1685f7ea8891eeb639a3a6a29640798a2120fa7867fe20fbb3e127bbe86"
     },
     {
       "key": "isplus",
@@ -63,13 +63,13 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 298951,
-      "duration_sec": 1.1,
+      "duration_sec": 1.75,
       "ok": true,
       "items_in_feed": 100,
       "items_matched": 19,
       "items_kept": 15,
       "error": null,
-      "response_sha256": "85f8711352c45ae24740bb909c43d892665f8b9c357c1d5f1de366779737157d"
+      "response_sha256": "e8a0955c84e6367e392476ea6a3af0eebd905d6bf88848d5d27613fe97f746ee"
     },
     {
       "key": "donga_entertainment",
@@ -77,14 +77,14 @@
       "url": "https://rss.donga.com/entertainment.xml",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 90224,
-      "duration_sec": 1.14,
+      "bytes": 90273,
+      "duration_sec": 2.17,
       "ok": true,
       "items_in_feed": 50,
-      "items_matched": 7,
-      "items_kept": 5,
+      "items_matched": 8,
+      "items_kept": 7,
       "error": null,
-      "response_sha256": "348006fc743848cdf464a844fe7ff9a6076fae22018be8ae60fe8bdecb49ea0f"
+      "response_sha256": "793f3d509ff9cc0930c6d1eb2a91b1fd8d8367db34f08542f979d39f98382fd4"
     },
     {
       "key": "sbs_entertainment",
@@ -93,13 +93,13 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 254708,
-      "duration_sec": 0.89,
+      "duration_sec": 1.25,
       "ok": true,
       "items_in_feed": 29,
       "items_matched": 13,
       "items_kept": 6,
       "error": null,
-      "response_sha256": "7fb3027be9b75c99362e428e672f9eff2d2944acade959960726fd4b0f17a8c1"
+      "response_sha256": "e75bb6d854d39e0743189f0d8d64d90b39afdeae155446bd2eae0a8d169d8afc"
     },
     {
       "key": "soompi",
@@ -108,7 +108,7 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 151934,
-      "duration_sec": 0.32,
+      "duration_sec": 0.34,
       "ok": true,
       "items_in_feed": 60,
       "items_matched": 14,
@@ -123,7 +123,7 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 13367,
-      "duration_sec": 0.09,
+      "duration_sec": 1.82,
       "ok": true,
       "items_in_feed": 10,
       "items_matched": 1,
@@ -137,17 +137,777 @@
       "url": "https://news.google.com/rss/search?q=K-pop+OR+%EC%BB%B4%EB%B0%B1+OR+%EC%95%84%EC%9D%B4%EB%8F%8C&hl=ko&gl=KR&ceid=KR%3Ako",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 114257,
-      "duration_sec": 0.5,
+      "bytes": 114610,
+      "duration_sec": 0.4,
       "ok": true,
       "items_in_feed": 100,
-      "items_matched": 62,
-      "items_kept": 9,
+      "items_matched": 65,
+      "items_kept": 11,
       "error": null,
-      "response_sha256": "5eb1e390129b1f2c55f08848e481e1e3e74a295cffdf97307caaaa7bd0e62169"
+      "response_sha256": "b3e1ce23976956915dfdd4853a1d959f9aa91dc0ed0630dace29353da37e67e2"
     }
   ],
   "items": [
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16?oc=5",
+      "source_url_hash": "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d",
+      "source_posted_at": "2027-01-02T07:48:08+09:00",
+      "source_posted_at_raw": "Fri, 01 Jan 2027 22:48:08 GMT",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
+      "raw_summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "방탄소년단"
+      ],
+      "matched_strong_keywords": [
+        "방탄소년단"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:cd37ee4d8b9ae680",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16?oc=5",
+        "source_url_hash": "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d",
+        "raw_kr": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스\n\n방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
+        "raw_kr_sha256": "43fb4279e1326c42e319f01cdafe7a43ad353d269762baedc041a46e6ace10df",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:48:08+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:48:08+09:00",
+        "utc_epoch": 1798843688,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:48:08+00:00",
+        "est": "2027-01-01T17:48:08-05:00",
+        "pst": "2027-01-01T14:48:08-08:00",
+        "jst": "2027-01-02T07:48:08+09:00",
+        "wib": "2027-01-02T05:48:08+07:00"
+      },
+      "guid": "CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16",
+      "raw_item_sha256": "4cdff23d5b42d4c3f48ecc8a5dfd4e631d389fa90a0c5fec9babf3619bc5738c",
+      "original_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "BTS' Jin Claims 'Throne' as Best Idol for 2 Consecutive Weeks.. No. 1 in the Male Category for the 4th Week of December - Star News",
+          "summary": "BTS's Jin holds the 'throne' of Best Idol for two consecutive weeks... No. 1 in the male category for the fourth week of December - Star News",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre - Star News",
+          "summary": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre StarNews",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "防弹少年团的 JIN 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
+          "summary": "防弹少年团 Jin 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BTSのジン、ベストアイドルで2週連続「王座」…男性部門で12月第4週1位 - STARNEWS",
+          "summary": "BTSのジン、ベストアイドルで2週連続「王座」..男性部門12月第4週1位 スターニュース",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "جين من فرقة BTS يحتل \"العرش\" في تصنيف \"أفضل أيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الرجال للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
+          "summary": "جين من فرقة BTS، \"على العرش\" في تصنيف \"بست آيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الذكور للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Джин из BTS две недели подряд занимает «трон» в рейтинге Best Idol... 1-е место в мужской категории на 4-й неделе декабря - Star News",
+          "summary": "Джин из BTS занимает «трон» в рейтинге «Лучший айдол» 2 недели подряд... 1-е место в мужской категории за 4-ю неделю декабря. Star News",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
+          "summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304825/1",
+      "source_url_hash": "5a34a07fcceb8f212e538607f96fed17844402e74794fab7f116f2b2365014e0",
+      "source_posted_at": "2027-01-02T07:46:47+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 07:46:47 +0900",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
+      "raw_summary": "[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "아이브",
+        "르세라핌",
+        "에이핑크",
+        "투어"
+      ],
+      "matched_strong_keywords": [
+        "아이브",
+        "르세라핌",
+        "에이핑크"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:5a34a07fcceb8f21",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20270102/135304825/1",
+        "source_url_hash": "5a34a07fcceb8f212e538607f96fed17844402e74794fab7f116f2b2365014e0",
+        "raw_kr": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)\n\n[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는 여자'를 꼽아 엉뚱한 매력을 드러냈다.같은 날 공개된 유튜브 콘텐츠 '아이돌 집밥 향우회'에서는 아이브 레이와 만났다. 일본 오사카 출신인 카즈하는 어린 시절 어머니가 만들어주던 도리아를 직접 요리했다. 능숙하게 요리를 이끌다가도 식재료 봉지를 뜯지 못해 애를 먹으며 반전 매력을 보여줬다.지난해 넷플릭스 예능 '대환장 기안장 시즌2'에서도 성실한 막내 직원",
+        "raw_kr_sha256": "79becd65a01288b7b1378ae1ec850980b9b8ce37366ae365c455c1740a40ea8c",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:46:47+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:46:47+09:00",
+        "utc_epoch": 1798843607,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:46:47+00:00",
+        "est": "2027-01-01T17:46:47-05:00",
+        "pst": "2027-01-01T14:46:47-08:00",
+        "jst": "2027-01-02T07:46:47+09:00",
+        "wib": "2027-01-02T05:46:47+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "aec61286d351919d9df2853a0c87d54735922bbbcfbfd411f74d0b8deb81dd2c",
+      "original_title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "Kazuha wants to be a \"woman who gets on people's nerves\" in the new year… \"Is my time finally coming?\" (Empty House Daesung)",
+          "summary": "[Sports Donga, Reporter Jeong-yeon Lee] Kazuha from the group Le Sserafim humorously chose \"annoying woman\" as the label she wants to be associated with in the new year. Born in 2003 under the zodiac sign of the Sheep, Kazuha appeared on the YouTube channel \"Jipdaesung\" on January 1st, specifically on the segment \"Empty House Daesung,\" where she celebrated the New Year with fellow Sheep-born stars such as Apink's Park Chorong, MeloMance's Kim Min-seok, and TWS's Shin Yoo. Kazuha shared her thoughts on the New Year, saying, \"They say that as you get older, you become more and more beautiful. I'm looking forward to having an adult aura,\" she said, sharing her feelings about the New Year. When she received the invitation, she said, \"Is my time finally coming?\"She said she thought, \"Is my time finally coming?\" and the label she wants to be known by this year is \"annoying...\"",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Kazuha quiere ser una «mujer molesta» en el nuevo año... «¿Por fin ha llegado mi momento?» («Jipdaesung: La casa vacía»)",
+          "summary": "[Reportera Lee Jeong-yeon de Sports Donga] Kazuha, del grupo LE SSERAFIM, provocó risas al mencionar que el adjetivo que le gustaría que se le atribuyera en el nuevo año es «mujer molesta». Kazuha, nacida en 2003 bajo el signo del carnero, apareció el día 1 en el programa «Binjip Daesung» del canal de YouTube «Jip Daesung» y celebró el Año Nuevo con otras estrellas nacidas bajo el signo del carnero, como Park Chorong de Apink, Kim Min-seok de MeloMance y Shin Yoo de TWS. Kazuha comentó: «Dicen que una se vuelve más bella a medida que envejece. «Tengo ganas de que empiece a desprender el aroma de una adulta», expresó sobre sus impresiones de cara al nuevo año. Cuando recibió la invitación para participar, pensó: «¿Por fin está llegando mi momento?».Dijo que tuvo esa sensación, y que el adjetivo que le gustaría que se le atribuyera este año es «molesta...».",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "KAZUHA 希望在新的一年里成为“惹人厌的女人”……“终于轮到我了吗？”（《空屋大成》）",
+          "summary": "【体育东亚记者李贞妍】LE SSERAFIM组合的KAZUHA表示，她希望在新的一年里被冠以“惹人厌的女人”的称号，引发笑声。2003年出生的KAZUHA属羊，1月1日，她出演了YouTube频道“大成家”的《空屋大成》，与Apink的朴初珑、MeloMance的金敏锡、TWS的申有等属羊的明星一起迎接新年。KAZUHA表示：“听说人随着年龄的增长会变得越来越漂亮。我期待着散发出成熟的气息。”她这样表达了对新年的感受。在接到邀请时，她曾想：“终于轮到我了吗？”她还表示，今年她希望获得的标签是“惹人厌的……”。",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "カズハ、新年には「うっとうしい女」になりたい…「ついに私の時代？」(空き家大成)",
+          "summary": "【スポーツ東亜 イ・ジョンヨン記者】グループLE SSERAFIMのカズハが、新年につけられたい形容詞として「うっとうしい女」を挙げて笑いを誘った。2003年生まれの羊年であるカズハは、1日にYouTubeチャンネル「ジプ・デソン」の「ビンジプ・デソン」に出演し、Apinkのパク・チョロン、MeloManceのキム・ミンソク、TWSのシンユなど羊年のスターたちと新年を迎えた。カズハは「年を取るごとにどんどんきれいになると言われた。大人の雰囲気が漂うような気がして楽しみです」と新年を迎える感想を述べた。出演依頼の連絡を受けたときは「ついに私の時代が来るのかな？」「という気がした」と語り、今年得たい形容詞としては「うざい…」を挙げた。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كازوها: \"أريد أن أصبح \"امرأة مزعجة\" في العام الجديد...\" هل حان دوري أخيرًا؟\" (بين جيب داي سونغ)",
+          "summary": "[صحيفة سبورتس دونجا، الكاتبة لي جونغ-يون] أثارت كازوها من فرقة \"لي سرافيم\" الضحك عندما اختارت عبارة \"المرأة المزعجة\" كلقب ترغب في الحصول عليه في العام الجديد. ظهرت كازوها، المولودة في عام 2003 (عام الثور)، في حلقة \"بيت داي سونغ الفارغ\" على قناة اليوتيوب \"بيت داي سونغ\" في الأول من يناير، واحتفلت بالعام الجديد مع نجوم مولودين في عام الثور مثل بارك تشو-رونغ من فرقة \"أ-بينك\"، وكيم مين-سوك من فرقة \"ميلومانز\"، وشين يو من فرقة \"تورس\". قالت كازوها: \"يقولون إن المرأة تصبح أكثر جمالًا كلما تقدمت في العمر. وأعربت عن مشاعرها حيال العام الجديد قائلة: \"أشعر بالحماس لأنني سأتمتع برائحة البالغين\". وعندما تلقت اتصالاً للدعوة، قالت: \"هل حان دوري أخيرًا؟\"وقالت إنها فكرت في ذلك، والصفة التي ترغب في الحصول عليها هذا العام هي \"امرأة مزعجة...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Кадзуха: «В новом году я хочу стать «раздражающей девушкой»… «Наконец-то настало мое время?» (Шоу «Пустой дом Дэсона»)",
+          "summary": "[Репортер Ли Чжон Ён, «Спорт Донъа»] Кадзуха из группы Le Sserafim вызвала смех, назвав «раздражающую женщину» эпитетом, который она хотела бы получить в новом году. Кадзуха, родившаяся в 2003 году в год Овцы, 1 января появилась в программе «Пустой дом Дэсона» на YouTube-канале «Дом Дэсона» и встретила Новый год со звездами, рожденными в год Овцы, такими как Пак Чхо Рон из Apink, Ким Мин Сок из MeloMance и Син Ю из TWS. Кадзуха сказала: «Говорят, что с возрастом люди становятся все красивее. Я с нетерпением жду, когда от меня будет исходить аромат взрослой женщины», — поделилась она своими впечатлениями о наступлении Нового года. Когда ей позвонили с приглашением, она подумала: «Неужели наконец-то настало мое время?»Она также сказала, что эпитетом, который она хотела бы получить в этом году, является «раздражающая…»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
+          "summary": "[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OcmpRM2owYmtOc3BRVmU5YUtxVTkyWDFKZGZ0aHJ1Q2tOdWJpSFBJX2FQV0VtSXhCSzhBUk45T3VwTG5MVVhPeEJxRG1GRVVGQWR2Nzh5VQ?oc=5",
+      "source_url_hash": "d10a0992d9a1addafe48d4a79856c5dc9e9b44e87646b0439d8c14b7ac76be92",
+      "source_posted_at": "2027-01-02T07:30:00+09:00",
+      "source_posted_at_raw": "Fri, 01 Jan 2027 22:30:00 GMT",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1",
+      "raw_summary": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] 뉴스1",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "제로베이스원"
+      ],
+      "matched_strong_keywords": [
+        "컴백",
+        "제로베이스원"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:d10a0992d9a1adda",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OcmpRM2owYmtOc3BRVmU5YUtxVTkyWDFKZGZ0aHJ1Q2tOdWJpSFBJX2FQV0VtSXhCSzhBUk45T3VwTG5MVVhPeEJxRG1GRVVGQWR2Nzh5VQ?oc=5",
+        "source_url_hash": "d10a0992d9a1addafe48d4a79856c5dc9e9b44e87646b0439d8c14b7ac76be92",
+        "raw_kr": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1\n\n파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] 뉴스1",
+        "raw_kr_sha256": "6e11e1c21eb6427658081877b8b3b6e5a60749d21e1877f2bb5135d83cd22c7e",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:30:00+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:30:00+09:00",
+        "utc_epoch": 1798842600,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:30:00+00:00",
+        "est": "2027-01-01T17:30:00-05:00",
+        "pst": "2027-01-01T14:30:00-08:00",
+        "jst": "2027-01-02T07:30:00+09:00",
+        "wib": "2027-01-02T05:30:00+07:00"
+      },
+      "guid": "CBMiV0FVX3lxTE5OcmpRM2owYmtOc3BRVmU5YUtxVTkyWDFKZGZ0aHJ1Q2tOdWJpSFBJX2FQV0VtSXhCSzhBUk45T3VwTG5MVVhPeEJxRG1GRVVGQWR2Nzh5VQ",
+      "raw_item_sha256": "f7bdbdc175cb518aeb623530e6de582a64226bf494d1da5317ee1c9ba634d23d",
+      "original_title": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "From fine dining to theater… ZEROBASEONE's bold attempt for their 'January comeback' [N-Issue] - News1",
+          "summary": "From fine dining to theater… ZEROBASEONE's bold attempt for their 'January comeback' [N-Issue] News1",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Desde alta cocina hasta teatro… El atrevido intento de ZEROBASEONE para su «regreso en enero» [N-Issue] - News1",
+          "summary": "Desde alta cocina hasta teatro... El atrevido intento de ZEROBASEONE para su «regreso en enero» [N-Issue] News1",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从精致餐饮到戏剧表演……“1月回归”的ZEROBASEONE大胆尝试【N热点】 - News1",
+          "summary": "从精致餐饮到戏剧表演……“1月回归”的ZEROBASEONE大胆尝试【N热点】News1",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "高級レストランから演劇まで…「1月カムバック」ZEROBASEONEの大胆な挑戦 [Nイシュー] - ニュース1",
+          "summary": "高級レストランから演劇まで…「1月カムバック」ZEROBASEONEの大胆な試み［Nイシュー］ニュース1",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من المطاعم الفاخرة إلى المسرحيات... محاولة جريئة من فرقة زيروبيسوان \"العودة في يناير\" [N-Issue] - نيوز 1",
+          "summary": "من المطاعم الفاخرة إلى المسرحيات... محاولة جريئة من فرقة زيروبيسوان التي \"ستعود في يناير\" [N-Issue] نيوز 1",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От изысканной кухни до театрального представления… Смелый эксперимент группы ZEROBASEONE, которая «вернется в январе» [N-новости] - News1",
+          "summary": "От изысканной кухни до театральной постановки… Смелый эксперимент группы ZEROBASEONE, «возвращающейся в январе» [N-новости] News1",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] - 뉴스1",
+          "summary": "파인 다이닝에 연극까지…'1월 컴백' 제로베이스원의 과감한 시도 [N이슈] 뉴스1",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304787/1",
+      "source_url_hash": "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6",
+      "source_posted_at": "2027-01-02T07:28:35+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 07:28:35 +0900",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+      "raw_summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "에스파"
+      ],
+      "matched_strong_keywords": [
+        "에스파"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:0762a883216a6a35",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20270102/135304787/1",
+        "source_url_hash": "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6",
+        "raw_kr": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼\n\n[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나. 저는 좀 바로 씻지 못한다\"며 \"침대에는 절대 못 눕고 소파에 일단 무조건 눕는 타입\"이라고 설명했다.유병재도 귀가 후 씻기까지 어느 정도 시간이 필요하다며 공감했다. 그러나 샤워 횟수를 놓고는 두 사람의 생활 방식이 갈렸다.하루에 두 번 샤워한다는 유병재의 말에 카리나는 놀라워하며 자신은 외출 전 세수와 양치를 하고 귀가 후 샤워한다고 밝혔다. 이어 피부가",
+        "raw_kr_sha256": "cd4ce47ae67d71dd3393c9289de6b9bff5d05f5237317837be5b3fe915d4bd15",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:28:35+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:28:35+09:00",
+        "utc_epoch": 1798842515,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:28:35+00:00",
+        "est": "2027-01-01T17:28:35-05:00",
+        "pst": "2027-01-01T14:28:35-08:00",
+        "jst": "2027-01-02T07:28:35+09:00",
+        "wib": "2027-01-02T05:28:35+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "48e94c3d171cf294b5627201087193191e8a6a5167e73d058c1fe16025e3451a",
+      "original_title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "Karina always heads straight to the couch when she gets home before showering… Never the bed.",
+          "summary": "[Sports Donga, Reporter Lee Jeong-yeon] Karina from the group aespa confessed that when she returns home, she doesn't immediately shower but instead lies down on the sofa. She brought laughter with her candid remark that she only showers once a day. Karina appeared as a guest in the video titled \"[Nuisance Show] It's someone's birthday on January 1st, but I don't know who it is;\" which was released on Yoo Byung-jae's YouTube channel on the 1st. On that day, an anonymous informant revealed about Karina's usual lifestyle, saying, \"I don't think she's the type to shower right after coming home. She really likes to lie down,\" he revealed. In response, Karina said, \"It's not that I don't shower often, but there are people who shower as soon as they get home…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Karina, al llegar a casa, siempre se va al sofá antes de ducharse... Nunca se va a la cama.",
+          "summary": "[Periodista Lee Jeong-yeon de Sports Donga] Karina, del grupo aespa, confesó que cuando llega a casa, no se ducha inmediatamente y se acuesta en el sofá. Su sincera afirmación de que solo se ducha una vez al día provocó risas. Karina apareció como invitada en el vídeo titulado «[Nuiso] Es mi cumpleaños el 1 de enero, pero no sé quién es», publicado el día 1 en el canal de YouTube de Yoo Byung-jae. Ese día, una fuente anónima reveló sobre los hábitos cotidianos de Karina: «No creo que sea de las que se ducha nada más llegar a casa. Le encanta tumbarse». Ante esto, Karina comentó: «No es que no me duche mucho, sino que hay gente que se ducha nada más llegar a casa...».",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Karina，回家后在洗漱前一定会先躺到沙发上……绝对不会躺到床上。",
+          "summary": "【体育东亚记者李贞妍】女子组合aespa的Karina坦言，她回到家后不会马上洗澡，而是会躺在沙发上。她坦率地表示自己一天只洗一次澡，引发了笑声。1月1日，通过刘炳宰的YouTube频道发布的名为“【Nuiso】1月1日是某人的生日，但不知道是谁；”的视频中，Karina作为嘉宾出镜。当天，一位匿名爆料人就Karina的日常习惯爆料称：“她好像不是一进家门就马上洗澡的那种人。她非常喜欢躺着。”对此，Karina表示：“不是说我不常洗澡，而是有些人一进家门就会马上洗澡……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "カリナ、帰宅したら洗う前に必ずソファへ…ベッドは絶対ダメ",
+          "summary": "[スポーツ東亜 イ・ジョンヨン記者] グループaespaのカリナが、家に帰ったらすぐにシャワーを浴びずにソファに横になることを告白した。シャワーは1日に1回しか浴びないという正直な発言で笑いを誘った。1日、ユ・ビョンジェのYouTubeチャンネルを通じて公開された「[ニュショー] 1月1日が誕生日なのに誰だかわからない；」というタイトルの動画に、カリナがゲストとして出演した。この日、匿名の情報提供者はカリナの普段の生活習慣について「家に帰ってすぐにシャワーを浴びるタイプではないようだ。横になるのがすごく好きなんです」と暴露した。これに対し、カリナは「あまりシャワーを浴びないんじゃなくて、家に帰ったらすぐにシャワーを浴びる人もいるじゃないですか……」と答えた。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كارينا، عندما تعود إلى المنزل، تذهب إلى الأريكة دائمًا قبل الاستحمام... لا يجوز لها الذهاب إلى السرير أبدًا",
+          "summary": "[صحيفة سبورتس دونجا، مراسلة لي جونغ-يون] اعترفت كارينا من فرقة إسبا بأنها عندما تعود إلى المنزل، لا تستحم على الفور، بل تستلقي على الأريكة. أثارت ضحكًا بتصريحها الصريح بأنها تستحم مرة واحدة فقط في اليوم. ظهرت كارينا كضيفة في الفيديو بعنوان \"[نيشو] عيد ميلادي في 1 يناير، لكنني لا أعرف من هو؛\" الذي نُشر على قناة يو بيونغ جاي على اليوتيوب في الأول من الشهر. في ذلك اليوم، كشف مصدر مجهول عن عادات كارينا اليومية قائلاً: \"لا يبدو أنها تميل إلى الاستحمام فور عودتها إلى المنزل. وكشف قائلًا: \"إنها تحب الاستلقاء كثيرًا\". فردت كارينا قائلة: \"ليس الأمر أنها لا تستحم جيدًا، ولكن هناك أشخاص يستحمون فور دخولهم المنزل...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Карина, придя домой, обязательно ложится на диван, прежде чем принять душ... На кровать — ни в коем случае",
+          "summary": "[Репортер Ли Чжон Ён, Sports Donga] Карина из группы aespa призналась, что, когда она возвращается домой, она не сразу идет мыться, а ложится на диван. Она вызвала смех своим откровенным заявлением о том, что принимает душ только один раз в день. В видео под названием «[Nuis Show] У кого-то день рождения 1 января, но мы не знаем, у кого», опубликованном 1 января на YouTube-канале Ю Бён Чжэ, Карина выступила в качестве гостьи. В этот день анонимный информатор рассказал о привычках Карины: «Похоже, она не из тех, кто, придя домой, сразу идет в душ. Она очень любит лежать», — признался он. На это Карина ответила: «Дело не в том, что я не люблю мыться, просто есть люди, которые, приходя домой, сразу идут в душ...»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+          "summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304775/1",
+      "source_url_hash": "131020f800ac3ee721b77e3db2544ab51d68e6de490c7a1cf7815da8f953822a",
+      "source_posted_at": "2027-01-02T07:19:32+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 07:19:32 +0900",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
+      "raw_summary": "[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베…",
+      "category": "kr_first",
+      "topic_category": "live",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "팬미팅",
+        "안무",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "팬미팅",
+        "안무"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:131020f800ac3ee7",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20270102/135304775/1",
+        "source_url_hash": "131020f800ac3ee721b77e3db2544ab51d68e6de490c7a1cf7815da8f953822a",
+        "raw_kr": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지\n\n[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베스티의 첫 팬미팅을 마친 그는 아침 비행기로 귀국해 곧바로 '가요대제전' 녹화에 참여했다.다음 날 다혜는 \"짬뽕을 먹고 잤다\"며 \"소주도 한 두 잔인가? 진짜로 일부러 먹고 잤어요\"라고 솔직하게 밝혔다. 무대에서 바닥을 사용하는 안무를 소화하다 다리에 멍이 든 모습도 공개했다.시상식과 미팅까지 마치고 귀가한 다혜는 \"다들 너무 살이 빠졌다고 걱정을 많이 해주",
+        "raw_kr_sha256": "e0e91242a029ac92620cd0e9234273607ad510fd827b2e979276f7e0044e9044",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:19:32+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:19:32+09:00",
+        "utc_epoch": 1798841972,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:19:32+00:00",
+        "est": "2027-01-01T17:19:32-05:00",
+        "pst": "2027-01-01T14:19:32-08:00",
+        "jst": "2027-01-02T07:19:32+09:00",
+        "wib": "2027-01-02T05:19:32+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "84c80efd2bf1893826fb3539d05baf709ec6aff48ca523537ea140d60ba9c082",
+      "original_title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "BESTie's Dahye, how much weight did she lose?... She promised to gain 5 kg and even had Jjamppong and soju.",
+          "summary": "[Sports Donga, Reporter Jeong-yeon Lee] Da-hye from the group BESTie promised her fans, who were concerned about her weight loss since the group's reunion, that she would gain 5 kg. On the 1st, a video titled \"BESTie's First Fan Meeting | Precious Moments I Wouldn't Want to Wake Up From If It Were a Dream\" was posted on Da-hye's YouTube channel, \"Da-hye Did It.\" The video showed Da-hye fulfilling her year-end schedule, from the fan meeting in Macau to MBC's \"Gayo Daejejeon.\" Da-hye turned on the camera at 5:52 a.m. on the day of her departure for Macau and said, \"I haven't slept at all. I went home after rehearsing for the Gayo Daejejeon stage and the fan meeting, but I couldn't fall asleep,\" she confessed. In Macau…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Da-hye de BESTie, ¿cuánto peso ha perdido?... Promete ganar 5 kg y llega a comer «jjamppong» y beber «soju»",
+          "summary": "[Reportera Lee Jeong-yeon de Sports Donga] Dahye, del grupo BESTie, prometió a sus fans, preocupados por su pérdida de peso tras la reunión del grupo, que engordaría 5 kg. El 1 de enero, en el canal de YouTube de Dahye, «Dahye lo ha hecho todo», se publicó un vídeo titulado «Primer encuentro de fans de BESTie | Momentos preciosos de los que no querría despertar si fuera un sueño». El vídeo mostraba a Dahye cumpliendo con su agenda de fin de año, desde el encuentro de fans en Macao hasta el «Festival de Música» de MBC. Dahye encendió la cámara a las 5:52 de la madrugada del día de su salida hacia Macao y comentó: «No he podido pegar ojo. Después de ensayar para el escenario del Festival de Música y para el encuentro con los fans, me fui a casa, pero no conseguía dormir», confesó. En Macao...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "BESTie的多惠，到底瘦了多少……为了兑现增重5公斤的承诺，竟然连杂烩面和烧酒都喝上了",
+          "summary": "【体育东亚记者李贞妍】组合BESTIE的UJI向担心她组合重组后变瘦的粉丝们承诺将增重5公斤。1日，UJI的YouTube频道“UJI做了”发布了一段名为“BESTIE首次粉丝见面会丨如果这是梦，我也不想醒来的宝贵时刻”的视频。视频中记录了UJI从澳门粉丝见面会到MBC《歌谣大战》等年末行程的忙碌身影。UJI在前往澳门的当天凌晨5点52分打开了摄像头，说道：“我一分钟都没睡。我参加了歌谣大战的舞台彩排和粉丝见面会的彩排，然后回家了，但怎么也睡不着。”她坦言道。在澳门，贝……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BESTieのダヘ、どれだけ痩せたのか…5kg増量の約束にチャンポン麺と焼酎まで",
+          "summary": "【スポーツ東亜 イ・ジョンヨン記者】グループBESTieのダヘが、再結成後に痩せた姿を心配するファンに対して5kgの体重増加を約束した。1日、ダヘのYouTubeチャンネル「ダヘがやった」に「BESTie初のファンミーティングㅣ夢なら覚めたくない大切な瞬間たち」というタイトルの動画が公開された。動画には、マカオでのファンミーティングからMBC「歌謡大祭典」まで、年末のスケジュールをこなすダヘの姿が収められている。マカオ出発当日の午前5時52分にカメラをつけたダヘは「全く眠れなかった。歌謡大祭典のステージリハーサルとファンミーティングのリハーサルをして帰宅したのですが、全然眠れなかったんです」と打ち明けた。マカオでは…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كم فقدت داهي من فرقة بيستي من وزنها... حتى أنها وعدت بزيادة وزنها 5 كجم وأكلت طبق \"تشامبونغ\" وشربت السوجو",
+          "summary": "[صحيفة سبورتس دونجا، الكاتبة الصحفية لي جونغ-يون] وعدت داهي من فرقة بيستي بزيادة وزنها 5 كجم للمعجبين الذين كانوا قلقين بشأن فقدانها للوزن بعد عودة الفرقة. في الأول من الشهر، تم نشر فيديو بعنوان \"أول لقاء للمعجبين مع فرقة بيستي | لحظات ثمينة لا أريد الاستيقاظ منها إن كانت حلمًا\" على قناة داهي على اليوتيوب \"داهي غادا هيتا\". يظهر الفيديو داهي وهي تؤدي جدول أعمالها في نهاية العام، بدءًا من لقاء المعجبين في ماكاو وحتى \"مهرجان الأغاني\" على قناة إم بي سي. قامت داهي بتشغيل الكاميرا في الساعة 5:52 صباحًا في يوم مغادرتها إلى ماكاو، وقالت: \"لم أنم ولو للحظة. بعد أن تدربت على أداء مهرجان الأغاني الكورية وعلى اللقاء مع المعجبين، عدت إلى المنزل، لكنني لم أستطع النوم على الإطلاق\". في ماكاو...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Насколько похудела Дахэ из группы «Бести»… Она пообещала набрать 5 кг и даже ела чамппон и пила соджу",
+          "summary": "[Репортер Ли Чжон Ён, Sports DongA] Дахэ из группы BESTie пообещала фанатам, которые беспокоятся о ее похудении после воссоединения группы, что она наберет 5 кг. 1 декабря на YouTube-канале Дахэ «Дахэ сделала всё» было опубликовано видео под названием «Первая встреча BESTie с фанатами | Ценные моменты, от которых не хочется просыпаться, если это сон». В видео показано, как Дахэ выполняет свой график на конец года, начиная с встречи с фанатами в Макао и заканчивая «Музыкальным фестивалем» на MBC. Дахэ включила камеру в 5:52 утра в день отъезда в Макао и сказала: «Я совсем не спала. Я репетировала выступление на Музыкальном фестивале и фан-встречу, а потом пошла домой, но никак не могла заснуть», — призналась она. В Макао…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
+          "summary": "[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3cjdPaW9fb1FMVl9OOW1rcUsySDE0Q0xkdVhpMldySjRWbEVaWDN5V3FCT2hsOXQzc21iMmNuaWROZW0tanRORFgyN2o4SzBEdjJyazdZbndwOE9lZUZ6Sw?oc=5",
+      "source_url_hash": "009fe23f4d442b4873195930385f4f85ae1f9a659a76b989730dd309193f1f7d",
+      "source_posted_at": "2027-01-02T07:00:01+09:00",
+      "source_posted_at_raw": "Fri, 01 Jan 2027 22:00:01 GMT",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
+      "raw_title": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1",
+      "raw_summary": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② 뉴스1",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백"
+      ],
+      "matched_strong_keywords": [
+        "컴백"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:009fe23f4d442b48",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3cjdPaW9fb1FMVl9OOW1rcUsySDE0Q0xkdVhpMldySjRWbEVaWDN5V3FCT2hsOXQzc21iMmNuaWROZW0tanRORFgyN2o4SzBEdjJyazdZbndwOE9lZUZ6Sw?oc=5",
+        "source_url_hash": "009fe23f4d442b4873195930385f4f85ae1f9a659a76b989730dd309193f1f7d",
+        "raw_kr": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1\n\n언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② 뉴스1",
+        "raw_kr_sha256": "6294a8c645e15d3577bff9d6532c843b6b123ed77f03574daf77507a695ec58f",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T07:00:01+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T07:00:01+09:00",
+        "utc_epoch": 1798840801,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T22:00:01+00:00",
+        "est": "2027-01-01T17:00:01-05:00",
+        "pst": "2027-01-01T14:00:01-08:00",
+        "jst": "2027-01-02T07:00:01+09:00",
+        "wib": "2027-01-02T05:00:01+07:00"
+      },
+      "guid": "CBMiYEFVX3lxTFB3cjdPaW9fb1FMVl9OOW1rcUsySDE0Q0xkdVhpMldySjRWbEVaWDN5V3FCT2hsOXQzc21iMmNuaWROZW0tanRORFgyN2o4SzBEdjJyazdZbndwOE9lZUZ6Sw",
+      "raw_item_sha256": "af516dceb825f6001e781e99dd91287de26c72d69bd02185d80fcec5a440a429",
+      "original_title": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "\"Unnies\" Comeback → Continued Popularity of Cooking Shows and Intellectual Survival Programs… The Entertainment Landscape for the New Year [New Year Special - Broadcasting] 2 - News1",
+          "summary": "\"Unnies\" Comeback → Continued Popularity of Cooking Shows and Intellectual Survival Programs… The Entertainment Landscape in the New Year [New Year Special - Broadcasting] 2 News1",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El regreso de las hermanas → Continúa la fiebre de los programas de cocina y los concursos de inteligencia… El panorama de los programas de variedades del nuevo año [Especial de Año Nuevo - Programas de televisión] 2 - News1",
+          "summary": "El regreso de las «Unnies» → Continúa la fiebre de los programas de cocina y los concursos de inteligencia… El panorama de los programas de variedades en el nuevo año [Especial de Año Nuevo - Programas de televisión] 2 News1",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "《姐姐们》回归→烹饪节目、脑力竞技类节目热度持续……新年综艺格局【新年特辑-综艺】2 - News1",
+          "summary": "《姐姐们》回归→烹饪节目、脑力竞技类节目热度持续……新年综艺格局【新年特辑-综艺】2 News1",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「オンニたち」のカムバック→クッキング番組・頭脳サバイバル番組の人気が継続…新年のバラエティ番組の勢力図［新年特集-放送］2 - ニュース1",
+          "summary": "「オンニたち」のカムバック→クッキング番組・頭脳サバイバル番組の人気が継続…新年のバラエティ番組の勢力図【新春特集-放送】2 ニュース1",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة برنامج \"أونّي دول\"→ استمرار شعبية برامج الطبخ وبرامج المسابقات الذهنية... مشهد البرامج الترفيهية في العام الجديد [خاص بالعام الجديد - البث]2 - نيوز وان",
+          "summary": "عودة برنامج \"أونني دول\"→ استمرار رواج برامج الطبخ وبرامج المسابقات الذهنية... مشهد البرامج الترفيهية في العام الجديد [خاص بالعام الجديد - برامج تلفزيونية]2 نيوز وان",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение «Сестричек» → Продолжается бум кулинарных шоу и интеллектуальных игр на выживание… Ландшафт развлекательных шоу в новом году [Новогодний выпуск — Телевидение]2 — News1",
+          "summary": "Возвращение «Сестричек» → Продолжается бум кулинарных шоу и интеллектуальных игр на выживание… Ландшафт развлекательных шоу в новом году [Новогодний выпуск — Телевидение]2 News1",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② - 뉴스1",
+          "summary": "언니들 컴백→쿡방·두뇌 서바이벌 열풍 지속…새해 예능 판도 [신년특집-방송]② 뉴스1",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T08:02:10+09:00"
+    },
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
@@ -157,7 +917,7 @@
       "source_url_hash": "7078a4bcc3091b3bca4552df6337effd8b0dd939637121c1561d99d6b52c6d96",
       "source_posted_at": "2027-01-02T06:20:03+09:00",
       "source_posted_at_raw": "2027-01-02 06:20:03",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "매크로는 안 되고 AI 비서는 된다?…공연 예매의 새로운 변수 [이수진의 1열 리포트]",
       "raw_summary": "인공지능(AI)이 식당 예약과 상품 구매를 넘어 공연 티켓 예매 시장까지 파고들고 있다. 이용자를 대신해 각종 업무를 수행하는 AI 에이전트 서비스, 이른바 'AI 비서'가 빠르게 대중화되면서다. 공연 예매의 편의성을 높일 수 있다는 기대가 나오는 한편, 기존 부정 예매 수단인 매크로와의 경계가 모호해지면서 예매 공정성을 둘러싼 새로운 논쟁도 일고 있다. 최근 국내외 주요 플랫폼들은 잇따라 AI 비서 서비스를 선보이고 있다. 앱 분석 서비스 와이즈랩·리테일에 따르면 해당 시장에서 선두를 달리고 있는 '피클'의 지난해 12월 21~…",
       "category": "kr_first",
@@ -187,7 +947,7 @@
         "raw_kr_sha256": "d935182f00a22382ace1fba1450c49f6f9c3cecc9497f6a99e150b0d7b66fd86",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T06:20:03+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -286,7 +1046,7 @@
       "source_url_hash": "6049dee82dfeb77af137b316311f0f2b4d46d1fe44b7d52c9951b8ff5f57b271",
       "source_posted_at": "2027-01-02T06:00:04+09:00",
       "source_posted_at_raw": "2027-01-02 06:00:04",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
       "raw_summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이…",
       "category": "comeback",
@@ -326,7 +1086,7 @@
         "raw_kr_sha256": "3a24a4f5da763cf13794e184e3fd9ee93716e09006fdbfb46af45360b00836c0",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T06:00:04+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -425,7 +1185,7 @@
       "source_url_hash": "8b924091a502491a805aba2c768fd84242bb9327174b30ff891369fe6f7dd5d7",
       "source_posted_at": "2027-01-01T21:26:06+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 12:26:06 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "Watch: Kim Moo Yul's Secret Agent Past Is Filled With Classified Codes In \"Mr. Barcode\" Teaser",
       "raw_summary": "SBS's upcoming drama \"Mr. Barcode\" has released its first teaser! During the 2026 SBS Drama Awards, SBS aired a sneak peek of its upcoming drama \"Mr. Barcode.\" \"Mr. Barcode\" is a refreshing hero story about Yoon Jung Kook (Kim Moo Yul), a former top-secret intelligence assassin who is forced into r…",
       "category": "comeback",
@@ -537,7 +1297,7 @@
       "source_url_hash": "208ae014468b1639bdc35c51a9b5379e908ac092cd95c35306fe3f623021aff6",
       "source_posted_at": "2027-01-01T21:17:46+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 12:17:46 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 - 뉴스엔",
       "raw_summary": "이예지,13일 컴백 '골때녀' 데뷔골 막내의 눈도장 쾅쾅 뉴스엔",
       "category": "comeback",
@@ -564,7 +1324,7 @@
         "raw_kr_sha256": "cb24157ab497eae98158fa216bfa61a74a35c5f818daf1d4717a765bcc20f4fc",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T21:17:46+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -663,7 +1423,7 @@
       "source_url_hash": "e1ea77bba36635895f26de52510193321c068761ddbd5394ae02453ef24b2e5e",
       "source_posted_at": "2027-01-01T20:50:35+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 11:50:35 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "Multiple Reporters Slam Boy Group For Poor Attitude",
       "raw_summary": "An anonymous survey conducted with media reporters in Taiwan revealed the K-Pop group with the best and worst attitude while being interviewed. According to Taiwan's Liberty Times on December 31st,…",
       "category": "kr_first",
@@ -776,7 +1536,7 @@
       "source_url_hash": "28a8dc2be24f759036ac753121df8903a98f14877e6a60948bcff525ff9f51fb",
       "source_posted_at": "2027-01-01T20:33:15+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 11:33:15 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "ILLIT Takes 9th Win For \"You're Under Arrest\" On \"Music Bank\"",
       "raw_summary": "ILLIT has snagged a 9th music show trophy for \"You're Under Arrest\"! KBS 2TV's \"Music Bank\" did not air a new episode on January 1, but the music show still announced this week's winner on its official website. ILLIT claimed first place with \"You're Under Arrest,\" earning a total of 5,551 points on…",
       "category": "kr_first",
@@ -889,7 +1649,7 @@
       "source_url_hash": "e73e1de1d0f9e452bea9c30068f94dae34ba7530b6845bac857c6e9f275240e5",
       "source_posted_at": "2027-01-01T19:50:44+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 10:50:44 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "Watch: Performances From 2026 MBC Music Festival",
       "raw_summary": "Following annual tradition, the MBC Music Festival has once again rung in the new year! Hosted by SHINee's Minho, aespa's Karina, and TWS's Dohoon, the 2026 MBC Music Festival was held on December 31 with various artists' performances of their own songs as well as cover stages and collaborations. W…",
       "category": "kr_first",
@@ -1003,7 +1763,7 @@
       "source_url_hash": "eb03e1a30bbc7dcfc21f5e5620a229c45d130d7254de11567cfa931e17ac8c9d",
       "source_posted_at": "2027-01-01T19:30:00+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 10:30:00 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "아이유, 새해 첫 컴백 카운트다운…'인공 성격 무첨가' 통조림 든 반전 티저 - 케이트렌디뉴스",
       "raw_summary": "아이유, 새해 첫 컴백 카운트다운…'인공 성격 무첨가' 통조림 든 반전 티저 케이트렌디뉴스",
       "category": "comeback",
@@ -1032,7 +1792,7 @@
         "raw_kr_sha256": "01d499017573abd596a3045c5b27a672634c87dc331e7929144595d7e34e51c7",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T19:30:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1131,7 +1891,7 @@
       "source_url_hash": "41c59e1b50873b73038bd592a07598ba9f1fe28d94b123172e5751e374875688",
       "source_posted_at": "2027-01-01T17:47:39+09:00",
       "source_posted_at_raw": "2027-01-01 17:47:39",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"",
       "raw_summary": "방송인 남창희가 오는 13일 아버지가 된다. 당초 알려진 것보다 한 달여 빠른 시점이다. 1일 유튜브 채널 '뜬뜬'에는 '새해 덕담은 핑계고'라는 제목의 영상이 게재됐다. 영상에는 드라마 '은퇴요원+관리팀'의 배우 차승원과 김도훈이 출연해 유재석, 남창희와 이야기를 나눴다.영상에서 남창희는 유재석과 맞절로 새해 인사를 나눈 뒤 \"얼마 안 남았다\"며 아내의 출산 예정일이 오는 13일이라고 밝혔다.제작진 중 출산을 앞둔 스태프가 아들을 기다린다고 말하자 남창희는 \"같이 키우자. 애들은 같이 크는 것\"이라고 너스레를 떨었다.남창희와 윤…",
       "category": "kr_first",
@@ -1158,7 +1918,7 @@
         "raw_kr_sha256": "c071bb79c40a7dee40f245f9cfb4c20a3840946b3cc81a28c7faa196fd799123",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T17:47:39+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1257,7 +2017,7 @@
       "source_url_hash": "f49e94a7637fc3f0ff1a3cce526cf844f458346958acb25c816591d332a96efe",
       "source_posted_at": "2027-01-01T17:25:00+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 08:25:00 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "육아휴직 끝… 박신혜, 판사로 컴백 (지옥에서 온 판사2) - 스포츠경향",
       "raw_summary": "육아휴직 끝… 박신혜, 판사로 컴백 (지옥에서 온 판사2) 스포츠경향",
       "category": "comeback",
@@ -1283,7 +2043,7 @@
         "raw_kr_sha256": "2b7f7f5e479349fc5d128047a0435150549e49d4c46f099eeb6568ef5479de0c",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T17:25:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1382,7 +2142,7 @@
       "source_url_hash": "3264d169338d64554818d7f9128f61d018e65a85e51865727e2018b87ff632ee",
       "source_posted_at": "2027-01-01T17:07:19+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 08:07:19 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "아이브 리즈, 'Nothing but K-POP' 단독 MC…채널 티저 공개 - 국제뉴스",
       "raw_summary": "아이브 리즈, 'Nothing but K-POP' 단독 MC…채널 티저 공개 국제뉴스",
       "category": "comeback",
@@ -1411,7 +2171,7 @@
         "raw_kr_sha256": "f99eefb4b79fe7177c5b59badc1eb44f4f20d260d331071bdb6287e420b15cb8",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T17:07:19+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1510,7 +2270,7 @@
       "source_url_hash": "1b528b62b49a8873d072ea42ef5bd21af779bd64a4aa94250efe1aeec28a4f16",
       "source_posted_at": "2027-01-01T16:54:17+09:00",
       "source_posted_at_raw": "2027-01-01 16:54:17",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'여제' 안세영, 상금으로만 9억6800만원...2026 남녀 단식 선수 기준 1위",
       "raw_summary": "'셔틀콕 여제' 안세영(삼성생명)이 2026시즌도 상금 랭킹 1위를 지켰다. 배드민턴 통계사이트 '배드민턴랭크스'는 1일(한국시간) 소셜미디어(SNS)를 통해 각 종목별 상금 규모와 순위를 게재했다. 안세영은 순수 상금으로만 72만6650달러를 벌었다. 한화로 9억6862만원이다. 2위 왕즈이(중국)는 63만3025달러, 3위 야마구치 아카네(일본)는 54만5725달러다. 단식 기준으로는 남자를 포함해도 안세영이 1위다. 남자 단식 1위 안드레스 안톤센은 48만8175달러를 받았다. 안세영은 올 시즌 총 11번 우승 트로피를 들었…",
       "category": "kr_first",
@@ -1537,7 +2297,7 @@
         "raw_kr_sha256": "eaf0fe6aee07849dbb1d4369d76e7b3983e813327e7479bfb667f1cec5d4c267",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T16:54:17+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1636,7 +2396,7 @@
       "source_url_hash": "a5961184662ee71e5a31e5d96d69f2b0cca86d1a83a5f397ce3184692f04f1db",
       "source_posted_at": "2027-01-01T15:58:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 15:58:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "일정 위해 이동하다 차량 접촉사고…있지 류진, 병원서 정밀 검사·치료 예정",
       "raw_summary": "그룹 있지 멤버 류진이 차량 접촉사고를 겪어 새해 첫날인 1일 예정된 영화 '고딩형사' 무대인사에 불참한다.소속사 JYP엔터테인먼…",
       "category": "kr_first",
@@ -1665,7 +2425,7 @@
         "raw_kr_sha256": "5b9a9d8f792874cc805df9bc92c5eb85bd57317d79fda0f85ede4b00b638c95d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T15:58:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1764,7 +2524,7 @@
       "source_url_hash": "0ae106e56d3249ff5eb2ac3f813934aa37c5c312074b9de3ca49c659624202e0",
       "source_posted_at": "2027-01-01T15:34:30+09:00",
       "source_posted_at_raw": "2027-01-01 15:34:30",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'김병우♥' 함은정, 사랑둥이 며느리…\"시어머니가 엄청 큰 생일상 선물\" [KBS 연기대상]",
       "raw_summary": "배우 함은정의 결혼 생활 근황이 공개됐다.함은정은 지난 31일 서울 여의도 KBS홀에서 열린 '2026 KBS 연기대상'에 드라마 '여왕의 집'에서 호흡을 맞춘 박윤재와 시상자로 출연했다.이날 일일드라마 부문 시상자로 나선 박윤재는 함은정에게 \"저랑도 근 1년 만인데 어떻게 지내셨냐\"고 근황을 물었고, 함은정은 \"새로운 남자 만나 행복하게 지내고 있다\"며 김병우 감독과의 신혼 생활을 언급했다.이에 박윤재는 \"정말 행복하신 거 같더라. 개인적으로 통화했는데 얼마 전 생일이었다. 시어머니께서 엄청 큰 생일상을 선물해주셔서 싹 다 드셨…",
       "category": "kr_first",
@@ -1790,7 +2550,7 @@
         "raw_kr_sha256": "eff1bd03263ad199ab76ab3069a28360d9369a1cae7238fc05497fd989d70f99",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T15:34:30+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1889,7 +2649,7 @@
       "source_url_hash": "d20c44aa64cf2cb892488d428c272a41048367c5f2781886d219888d29f91b23",
       "source_posted_at": "2027-01-01T14:40:35+09:00",
       "source_posted_at_raw": "2027-01-01 14:40:35",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "안세영 독주 체제 제동? '이변 증가' 유력한 15점제 도입→여제 앞에 놓인 시험대",
       "raw_summary": "15점제 시대 개막, '여제' 안세영은 왕좌를 지킬 수 있을까세계배드민턴연맹(BWF)이 20년 만에 경기 방식을 바꾼다. 1월 4일부터 국제대회는 3게임 21점제 대신 3게임 15점제로 치러진다. 3게임 2선승제는 그대로이고 한 게임을 따는 데 필요한 점수만 줄어든다. 지난해 4월 BWF이 결정했다. '셔틀콕 여제' 안세영(삼성생명)은 지난해 11개 대회에서 우승했다. 시즌 마지막 대회였던 월드투어 파이널스에서 끊기긴 했지만, 이전까지 57연승을 달렸다. 그는 4년 연속 '올해의 여자 단식 선수'로 선정된 현역 최고다. 그러 안세…",
       "category": "kr_first",
@@ -1916,7 +2676,7 @@
         "raw_kr_sha256": "e3110ee89fb2e95d889a44b72ecef526b05a0cd33fe8758dc344495789f10165",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T14:40:35+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2015,7 +2775,7 @@
       "source_url_hash": "8582061539b2806b29983b49e20883e0e522e4e6b0aafe3434c037e2bc72a3f8",
       "source_posted_at": "2027-01-01T14:35:54+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 05:35:54 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "제로베이스원, 월드투어 추가 공연 확정…18일 컴백도 - 매일경제",
       "raw_summary": "제로베이스원, 월드투어 추가 공연 확정…18일 컴백도 매일경제",
       "category": "comeback",
@@ -2047,7 +2807,7 @@
         "raw_kr_sha256": "b9e848f1b4bf9f8b23039983df6b5e83c374740bff686e4c39fc1d3a04b3cf80",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T14:35:54+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2146,7 +2906,7 @@
       "source_url_hash": "ae90d995f38baab7dfc5061f7939b6a3d5b668e399dc9e19a6a5e9328f2763c3",
       "source_posted_at": "2027-01-01T14:33:50+09:00",
       "source_posted_at_raw": "2027-01-01 14:33:50",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'1월 1일생' 에스파 윈터, 도합 2억 쾌척…기부처도 뜻깊네",
       "raw_summary": "그룹 에스파 멤버 윈터가 새해 첫날인 1일 생일을 맞아 총 2억 원을 기부했다.소속사 SM엔터테인먼트에 따르면 이날 윈터는 생일 당일을 맞아 호국장학재단과 삼성서울병원 환자행복기금 측에 각각 1억 원을 전달했다.군인 가족인 윈터는 국가 수호와 국민 안전을 위해 헌신하는 군인들을 위해 순직하거나 다친 군인들에게 힘을 보태고자 호국장학재단에 기부를 결정했다.또한 윈터는 삼성서울병원 환자행복기금에는 에스파 공식 팬클럽 '마이(MY)'의 이름으로 1억 원을 기부했다. 윈터의 기부금은 경제적 어려움으로 치료에 부담을 겪는 환자들의 의료비…",
       "category": "comeback",
@@ -2183,7 +2943,7 @@
         "raw_kr_sha256": "3d1d2b3f78af54f38a4063eba48986fc0e5521db2c49b3e214c8466dda6f9aa2",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T14:33:50+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2282,7 +3042,7 @@
       "source_url_hash": "e85f900fedf031d5cfcb8bb0e3a54c47164850b1b97b263a188290c35e729f86",
       "source_posted_at": "2027-01-01T14:29:54+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 14:29:54 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "[공식] ITZY 류진, 새해 첫날 교통사고…'고딩형사' 무대인사 불참",
       "raw_summary": "[동아닷컴 최윤나 기자] 그룹 ITZY(있지) 류진이 새해 첫날 교통사고를 당했다.소속사 JYP엔터테인먼트는 1일 공식 홈페이지를 통해 \"오늘 오전 스케줄로 이동 중이던 ITZY 류진이 탑승한 차량에 접촉사고가 있었다\"고 밝혔다.이어 \"아티스트 및 동승한 직원 모두 크게 다치지는 않았으나 오늘 예정돼 있던 영화 '고딩형사' 무대인사에는 참석하지 않고 신속히 병원으로 이동해 정밀검사를 진행하고 치료를 받고자 한다\"고 설명했다.소속사는 \"아티스트 안정과 회복을 최우선으로 고려해 의료진 소견에 따라 적합한 치료를 진행할 수 있도록 하겠…",
       "category": "kr_first",
@@ -2311,7 +3071,7 @@
         "raw_kr_sha256": "de69dd4e57346e44abba0d5f4247083780cd5d19ad7e8bfb24a0ad0fe4efa961",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T14:29:54+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2410,7 +3170,7 @@
       "source_url_hash": "a7f634d47881293a6e53fc3bf45e96bd5646623bd53e4787d917743439883fd7",
       "source_posted_at": "2027-01-01T13:41:00+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 04:41:00 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "ILLIT moves past 'copying NewJeans' controversy and overtakes NewJeans [K-pop Scene] - 스포츠경향",
       "raw_summary": "ILLIT moves past 'copying NewJeans' controversy and overtakes NewJeans [K-pop Scene] 스포츠경향",
       "category": "kr_first",
@@ -2440,7 +3200,7 @@
         "raw_kr_sha256": "0a5e454b66b00b79634be67c625ebcb028f661f8f691cdca834cfda9d8d3d47a",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T13:41:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2539,7 +3299,7 @@
       "source_url_hash": "416de9a4b46f0d8c24f4f355dddeedf288adecd51ee76967320443d6eb3d1328",
       "source_posted_at": "2027-01-01T13:36:47+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 04:36:47 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "IVE's Liz Makes Heartfelt Donation To Help Oil Spill Recovery Efforts",
       "raw_summary": "IVE's Liz has made a thoughtful donation to a meaningful cause! On January 1, the Hope Bridge Korea Disaster Relief Association revealed that Liz had made a donation to support recovery efforts related to the recent oil spill caused by a tanker accident near Jindo. Liz's contribution will go toward…",
       "category": "kr_first",
@@ -2650,7 +3410,7 @@
       "source_url_hash": "c3dddf0c6f860be68ce8ba1deae3ef6233b82e57991314a8d1be91c716eebe4e",
       "source_posted_at": "2027-01-01T13:33:15+09:00",
       "source_posted_at_raw": "2027-01-01 13:33:15",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "있지 류진, 새해 첫날 접촉사고…\"정밀검사 예정, '고딩형사' 무대 인사 불참\" [공식]",
       "raw_summary": "그룹 있지 류진(신류진)이 새해 첫날 차량 접촉사고를 당해 영화 '고딩형사' 무대 인사에 불참한다.1일 소속사 JYP엔터테인먼트는 \"오늘 오전 스케줄로 이동 중이던 ITZY 류진이 탑승한 차량에 접촉사고가 있었다\"고 공지했다.소속사에 따르면 류진 및 동승한 직원 모두 크게 다치지는 않았으며 신속히 병원으로 이동했다. 이후 정밀검사를 진행해 치료를 받고자 류진은 이날 예정된 영화 '고딩형사' 무대 인사에는 불참한다는 설명이다.소속사는 \"아티스트 안정과 회복을 최우선으로 고려하여 의료진 소견에 따라 적합한 치료를 진행할 수 있도록 하…",
       "category": "kr_first",
@@ -2682,7 +3442,7 @@
         "raw_kr_sha256": "da025787e9295c670c01cd206e16d1e2233e6917f3a405f3c098adfb249f1bc3",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T13:33:15+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2781,7 +3541,7 @@
       "source_url_hash": "5613933f19efa9fcc3954a58bc6f289c320f27da613850beb2fa66ae6893db72",
       "source_posted_at": "2027-01-01T13:20:19+09:00",
       "source_posted_at_raw": "2027-01-01 13:20:19",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "\"갱년기\" 발언 뭇매 맞은 이서진, 한지민 앞 무릎 꿇었다 ('그사친')",
       "raw_summary": "'그냥사람친구' 이서진이 한지민 앞에서 무릎을 꿇은 전말이 공개된다.1일 방송하는 tvN 예능 '그냥사람친구'(이하 '그사친') 5회에서는 벨기에에서 따로 여행 중인 '이산즈' 이서진과 한지민, '반세기즈' 김용건과 박정수, '막내즈' 몬스타엑스 주헌과 트와이스 정연에게 예상치 못한 일들이 펼쳐진다.이날 방송에서 렌터카를 타고 겐트로 향하던 이서진과 한지민은 이동하는 차 안에서도 티격태격하던 중 돌발 상황을 겪어 크게 당황한다.우여곡절 끝 겐트에 입성한 지 얼마 되지 않아 이서진은 주차장에서 사고를 친다. 이에 이서진은 한지민 앞…",
       "category": "kr_first",
@@ -2809,7 +3569,7 @@
         "raw_kr_sha256": "2e8c5778812faad2012ae9f67334589bde402ed776d3a4918718847a91e637b7",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T13:20:19+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2908,7 +3668,7 @@
       "source_url_hash": "59048e961068b53cc5e92aa5e02a1285789ef2c233fef02ee12ec7252265ae1a",
       "source_posted_at": "2027-01-01T13:10:21+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 13:10:21 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 있지 멤버 류진이 새해 첫날 차량 접촉사고로 영화 무대인사 일정에 불참한다.",
       "category": "kr_first",
@@ -2935,7 +3695,7 @@
         "raw_kr_sha256": "c588a0b5bfc0d9e0ff43ff8c3697b9b629acf10a848bfa6f1b5fedf1d7c6e480",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T13:10:21+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3034,7 +3794,7 @@
       "source_url_hash": "1faf7928844d87953893e160458720ef95f78e2941f9f348814b4c9d5ac25979",
       "source_posted_at": "2027-01-01T13:09:34+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 04:09:34 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "ITZY's Ryujin Gets Into Minor Car Accident; To Sit Out Today's \"Teen Cop\" Promotions",
       "raw_summary": "ITZY's Ryujin will no longer be attending today's promotional event for her film \"Teen Cop\" after getting into a minor car accident. On January 1, JYP Entertainment officially announced that a vehicle carrying Ryujin had been involved in a minor collision earlier that morning. According to the agen…",
       "category": "kr_first",
@@ -3147,7 +3907,7 @@
       "source_url_hash": "aa4fcfe387f9efde417ff3ca96b2b0a4f2a49dbe73b71b01a2a2a35fb78e4644",
       "source_posted_at": "2027-01-01T12:42:56+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 03:42:56 +0000",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "aespa's Winter Makes Generous Donations On Her Birthday, Including One In Fan Club's Name",
       "raw_summary": "aespa's Winter celebrated her birthday by making two heartfelt donations to help those in need! On January 1, SM Entertainment revealed that Winter had donated a total of 200 million won (approximately $150,000) to two meaningful causes. The idol donated 100 million won (approximately $75,000) each…",
       "category": "kr_first",
@@ -3261,7 +4021,7 @@
       "source_url_hash": "f424af11e3ce57194e1f496f718077a6b5648767182defc4fb7c5c771e50a081",
       "source_posted_at": "2027-01-01T11:44:13+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 11:44:13 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'군인 가족' 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
       "raw_summary": "[스포츠동아 이정연 기자] 군인 가족으로 알려진 그룹 에스파의 윈터가 생일을 맞아 순직·부상 군인과 경제적 어려움을 겪는 환자들을 위해 2억 원을 기부했다.1일 소속사 SM엔터테인먼트에 따르면 윈터는 이날 호국장학재단과 삼성서울병원 환자행복기금에 각각 1억 원을 전달했다.군인 가족인 윈터는 평소 국가와 국민의 안전을 위해 헌신하는 군인들에게 존경과 감사의 마음을 가져왔다. 이를 계기로 순직하거나 공무 수행 중 부상을 입은 군인들을 지원하기 위해 기부를 결정했다.삼성서울병원에는 에스파의 공식 팬클럽 '마이(MY)' 이름으로 1억 원…",
       "category": "kr_first",
@@ -3289,7 +4049,7 @@
         "raw_kr_sha256": "8d0c2f83313993f491b84e569520d666fe2ab05968209bb612f2adff9e043f50",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:44:13+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3388,7 +4148,7 @@
       "source_url_hash": "000ababb63d87e2933b90bc9033ba71573c4befd88d5728c85a08e20d1ab8888",
       "source_posted_at": "2027-01-01T11:41:57+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:41:57 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = ▲ 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부 = 그룹 에스파 윈터가 1일 생일을 맞아 2억원을 기부했다...",
       "category": "kr_first",
@@ -3414,7 +4174,7 @@
         "raw_kr_sha256": "5c67c76990d04b3779888f2e3d81a18659790d618b770a18587fb8ea5bfe4a6d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:41:57+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3513,7 +4273,7 @@
       "source_url_hash": "fbd4ce6fc17b99ef136d5dbbbf10ed1010636929c34db6ead6815b45ce3c7037",
       "source_posted_at": "2027-01-01T11:28:13+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:28:13 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 우주소녀가 2019년 발표한 '이루리'가 정미년(丁未年) 새해에도 어김없이 음원 차트에서 역주행했다.",
       "category": "kr_first",
@@ -3541,7 +4301,7 @@
         "raw_kr_sha256": "f2720409085edbf988007554e22338f8e34f155d2c0e6beced1a3e33ee81d83e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:28:13+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3640,7 +4400,7 @@
       "source_url_hash": "11fc47281ae905becd2181427e4fb5f6e77f21b49cc347b1a161167d8feb63ce",
       "source_posted_at": "2027-01-01T11:09:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "\"진짜 재판을 시작할게요\"…'지옥에서 온 판사2' 박신혜, 2027년 컴백",
       "raw_summary": "배우 박신혜의 악마 판사 복귀를 담은 SBS '지옥에서 온 판사2' 스페셜 티저가 지난 12월 31일 공개되며 2027년 첫 방송…",
       "category": "comeback",
@@ -3667,7 +4427,7 @@
         "raw_kr_sha256": "9bd5cbfd514d7299378ab04c49df0176cb635d2074f170cfc49f6a0a0e9c02d1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:09:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -3766,7 +4526,7 @@
       "source_url_hash": "3ad2802a7af127f40e29a8d38371158bf88ab2dcda19dd132282d21bfad02e3b",
       "source_posted_at": "2027-01-01T11:09:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'참교육' 김무열, 이번엔 성공률 100% 전직 암살요원…'미스터 바코드' 9월 출격",
       "raw_summary": "배우 김무열이 지상 최강의 전직 암살요원으로 변신하는 SBS 새 금토드라마 '미스터 바코드'의 스페셜 티저가 베일을 벗었다. 2027년 9월 방송 예정인 이 작품의 티저는 지난 12월 31일 방송된 '2026 SBS 연기대상'에서 공개돼 화제를 모으고 있다.스튜디오S와 네오엔터테인먼트가 제작하는 '미스터 바코드'는 13년 만에 나타난 친딸 때문에 강제 은퇴당한 지상 최강의 국가 비밀첩보암살요원이 편의점 아저씨가 돼 취미로 밤거리의 빌런들을 청소하는 해충 박멸 사이다 프로젝트다.김무열은 전직 에이스 암살요원이자 현직 편의점 점장인…",
       "category": "comeback",
@@ -3793,7 +4553,7 @@
         "raw_kr_sha256": "e41b42d0f147727cf0d00071b2111e62db7c4bf0d53f4d07cd189e72521ba50e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:09:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -3892,7 +4652,7 @@
       "source_url_hash": "5201c9fac7d01c2a7409fa8c0bc068795bef182bb0766b30ad1e0de32b8ba5f7",
       "source_posted_at": "2027-01-01T11:09:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "\"한번 별은 영원한 별\"…아이들 소연X이상미, 'MBC 가요대제전' 손편지 감동",
       "raw_summary": "그룹 i-dle이 밴드 익스의 보컬 이상미와 21년의 시간을 초월한 합동 무대를 꾸몄다.소연은 12월 31일부터 1일까지 진행된 '2026 MBC 가요대제전'과 '2026 서울콘 - 빌보드 코리아 나이트 : 카운트다운'에 출연해 연말과 새해를 잇는 무대를 선보였다.'MBC 가요대제전'에서 소연은 이상미와 함께 방송 전부터 화제를 모은 '잘 부탁드립니다'와 '퇴사할게여 ' 스페셜 무대를 펼쳤다.",
       "category": "kr_first",
@@ -3919,7 +4679,7 @@
         "raw_kr_sha256": "0a222d61f32f9fa4c3e594bc56f3dba6f52a47e0e1305b397eb45c2e464b5ecb",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:09:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -4018,7 +4778,7 @@
       "source_url_hash": "760821e436ae8eeff154e4bed54a8543034217984e7b892c7df8ffd0bad799e5",
       "source_posted_at": "2027-01-01T11:09:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'데뷔 10년 차' 스트레이 키즈, 美 안방 거쳐 고척돔으로…새해 첫날 단독 공연",
       "raw_summary": "그룹 스트레이 키즈가 'SLASH' 스페셜 퍼포먼스로 미국 CNN 새해 전야 특집 방송을 장식하며 2026년을 마무리했다.스트레이 키즈는 현지시간 12월 31일 방송된 미국 CNN 새해맞이 특집 프로그램 'New Year's Eve Live: Around the World'(뉴 이어스 이브 라이브: 어라운드 더 월드)에 출연해 글로벌 시청자와 만났다.",
       "category": "kr_first",
@@ -4048,7 +4808,7 @@
         "raw_kr_sha256": "d551be29d305dd5e5b55d45e24d1672cfe457f88db53cbedffbaabb0a1469bdf",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T11:09:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -4147,7 +4907,7 @@
       "source_url_hash": "9afcf0036ebfc627365704d81f5dc78dd26c4c1631458400f1a1d1ae59901759",
       "source_posted_at": "2027-01-01T10:54:27+09:00",
       "source_posted_at_raw": "2027-01-01 10:54:27",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'중국 보아'라더니…A2O 라이트 아이찡, 보아 데뷔곡 '피스 비' 소환에 \"소름 쫙\" [왓IS]",
       "raw_summary": "그룹 A2O 라이트가 '아시아의 별' 보아 커버 무대로 뜨거운 반응을 얻고 있다.전날인 지난 31일 방송된 '2026 MBC 가요대제전'은 한 해 동안 대중의 사랑을 받은 아티스트들이 서로를 향한 존중과 응원의 메시지를 담은 '샤라웃'을 주제로 다채로운 무대가 꾸며졌다.그중에서도 신인 걸그룹 A2O 라이트의 보아 '샤라웃'이 눈길을 끌었다. A2O 라이트는 자신들의 데뷔곡 'NEON'에 앞서, 2000년 발매된 보아의 데뷔곡인 'ID; Peace B' 무대를 선보였다.멤버 아이찡이 전주에 맞춰 독무로 시선을 집중시켰다. 보아의 어…",
       "category": "kr_first",
@@ -4182,7 +4942,7 @@
         "raw_kr_sha256": "25f5a74365401624eda48e619eca55d2b0b347ab59eadfa0734a3668eee6caaf",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T10:54:27+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -4281,7 +5041,7 @@
       "source_url_hash": "182d0ed80b64b6213edac2ead4da9313f127496a3a30e9b2e34d138a6ec1f219",
       "source_posted_at": "2027-01-01T10:18:58+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 10:18:58 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 새해를 맞아 팬들에게 감사 인사를 전하고 올해 활동에 대한 기대감을 드러냈다.",
       "category": "kr_first",
@@ -4309,7 +5069,7 @@
         "raw_kr_sha256": "0778a7c224967c2876f63d066f21655178fe75de8022b9f7af96722dc705128f",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T10:18:58+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -4408,7 +5168,7 @@
       "source_url_hash": "2ae419448ba49a778b59a8642757b76932affc4acb97e44cc231eef6a411178c",
       "source_posted_at": "2027-01-01T09:52:00+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 00:52:00 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "'컴백 D-3' 슈주-D&E, 더블 타이틀곡 '솔트 앤 페퍼' 티저 공개 - JTBC",
       "raw_summary": "'컴백 D-3' 슈주-D&E, 더블 타이틀곡 '솔트 앤 페퍼' 티저 공개 JTBC",
       "category": "comeback",
@@ -4437,7 +5197,7 @@
         "raw_kr_sha256": "ed8d4d46528b96d80e02b5b2822113f03b73ed06fbd6066c6c514d4e74149cd6",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T09:52:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -4536,7 +5296,7 @@
       "source_url_hash": "b7f71588249e87d640b90111a14a4fec31ab7fb23819859cab0962bc3db5cb43",
       "source_posted_at": "2027-01-01T09:19:09+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 09:19:09 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
       "raw_summary": "[동아닷컴 최윤나 기자] 가수 딘딘(DINDIN)이 연말 기부로 따뜻한 나눔을 실천했다.1일 소속사 슈퍼벨컴퍼니에 따르면 딘딘은 지난해 12월 31일 대한적십자사에 위기 가정 지원을 위한 기부금 3000만 원을 전달했다.딘딘은 자신의 SNS를 통해 \"부디 제가 올해 받은 사랑의 일부가 위기 가정에 지원이 돼서, 말 그대로 위기를 조금이나마 이겨낼 수 있기를 바란다\"며 \"앞으로도 감사함을 계속 느끼고 감사해 할 수 있는 삶을 살 수 있는 딘딘이 되도록 노력하겠다\"고 밝혔다.이어 \"2027년 모두 대박 나시고, 1월 15일에 발매되는…",
       "category": "comeback",
@@ -4563,7 +5323,7 @@
         "raw_kr_sha256": "f1d9259481707a7854cbed2e3f12e35b2d2934a0d0b41896eb8ba14674a1ecab",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T09:19:09+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -4655,136 +5415,6 @@
     },
     {
       "source_platform": "rss",
-      "source_feed_type": "google_news",
-      "source_name": "Google News (K-pop 검색)",
-      "source_lang": "ko",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw?oc=5",
-      "source_url_hash": "93449ca3ee21ce272a293e795c7059ea7c244cccd06e6a57f2ad22340b697d64",
-      "source_posted_at": "2027-01-01T09:06:17+09:00",
-      "source_posted_at_raw": "Fri, 01 Jan 2027 00:06:17 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
-      "raw_title": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어",
-      "raw_summary": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 뉴스파이어",
-      "category": "comeback",
-      "topic_category": "comeback",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "컴백",
-        "슈퍼주니어",
-        "MV",
-        "티저"
-      ],
-      "matched_strong_keywords": [
-        "컴백",
-        "슈퍼주니어",
-        "MV"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:93449ca3ee21ce27",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw?oc=5",
-        "source_url_hash": "93449ca3ee21ce272a293e795c7059ea7c244cccd06e6a57f2ad22340b697d64",
-        "raw_kr": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어\n\n'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 뉴스파이어",
-        "raw_kr_sha256": "0f36c4e0b6fa7e3019a84450b0d8a0728342600665c3868292ad25264ddfe6dc",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-01T09:06:17+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
-        "category": "comeback",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-01T09:06:17+09:00",
-        "utc_epoch": 1798761977,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T00:06:17+00:00",
-        "est": "2026-12-31T19:06:17-05:00",
-        "pst": "2026-12-31T16:06:17-08:00",
-        "jst": "2027-01-01T09:06:17+09:00",
-        "wib": "2027-01-01T07:06:17+07:00"
-      },
-      "guid": "CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw",
-      "raw_item_sha256": "e512e6ce14ca90770c7a02bf167f637e999caf5fb8b73684de89e9ce32466e2b",
-      "original_title": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "'Comeback D-3' Super Junior-D&E, double title 'SALT & PEPPER' MV teaser released... Preview of cheerful energy - Newsfire",
-          "summary": "'Comeback D-3' Super Junior-D&E, double title 'SALT & PEPPER' MV teaser released... Bright energy preview Newsfire",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "'Comeback D-3' Super Junior-D&E, título doble 'SALT & PEPPER' MV teaser lanzado... Vista previa de alegre energía - Newsfire",
-          "summary": "'Comeback D-3' Super Junior-D&E, título doble 'SALT & PEPPER' MV teaser lanzado... Vista previa de energía brillante Newsfire",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "《回归D-3》Super Junior-D&E、双主打《SALT & PEPPER》MV预告公开……欢乐能量预览 - Newsfire",
-          "summary": "《回归D-3》Super Junior-D&E、双主打《SALT & PEPPER》MV预告公开...明亮能量预览 Newsfire",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "「カムバックD-3」スーパージュニア-D&E、ダブルタイトル「SALT＆PEPPER」MVティーザー公開…軽快なエネルギー予告 - ニュースファイア",
-          "summary": "「カムバックD-3」スーパージュニア-D&E、ダブルタイトル「SALT＆PEPPER」MVティーザー公開…軽快なエネルギー予告ニュースファイア",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "تم إصدار الفيديو التشويقي لأغنية 'Comeback D-3' Super Junior-D&E، بعنوان مزدوج 'SALT & PEPPER'... معاينة للطاقة المبهجة - Newsfire",
-          "summary": "تم إصدار الفيديو التشويقي لأغنية 'Comeback D-3' Super Junior-D&E، بعنوان مزدوج 'SALT & PEPPER'... معاينة الطاقة الساطعة",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "Вышел тизер клипа \"Comeback D-3\" Super Junior-D&E, двойное название \"SALT & PEPPER\"... Превью веселой энергии - Newsfire",
-          "summary": "Вышел тизер клипа \"Comeback D-3\" Super Junior-D&E, двойное название \"SALT & PEPPER\"... Яркий энергетический превью Newsfire",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어",
-          "summary": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 뉴스파이어",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-01T20:38:07+09:00"
-    },
-    {
-      "source_platform": "rss",
       "source_feed_type": "news_rss",
       "source_name": "동아일보 연예",
       "source_lang": "ko",
@@ -4792,7 +5422,7 @@
       "source_url_hash": "dda22292d28360f95a8b7c480a01c031c7fe47a9914a39317e30d60481adf906",
       "source_posted_at": "2027-01-01T08:48:20+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 08:48:20 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "딘딘, 15살 어린 야구선수에 자존심 긁혔다…\"형 랩 한다면서요?\" (1박2일)",
       "raw_summary": "[스포츠동아 이정연 기자] 15년 차 래퍼 딘딘이 자신보다 15살 어린 프로야구 선수 박재현에게 제대로 허를 찔린다.3일 방송되는 KBS2 '1박 2일 시즌4'에서는 현역 프로야구 선수 8명과 함께하는 '1박 야구단 윈터 캠프' 두 번째 이야기가 펼쳐진다.이날 사자성어 퀴즈를 앞두고 박재현은 언어유희를 섞은 농담을 던진다. 딘딘이 이를 받아주지 않자 박재현은 \"일부러 라임 맞춘 거예요. 형 라임을 알아요? 랩 한다면서요\"라고 반격한다.2006년생인 박재현의 당돌한 발언에 당황한 딘딘은 \"공식 힙합 라임은 아냐\"라며 응수하지만, 이…",
       "category": "comeback",
@@ -4818,7 +5448,7 @@
         "raw_kr_sha256": "7ffb8f2e565810efb68172def18ac3bf370cb531871e1698edb7f2316c4137a1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T08:48:20+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -4917,7 +5547,7 @@
       "source_url_hash": "4b168d25fcffd216ddc362099ccf731b334c8dc82a91c26b98efe56ed39a8895",
       "source_posted_at": "2027-01-01T08:44:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 08:44:00 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
+      "fetched_at": "2027-01-02T08:01:57+09:00",
       "raw_title": "올해 새 출발 앞둔 뉴진스, SNS로 새해 인사",
       "raw_summary": "올해 새출발을 앞둔 '뉴진스' 멤버들이 SNS를 통해 새해 인사를 전했습니다.먼저 '민지' 씨는 새해에도 늘 그랬던…",
       "category": "kr_first",
@@ -4943,7 +5573,7 @@
         "raw_kr_sha256": "a789d0b797207672a8773a8211149e96ae700ffc753027f88a3c46e29dbe95f4",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T08:44:00+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
+        "ingested_at": "2027-01-02T08:01:57+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -5032,276 +5662,12 @@
       },
       "translation_status": "translated",
       "translated_at": "2027-01-01T20:38:07+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "google_news",
-      "source_name": "Google News (K-pop 검색)",
-      "source_lang": "ko",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FdU1yT3NhOEFLVXkyTFRDdUFqcmx3Q0t4VEE2bGMwel9zUHlTVGkxbDlrNGlMOGExcUx6QkIxUmhJNDhtNlRYeFlVaEhNUFp6dE1XVTJzYkRjWm44S2VlZmFPSHVMNGNrUi1lNWZDWlJjUQ?oc=5",
-      "source_url_hash": "e55e5301d4fc743e48806140cb6d8efda261db5b6236ced25b256bc714f7de81",
-      "source_posted_at": "2027-01-01T07:55:33+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 22:55:33 GMT",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
-      "raw_title": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 - 톱스타뉴스",
-      "raw_summary": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 톱스타뉴스",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "K-pop"
-      ],
-      "matched_strong_keywords": [
-        "K-pop"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:e55e5301d4fc743e",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FdU1yT3NhOEFLVXkyTFRDdUFqcmx3Q0t4VEE2bGMwel9zUHlTVGkxbDlrNGlMOGExcUx6QkIxUmhJNDhtNlRYeFlVaEhNUFp6dE1XVTJzYkRjWm44S2VlZmFPSHVMNGNrUi1lNWZDWlJjUQ?oc=5",
-        "source_url_hash": "e55e5301d4fc743e48806140cb6d8efda261db5b6236ced25b256bc714f7de81",
-        "raw_kr": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 - 톱스타뉴스\n\n'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 톱스타뉴스",
-        "raw_kr_sha256": "92b3dfd10096fa7e2e00653497d154b2067d91a80a3a6adacb90416e604d2f7d",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-01T07:55:33+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-01T07:55:33+09:00",
-        "utc_epoch": 1798757733,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T22:55:33+00:00",
-        "est": "2026-12-31T17:55:33-05:00",
-        "pst": "2026-12-31T14:55:33-08:00",
-        "jst": "2027-01-01T07:55:33+09:00",
-        "wib": "2027-01-01T05:55:33+07:00"
-      },
-      "guid": "CBMickFVX3lxTE1FdU1yT3NhOEFLVXkyTFRDdUFqcmx3Q0t4VEE2bGMwel9zUHlTVGkxbDlrNGlMOGExcUx6QkIxUmhJNDhtNlRYeFlVaEhNUFp6dE1XVTJzYkRjWm44S2VlZmFPSHVMNGNrUi1lNWZDWlJjUQ",
-      "raw_item_sha256": "e945ea23e6335918176418e55ce46f02f13f87832f200c549eb3a536305a4beb",
-      "original_title": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 - 톱스타뉴스",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "Shout out to ‘2026 MBC Song Festival’, a K-POP festival that connects generations - Top Star News",
-          "summary": "Shout out to ‘2026 MBC Song Festival’, a K-POP festival that connects generations Top Star News",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "Un saludo al ‘2026 MBC Song Festival’, un festival de K-POP que conecta generaciones - Top Star News",
-          "summary": "Un saludo al ‘2026 MBC Song Festival’, un festival de K-POP que conecta generaciones Top Star News",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "为连接世代的 K-POP 盛典“2026 MBC 歌谣盛典”欢呼 - Top Star News",
-          "summary": "为连接世代的 K-POP 盛典“2026 MBC 歌谣盛典”呐喊 Top Star News",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "「2026 MBC歌謡大祭典」シャラウト、世代の続くK-POPフェスティバル - トップスターニュース",
-          "summary": "「2026 MBC歌謡大祭典」シャラウト、世代の続くK-POPフェスティバルトップスターニュース",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "تحية لـ \"2026 MBC Song Festival\"، مهرجان الكيبوب الذي يربط الأجيال - Top Star News",
-          "summary": "تحية لمهرجان MBC Song 2026، وهو مهرجان K-POP يربط بين الأجيال Top Star News",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "Приветствуем «2026 MBC Song Festival», фестиваль K-POP, который объединяет поколения – Top Star News",
-          "summary": "Приветствуем «2026 MBC Song Festival», фестиваль K-POP, который объединяет поколения Top Star News",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 - 톱스타뉴스",
-          "summary": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 톱스타뉴스",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-01T20:38:07+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "동아일보 연예",
-      "source_lang": "ko",
-      "source_url": "https://sports.donga.com/ent/article/all/20270101/135301242/1",
-      "source_url_hash": "5f20fba8e140552e6388d35522b667d43ae2d705998f40b0825a3cd0b436bef9",
-      "source_posted_at": "2027-01-01T07:11:28+09:00",
-      "source_posted_at_raw": "Fri, 01 Jan 2027 07:11:28 +0900",
-      "fetched_at": "2027-01-02T06:28:52+09:00",
-      "raw_title": "방탄소년단, 완전체로 맞은 새해…\"함께하고 싶은 순간 많아\"",
-      "raw_summary": "[스포츠동아 이정연 기자] 지난해 완전체 컴백으로 글로벌 음악시장을 휩쓴 그룹 방탄소년단(BTS)이 새해에도 월드투어를 이어간다.방탄소년단은 1일 0시 공식 유튜브 채널을 통해 새해 인사 영상을 공개했다. 일곱 멤버는 정규 5집 '아리랑'(ARIRANG)과 월드투어로 전 세계 팬들을 만났던 지난해를 돌아봤다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 말했다. 지민은 \"다시 일곱 명이 함께 무대에 서고 여러분과 소중한 순간들을 나눌 수 있어서 정말 행복했다\"고 밝혔다.정국은 \"202…",
-      "category": "comeback",
-      "topic_category": "comeback",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "컴백",
-        "신보",
-        "타이틀곡",
-        "월드투어",
-        "빌보드",
-        "방탄소년단",
-        "정국",
-        "BTS"
-      ],
-      "matched_strong_keywords": [
-        "컴백",
-        "신보",
-        "타이틀곡",
-        "월드투어",
-        "빌보드",
-        "방탄소년단",
-        "정국",
-        "BTS"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:5f20fba8e140552e",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://sports.donga.com/ent/article/all/20270101/135301242/1",
-        "source_url_hash": "5f20fba8e140552e6388d35522b667d43ae2d705998f40b0825a3cd0b436bef9",
-        "raw_kr": "방탄소년단, 완전체로 맞은 새해…\"함께하고 싶은 순간 많아\"\n\n[스포츠동아 이정연 기자] 지난해 완전체 컴백으로 글로벌 음악시장을 휩쓴 그룹 방탄소년단(BTS)이 새해에도 월드투어를 이어간다.방탄소년단은 1일 0시 공식 유튜브 채널을 통해 새해 인사 영상을 공개했다. 일곱 멤버는 정규 5집 '아리랑'(ARIRANG)과 월드투어로 전 세계 팬들을 만났던 지난해를 돌아봤다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 말했다. 지민은 \"다시 일곱 명이 함께 무대에 서고 여러분과 소중한 순간들을 나눌 수 있어서 정말 행복했다\"고 밝혔다.정국은 \"2027년에도 여러분과 함께하고 싶은 순간들이 정말 많다. 저희와 함께 더 많은 추억 만들어 가자\"며 올해 활동에 대한 기대를 높였다.방탄소년단은 지난해 3년 9개월 만에 완전체로 컴백해 정규 5집 '아리랑'과 타이틀곡 '스윔'(SWIM)으로 미국 빌보드 메인 차트인 '빌보드 200'과 '핫 100'을 동시에 석권했다.한국 가수 최초로 빌보드와 미국 공연산업 전문",
-        "raw_kr_sha256": "1b54f6675d757bdf80f44008b6d4ce88ae6ed81a85f28a9351ba413769986ddd",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-01T07:11:28+09:00",
-        "ingested_at": "2027-01-02T06:28:52+09:00",
-        "category": "comeback",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-01T07:11:28+09:00",
-        "utc_epoch": 1798755088,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T22:11:28+00:00",
-        "est": "2026-12-31T17:11:28-05:00",
-        "pst": "2026-12-31T14:11:28-08:00",
-        "jst": "2027-01-01T07:11:28+09:00",
-        "wib": "2027-01-01T05:11:28+07:00"
-      },
-      "guid": null,
-      "raw_item_sha256": "d7f8e36f5123bebd5131e5834cc71548487e28251a3a2dadc42682a80f911a10",
-      "original_title": "방탄소년단, 완전체로 맞은 새해…\"함께하고 싶은 순간 많아\"",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "BTS welcomes the new year as a complete group... “There are many moments I want to spend together.”",
-          "summary": "[Sports Donga Reporter Lee Jeong-yeon] The group BTS, which swept the global music market with its full-length comeback last year, will continue its world tour in the new year. BTS released a New Year's greeting video through its official YouTube channel at midnight on the 1st. The seven members looked back on last year when they met fans around the world through their 5th full-length album 'ARIRANG' and world tour. Jin said, \"2026 was a special year where we were able to meet ARMY through new albums and world tours.\" Jimin said, “I was really happy that the seven of us could stand on stage together again and share precious moments with you all.” Jungkook said, “202…",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "BTS recibe el año nuevo como un grupo completo… “Hay muchos momentos que quiero pasar juntos”.",
-          "summary": "[Reportero de Sports Donga Lee Jeong-yeon] El grupo BTS, que arrasó en el mercado musical mundial con su regreso de larga duración el año pasado, continuará su gira mundial en el nuevo año. BTS lanzó un video de saludo de Año Nuevo a través de su canal oficial de YouTube la medianoche del día 1. Los siete miembros recordaron el año pasado cuando conocieron a fans de todo el mundo a través de su quinto álbum de larga duración 'ARIRANG' y su gira mundial. Jin dijo: \"2026 fue un año especial en el que pudimos conocer a ARMY a través de nuevos álbumes y giras mundiales\". Jimin dijo: “Me alegré mucho de que los siete pudiéramos subir al escenario juntos nuevamente y compartir momentos preciosos con todos ustedes”. Jungkook dijo: \"202...",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "BTS 作为一个完整的团体迎接新的一年......“我想一起度过很多时刻。”",
-          "summary": "[东亚体育记者 Lee Jeong-yeon] 去年以全面复出席卷全球音乐市场的防弹少年团将在新的一年继续世界巡演。 BTS防弹少年团1日午夜通过官方YouTube频道公开了新年祝福视频。七名成员回顾了去年通过第五张正规专辑《ARIRANG》和世界巡演与世界各地粉丝见面的情况。 Jin表示：“2026年是特别的一年，我们能够通过新专辑和世界巡演与ARMY见面。”智旻表示：“我们七个人能够再次一起站在舞台上，与大家分享珍贵的时刻，我真的很高兴。”柾国说：“202……",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "防弾少年団、完全体で迎えた新年… 「一緒にしたい瞬間がたくさん」",
-          "summary": "昨年、完全体カムバックでグローバル音楽市場を席巻したグループ防弾少年団（BTS）が新年にもワールドツアーを続ける。 7人のメンバーは、正規5集「アリラン」（ARIRANG）とワールドツアーで世界中のファンに会った昨年を振り返った。ジミンは「再び七人が一緒に舞台に立って皆さんと大切な瞬間を分けることができて本当に幸せだった」と明らかにした。",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "BTS يرحبون بالعام الجديد كمجموعة كاملة... \"هناك العديد من اللحظات التي أريد أن أقضيها معًا.\"",
-          "summary": "[مراسل دونغا الرياضي لي جيونغ يون] ستواصل فرقة BTS، التي اكتسحت سوق الموسيقى العالمية بعودتها الكاملة العام الماضي، جولتها العالمية في العام الجديد. أصدرت فرقة BTS فيديو تهنئة بالعام الجديد عبر قناتها الرسمية على YouTube في منتصف ليل اليوم الأول. استعاد الأعضاء السبعة ذكريات العام الماضي عندما التقوا بمعجبين من جميع أنحاء العالم من خلال ألبومهم الكامل الخامس \"ARIRANG\" وجولتهم العالمية. قال جين: \"كان عام 2026 عامًا خاصًا حيث تمكنا من مقابلة الآرميز من خلال الألبومات الجديدة والجولات العالمية.\" قال جيمين: “لقد كنت سعيدًا حقًا لأننا نحن السبعة تمكننا من الوقوف على المسرح معًا مرة أخرى ومشاركة اللحظات الثمينة معكم جميعًا”. قال جونغكوك: \"202...",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "BTS приветствуют новый год всей группой… «Есть много моментов, которые я хочу провести вместе».",
-          "summary": "[Спортивный репортер Donga Ли Чон Ён] Группа BTS, которая покорила мировой музыкальный рынок своим полноформатным возвращением в прошлом году, продолжит свое мировое турне в новом году. BTS выпустили новогоднее поздравление на своем официальном канале YouTube в полночь 1-го числа. Семь участников вспомнили прошлый год, когда они встретились с поклонниками по всему миру во время своего пятого полноформатного альбома «ARIRANG» и мирового турне. Джин сказал: «2026 год был особенным, когда мы смогли познакомиться с АРМИ благодаря новым альбомам и мировым турне». Чимин сказал: «Я был очень рад, что мы семеро снова смогли стоять на сцене вместе и делиться со всеми вами драгоценными моментами». Чонгук сказал: «202…",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "방탄소년단, 완전체로 맞은 새해…\"함께하고 싶은 순간 많아\"",
-          "summary": "[스포츠동아 이정연 기자] 지난해 완전체 컴백으로 글로벌 음악시장을 휩쓴 그룹 방탄소년단(BTS)이 새해에도 월드투어를 이어간다.방탄소년단은 1일 0시 공식 유튜브 채널을 통해 새해 인사 영상을 공개했다. 일곱 멤버는 정규 5집 '아리랑'(ARIRANG)과 월드투어로 전 세계 팬들을 만났던 지난해를 돌아봤다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 말했다. 지민은 \"다시 일곱 명이 함께 무대에 서고 여러분과 소중한 순간들을 나눌 수 있어서 정말 행복했다\"고 밝혔다.정국은 \"202…",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-01T20:38:07+09:00"
     }
   ],
   "translation_stats": {
     "translator": "firstk-translate-cache",
     "translator_version": "1.0.0",
-    "translated_at": "2027-01-02T06:29:00+09:00",
+    "translated_at": "2027-01-02T08:02:10+09:00",
     "languages": [
       "en",
       "es",
@@ -5311,18 +5677,18 @@
       "ru",
       "ko"
     ],
-    "items_in_feed": 41,
-    "items_translated": 2,
-    "items_reused_cached": 39,
+    "items_in_feed": 44,
+    "items_translated": 6,
+    "items_reused_cached": 38,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_over_cap": 0,
-    "new_articles_attempted": 2,
-    "cache_entries": 102,
-    "api_requests": 12,
-    "api_ok": 12,
-    "api_failed": 0,
+    "new_articles_attempted": 6,
+    "cache_entries": 108,
+    "api_requests": 39,
+    "api_ok": 36,
+    "api_failed": 3,
     "circuit_open": false
   }
 }

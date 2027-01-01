@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T04:39:11+09:00",
+  "updated_at": "2027-01-02T05:30:35+09:00",
   "languages": [
     "en",
     "es",
@@ -7216,7 +7216,7 @@
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T04:39:11+09:00",
+    "ran_at": "2027-01-02T05:30:35+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 42,

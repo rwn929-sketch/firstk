@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T05:30:35+09:00",
+  "updated_at": "2027-01-02T06:29:00+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 100,
+  "entry_count": 102,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -7213,35 +7213,179 @@
           "is_original": true
         }
       }
+    },
+    "7078a4bcc3091b3bca4552df6337effd8b0dd939637121c1561d99d6b52c6d96": {
+      "source_url_hash": "7078a4bcc3091b3bca4552df6337effd8b0dd939637121c1561d99d6b52c6d96",
+      "source_url": "https://isplus.com/article/view/isp202612300079",
+      "text_sha256": "cd3a530b2607b91b4d30e42e15f8028f4b253afce911d23116baf8d959db23ee",
+      "source_lang": "ko",
+      "original_title": "매크로는 안 되고 AI 비서는 된다?…공연 예매의 새로운 변수 [이수진의 1열 리포트]",
+      "original_summary": "인공지능(AI)이 식당 예약과 상품 구매를 넘어 공연 티켓 예매 시장까지 파고들고 있다. 이용자를 대신해 각종 업무를 수행하는 AI 에이전트 서비스, 이른바 'AI 비서'가 빠르게 대중화되면서다. 공연 예매의 편의성을 높일 수 있다는 기대가 나오는 한편, 기존 부정 예매 수단인 매크로와의 경계가 모호해지면서 예매 공정성을 둘러싼 새로운 논쟁도 일고 있다. 최근 국내외 주요 플랫폼들은 잇따라 AI 비서 서비스를 선보이고 있다. 앱 분석 서비스 와이즈랩·리테일에 따르면 해당 시장에서 선두를 달리고 있는 '피클'의 지난해 12월 21~…",
+      "translated_at": "2027-01-02T06:29:00+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Macro doesn't work, but AI assistant works?... A new variable in performance reservations [Lee Soo-jin’s first-line report]",
+          "summary": "Artificial intelligence (AI) is expanding beyond restaurant reservations and product purchases to the performance ticket reservation market. This is because AI agent services, so-called ‘AI assistants’, which perform various tasks on behalf of users, are rapidly becoming popular. While there are expectations that it will increase the convenience of ticket reservations for performances, new debates surrounding the fairness of ticket reservations are emerging as the boundary with macro, the existing illegal ticketing method, becomes blurred. Recently, major platforms at home and abroad have been introducing AI assistant services one after another. According to app analysis service WiseLab Retail, 'Pickle', the market leader, sold sales from December 21 last year to...",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "¿La macro no funciona, pero el asistente de IA sí funciona?... Una nueva variable en las reservas de rendimiento [Informe de primera línea de Lee Soo-jin]",
+          "summary": "La inteligencia artificial (IA) se está expandiendo más allá de las reservas en restaurantes y la compra de productos al mercado de reserva de entradas para espectáculos. Esto se debe a que los servicios de agentes de IA, los llamados “asistentes de IA”, que realizan diversas tareas en nombre de los usuarios, se están volviendo rápidamente populares. Si bien existen expectativas de que aumentará la comodidad de la reserva de entradas para espectáculos, están surgiendo nuevos debates en torno a la imparcialidad de las reservas de entradas a medida que se desdibuja el límite con lo macro, el método ilegal de venta de entradas existente. Recientemente, las principales plataformas nacionales y extranjeras han estado introduciendo servicios de asistente de IA uno tras otro. Según el servicio de análisis de aplicaciones WiseLab Retail, 'Pickle', el líder del mercado, vendió las ventas del 21 de diciembre del año pasado a...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "宏不起作用，AI助手却起作用？...业绩保留的新变量【李秀珍一线报道】",
+          "summary": "人工智能 (AI) 正在从餐厅预订和产品购买扩展到演出门票预订市场。这是因为人工智能代理服务，即所谓的“人工智能助手”，代表用户执行各种任务，正在迅速流行。尽管人们期望这将增加演出门票预订的便利性，但随着与宏观（现有的非法票务方式）的界限变得模糊，围绕门票预订公平性的新争论正在出现。近期，国内外各大平台纷纷推出AI助手服务。根据应用程序分析服务 WiseLab Retail 的数据，市场领导者“Pickle”从去年 12 月 21 日起的销售额达到...",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "マクロはダメでAI秘書になる？公演前売りの新しい変数[イ・スジンの1列レポート]",
+          "summary": "人工知能(AI)が食堂予約と商品購入を越えて公演チケット前売り市場まで掘り下げている。利用者に代わって各種業務を遂行するAIエージェントサービス、いわゆる「AI秘書」が急速に大衆化されている。公演前売りの利便性を高めることが期待されるが、既存の不正前売り手段であるマクロとの境界が曖昧になり、前売り公正性をめぐる新たな論争も起こっている。最近、国内外の主要プラットフォームは相次いでAI秘書サービスを披露している。アプリ分析サービスワイズラップ・リテールによると、該当市場で先頭を走っている「ピクルス」の昨年12月21～…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "الماكرو لا يعمل، لكن مساعد الذكاء الاصطناعي يعمل؟... متغير جديد في حجوزات الأداء [تقرير السطر الأول لـ Lee Soo-jin]",
+          "summary": "يتوسع الذكاء الاصطناعي (AI) ليتجاوز حجوزات المطاعم وشراء المنتجات إلى سوق حجز تذاكر الأداء. وذلك لأن خدمات وكيل الذكاء الاصطناعي، أو ما يسمى بـ \"مساعدي الذكاء الاصطناعي\"، والتي تؤدي مهام مختلفة نيابة عن المستخدمين، أصبحت شائعة بسرعة. في حين أن هناك توقعات بأن ذلك سيزيد من سهولة حجز التذاكر للعروض، فإن مناقشات جديدة حول عدالة حجز التذاكر آخذة في الظهور مع عدم وضوح الحدود مع الماكرو، وهي طريقة إصدار التذاكر غير القانونية الحالية. في الآونة الأخيرة، تقدم المنصات الرئيسية في الداخل والخارج خدمات مساعد الذكاء الاصطناعي واحدة تلو الأخرى. وفقًا لخدمة تحليل التطبيقات WiseLab Retail، باعت شركة Pickle، الشركة الرائدة في السوق، مبيعاتها اعتبارًا من 21 ديسمبر من العام الماضي إلى...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Макрос не работает, но ИИ-помощник работает?... Новая переменная в резервировании производительности [первый отчет Ли Су Джина]",
+          "summary": "Искусственный интеллект (ИИ) выходит за рамки бронирования ресторанов и покупок продуктов и выходит на рынок бронирования билетов на представления. Это связано с тем, что службы ИИ-агентов, так называемые «ИИ-помощники», которые выполняют различные задачи от имени пользователей, быстро становятся популярными. Хотя есть ожидания, что это повысит удобство бронирования билетов на представления, возникают новые дебаты вокруг справедливости бронирования билетов, поскольку граница с макро-, существующим незаконным методом продажи билетов, становится размытой. В последнее время основные платформы в стране и за рубежом одну за другой внедряют услуги помощников ИИ. По данным службы анализа приложений WiseLab Retail, лидер рынка Pickle с 21 декабря прошлого года продал продажи...",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "매크로는 안 되고 AI 비서는 된다?…공연 예매의 새로운 변수 [이수진의 1열 리포트]",
+          "summary": "인공지능(AI)이 식당 예약과 상품 구매를 넘어 공연 티켓 예매 시장까지 파고들고 있다. 이용자를 대신해 각종 업무를 수행하는 AI 에이전트 서비스, 이른바 'AI 비서'가 빠르게 대중화되면서다. 공연 예매의 편의성을 높일 수 있다는 기대가 나오는 한편, 기존 부정 예매 수단인 매크로와의 경계가 모호해지면서 예매 공정성을 둘러싼 새로운 논쟁도 일고 있다. 최근 국내외 주요 플랫폼들은 잇따라 AI 비서 서비스를 선보이고 있다. 앱 분석 서비스 와이즈랩·리테일에 따르면 해당 시장에서 선두를 달리고 있는 '피클'의 지난해 12월 21~…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "6049dee82dfeb77af137b316311f0f2b4d46d1fe44b7d52c9951b8ff5f57b271": {
+      "source_url_hash": "6049dee82dfeb77af137b316311f0f2b4d46d1fe44b7d52c9951b8ff5f57b271",
+      "source_url": "https://isplus.com/article/view/isp202612310040",
+      "text_sha256": "e8a22d6067bc717d37d14e815888bb11ecbab322a40b6ddfce2026aab6f57099",
+      "source_lang": "ko",
+      "original_title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
+      "original_summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이…",
+      "translated_at": "2027-01-02T06:29:00+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "From JYP·SM·YG rookie competition to the return of Fin.K.L. and Panomenon... K-pop's three major keywords [2027 New Year Lineup-Kpop]",
+          "summary": "The year 2027 has dawned. Like a warmth that does not cool down easily, this year's popular culture is moving towards strengthening its own color and depth rather than rapid expansion. We looked at the topography of popular culture in 2027, which will be created by OTT, pop music, movies, and broadcasting in different trends. <Editor's note> In 2027, K-pop's clock turns inexorably, encompassing the future, past, and present. If the battle for leadership in the 'post 5th generation' between large entertainment companies, which begins at the beginning of the year, proves the industry's growth engine, the relay anniversary event of 1st and 2nd generation legends revives the deep history and nostalgia that K-pop has built up. this…",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "De la competencia de novatos de JYP·SM·YG al regreso de Fin.K.L. y Panomenon... Las tres palabras clave principales del K-pop [Alineación de Año Nuevo 2027-Kpop]",
+          "summary": "Ha amanecido el año 2027. Como una calidez que no se enfría fácilmente, la cultura popular de este año avanza hacia el fortalecimiento de su propio color y profundidad en lugar de una rápida expansión. Analizamos la topografía de la cultura popular en 2027, que será creada por OTT, música pop, películas y transmisiones en diferentes tendencias. <Nota del editor> En 2027, el reloj del K-pop gira inexorablemente, abarcando el futuro, el pasado y el presente. Si la batalla por el liderazgo en la 'pos quinta generación' entre las grandes compañías de entretenimiento, que comienza a principios de año, demuestra ser el motor de crecimiento de la industria, el evento de aniversario de relevo de las leyendas de la primera y segunda generación revive la profunda historia y la nostalgia que el K-pop ha acumulado. este…",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从JYP·SM·YG新人大赛到Fin.K.L的回归还有Panomenon...K-pop的三大关键词【2027新年阵容-Kpop】",
+          "summary": "2027年已经到来。就像一股不易冷却的温暖，今年的流行文化正在走向强化自身的色彩和深度，而不是快速扩张。我们观察了2027年流行文化的版图，这将由OTT、流行音乐、电影和广播等不同趋势共同创造。 <编者注> 2027 年，韩国流行音乐的时钟无情地转动，涵盖未来、过去和现在。如果说从今年年初开始的大型娱乐公司之间的“后第五代”领导权之争证明了该行业的增长引擎，那么第一代和第二代传奇人物的接力周年纪念活动则重振了韩国流行音乐所建立的深厚历史和怀旧情怀。这…",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "JYP・SM・YG新人大戦からピンクル帰還・パノメノンまで…Kポップ3大キーワード [2027新年ラインナップ-歌謡]",
+          "summary": "2027年、丁未年が明るかった。簡単に冷えないぬくもりのように、今年の大衆文化は、急速な拡張よりも毎年の色と深さを固める方向に進む。 OTT、歌謡、映画、放送がそれぞれ異なる流れの中で作っていく2027年の大衆文化の地形を見てみた。 ＜編集者週＞ 2027年Kポップの時計は未来と過去、そして現在をすべて合わせて慌てずに帰る。年初から幕をあげる大型企画会社らの「ポスト5世代」主導権争いが産業の成長動力を証明すれば、1・2世代レジェンドたちのリレー周年行事はKポップが築いてきた深い歴史と香水を蘇る。この…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من منافسة المبتدئين JYP·SM·YG إلى عودة Fin.K.L. و Panomenon... الكلمات الرئيسية الثلاث للكيبوب [تشكيلة العام الجديد 2027-Kpop]",
+          "summary": "لقد بزغ فجر عام 2027. مثل الدفء الذي لا يبرد بسهولة، تتجه الثقافة الشعبية هذا العام نحو تعزيز لونها وعمقها بدلاً من التوسع السريع. لقد نظرنا إلى تضاريس الثقافة الشعبية في عام 2027، والتي سيتم إنشاؤها بواسطة OTT وموسيقى البوب ​​والأفلام والبث في اتجاهات مختلفة. <ملاحظة المحرر> في عام 2027، تدور ساعة موسيقى البوب ​​الكورية بلا هوادة، لتشمل المستقبل والماضي والحاضر. إذا كانت المعركة على القيادة في \"الجيل ما بعد الخامس\" بين شركات الترفيه الكبرى، والتي تبدأ في بداية العام، تثبت محرك نمو الصناعة، فإن حدث الذكرى السنوية لأساطير الجيل الأول والثاني يعيد إحياء التاريخ العميق والحنين الذي بنته موسيقى البوب ​​الكورية. هذا…",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От соревнований новичков JYP·SM·YG до возвращения Fin.K.L. и Panomenon... Три основных ключевых слова K-pop [Новогодний состав 2027 года-Kpop]",
+          "summary": "Наступил 2027 год. Подобно теплу, которое нелегко остыть, популярная культура в этом году движется в направлении усиления своего цвета и глубины, а не быстрого расширения. Мы рассмотрели топографию популярной культуры 2027 года, которую будут создавать ОТТ, поп-музыка, кино и радиовещание в разных направлениях. <Примечание редактора> В 2027 году часы K-pop неумолимо поворачиваются, охватывая будущее, прошлое и настоящее. Если битва за лидерство в «пост-пятом поколении» между крупными развлекательными компаниями, которая начинается в начале года, доказывает, что это двигатель роста индустрии, то юбилейное эстафетное мероприятие легенд 1-го и 2-го поколения возрождает глубокую историю и ностальгию, которую накопил K-pop. этот…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
+          "summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T05:30:35+09:00",
+    "ran_at": "2027-01-02T06:29:00+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 42,
-    "items_examined": 42,
-    "items_translated": 0,
-    "items_reused_cached": 42,
+    "items_in_feed": 41,
+    "items_examined": 41,
+    "items_translated": 2,
+    "items_reused_cached": 39,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 42,
-    "cache_misses": 0,
-    "new_articles_attempted": 0,
-    "language_calls_ok": 0,
+    "cache_hits": 39,
+    "cache_misses": 2,
+    "new_articles_attempted": 2,
+    "language_calls_ok": 12,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 0,
-      "ok": 0,
+      "requests": 12,
+      "ok": 12,
       "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 0,
+          "ok": 12,
           "failed": 0,
           "disabled": false
         },

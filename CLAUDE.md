@@ -1,62 +1,75 @@
-# FirstK — Claude & AI Maintainer Guide (`CLAUDE.md`)
+# FirstK — Claude & AI Maintainer Guide (`CLAUDE.md`) · v2.2
 
 **FirstK** is a zero-error, Korean-first K-pop real-time news & schedule hub for international fans.
-- **Public site**: GitHub Pages (`https://<github-user>.github.io/firstk/` — free tier)
+- **Public site**: GitHub Pages (`https://rwn929-sketch.github.io/firstk/` — free tier, repo `rwn929-sketch/firstk`, branch `main`)
 - **Internal dashboard/checklist**: Private Pickle mini-app (tracks requirements & verification progress)
 - **Long-term roadmap**: PWA (`manifest.json`) → Capacitor / Expo iOS & Android app
 
 ## Core Product Rules (Non-Negotiable)
 1. **Languages (EXACT 7 + immutable Korean raw)**:
-   - `en-US` (🇺🇸 English / 미국어)
-   - `es` (🇪🇸 Spanish / 스페인어)
-   - `zh` (🇨🇳 Chinese / 중국어)
-   - `ja` (🇯🇵 Japanese / 일본어)
-   - `ar` (🇸🇦 Arabic / 아랍어 — **MUST render with `dir="rtl"`**)
-   - `ru` (🇷🇺 Russian / 러시아어)
-   - `ko` (🇰🇷 Korean / 한국어)
-   - Always preserve the original Korean text (`raw_kr`) inside the verification drawer.
+   - `en-US` (🇺🇸 English), `es` (🇪🇸 Spanish), `zh` (🇨🇳 Chinese), `ja` (🇯🇵 Japanese), `ar` (🇸🇦 Arabic — **MUST render with `dir="rtl"`**), `ru` (🇷🇺 Russian), `ko` (🇰🇷 Korean)
+   - Always preserve the original Korean text (`raw_kr` / `original_title`) — the UI shows a translation badge (`Translated · EN`) with an original-text toggle.
 2. **Zero-Error Gate (No guessing, no clickbait)**:
    - Every published item MUST pass `gate/verify_gate.py` (exit `0`).
    - Missing `source_url`, duplicate `source_url_hash`, missing language, numeric/date/time mismatch, or entity glossary violation → **BLOCK** (`exit 1`).
    - Rumor/unconfirmed keywords (`관계자에 따르면`, `루머`, `미확인`, `추정`, `reportedly`, `rumor`, `unconfirmed`, `allegedly`) → **QUARANTINE** (`status: "unconfirmed"`, `exit 2`).
-   - **No community gossip / forum comment clickbait** (unlike Allkpop/Koreaboo).
+   - **No community gossip / forum comment clickbait**.
 3. **Group Taxonomy & Competitor Fixes**:
-   - Filterable by `group_type`: `boy_group` (남돌) / `girl_group` (여돌) / `solo` / `mixed` / `unknown`.
-   - Unlimited free artist follows (no 3-group cap), zero intrusive/pop-up ads, zero paid Bubble/Weverse photo leaks.
+   - Filterable by `group_type`: `boy_group` / `girl_group` / `solo` / `mixed` / `unknown`; unlimited free artist follows (`My Bias` heart stored locally), zero intrusive ads, zero paid Bubble/Weverse photo leaks.
    - Official-schedule-only locations (concert/tour/music show/pop-up venues). **NEVER** publish private/unofficial real-time locations, hotels, or stalking/flight info.
 4. **UI Direction**:
-   - Calm, scannable hybrid of **Toss Securities clarity** (flat canvas, `#3182F6` accent, `tabular-nums`, generous whitespace) + **Apple Music polish** (big display typography, rounded artwork tiles, translucent bottom tab bar).
-   - Both light and dark modes (`prefers-color-scheme`) must maintain ≥ 4.5:1 contrast.
+   - Calm, scannable hybrid of **Toss Securities clarity** (`#3182F6` accent, `tabular-nums`, generous whitespace) + **Apple Music polish** (big display typography, rounded artwork tiles, translucent bottom tab bar). Light + dark (`prefers-color-scheme`) ≥ 4.5:1 contrast.
 5. **ToS & Lawful Collection ($0 Launch)**:
    - **No unauthorized scraping** of X, Instagram, Weverse, or 403/404 blocked news sites.
    - Allowed automated sources: verified free RSS feeds (`연합뉴스 연예`, `일간스포츠`, `동아 연예`, `SBS 연예`, `Soompi`, `Koreaboo`, `Google News RSS`) + YouTube WebSub.
-   - X / Instagram / IG Live / Weverse → **semi-automated URL paste Fast Queue** until paid APIs are justified by user growth/revenue.
+   - X / Instagram / IG Live / Weverse → **semi-automated URL paste Fast Queue** until paid APIs are justified.
 
-## Repository Map
-- `index.html` — Single-file responsive web app & PWA entry (`<html data-wide>`, 5 tabs: Feed w/ live RSS · Interviews/Live · Official Schedule Map · Fast Queue · More[Alerts+32-item Checklist]). v2.1 fetches `data/live_feed.json` (50-item live RSS), `data/interviews_live_real.json` (11) and `data/official_schedules_real.json` (12) with 7-language embedded fallbacks; links manifest/icons/SW.
-- `manifest.json` — PWA app manifest (installable on iOS/Android home screen)
-- `sw.js` + `icons/` — Service Worker (network-first data + shell cache) and PWA icons (192/512 any+maskable, apple-touch-icon)
-- `data/live_feed.json` — live RSS output refreshed by `.github/workflows/firstk-rss-sync.yml` (30 min); `data/interviews_live_real.json` · `data/official_schedules_real.json` — verified official items (official public venues only)
-- `schema.sql` — PostgreSQL 13+ / Supabase immutable relational schema (`schema.sqlite.sql` local mirror)
-- `schema.json` — JSON Schema Draft 2020-12 for gate input/output bundles
-- `gate/verify_gate.py` — Stdlib Python publish-blocking QA gate & KST→UTC/EST/PST/JST/WIB DST converter
-- `collector/rss_collector.py` — Free verified RSS fetcher with SHA-256 dedup & rumor flagging
-- `collector/dispatch_format.py` — $0 Telegram / Discord webhook payload formatter (dry-run safe)
-- `tests/trap_sentences_20.json` & `tests/run_trap_tests.py` — 20 tricky K-pop trap tests (**must stay 20/20 PASS**)
-- `data/live_feed_sample.json` — Real fetched K-pop RSS sample output
-- `ARCHITECTURE_AND_RESEARCH.md` — Verified competitor matrix, API pricing/ToS, and MVP cost report
+## v2.2 Architecture (2027-01-01)
+**Front end (modular, no build step, no external CDN):**
+- `index.html` — ~11.4KB shell (`<html data-wide>`, 5 tabs: Feed · Interviews/Live · Official Schedule Map · Fast Queue · More[Alerts+32-item Checklist]); loads `./assets/styles.css` + `defer` `./assets/app.js`; OG/Twitter/canonical/RSS (`feed.xml`)/PWA `<head>` + `sw.js` registration.
+- `assets/styles.css` — all styles (light/dark, RTL, map, sheet, toast).
+- `assets/app.js` — all behavior in numbered modules: i18n loader → state → tab router → feed (RSS 50 live items + sample) → **translations** (7-lang per item, `Translated · EN` badge + original toggle) → **schedule lifecycle UI** (`LIVE` / `D-N` / `TBD` / `PAST` + `Hide past events`) → interviews/live → map (12 official pins) → My Bias (❤ local) → share (`Copy link` / `Share on X`) → analytics hooks → Fast Queue → checklist.
+- `assets/i18n.json` — translation dictionary for 7 languages (STR/LBL/SHT; `ar` = RTL). **Loads first; boot fails with a message if it cannot load.**
+- Local workspace archives only (not deployed): `index_v22.html` (same as deployed `index.html`) and `index_v21_bak.html` (pre-v2.2 single-file backup).
+
+**Data & caching:**
+- `data/live_feed.json` — 50-item live RSS (v2.2: `translations{en,es,zh,ja,ar,ru,ko}`, `translation_status`, `original_title`; written by the 30-min workflow).
+- `data/translation_cache.json` — **backend-only** 7-language translation cache keyed by `source_url_hash` + `text_sha256` (cap 300; never fetched by the front end, so NOT in `sw.js` caches).
+- `data/schedules_status.json` — generated lifecycle overlay for 23 official items (`LIVE/UPCOMING/TBD/PAST`, `dday`, `dday_label`); source files `data/interviews_live_real.json` (11) and `data/official_schedules_real.json` (12) stay untouched.
+- `feed.xml` (RSS 2.0, latest 30 + OG image), `sitemap.xml`, `robots.txt`, `og-image.png` (1200×630) — SEO/social outputs at site root, regenerated by `generate_feeds.py` / `generate_og_image.py`.
+- `sw.js` — `SW_VERSION` `v22.0-2027-01-01`; shell cache (`index.html`, manifest, icons, `assets/styles.css`, `assets/app.js`, `assets/i18n.json`, `og-image.png`) + data cache (`data/live_feed.json`, `data/interviews_live_real.json`, `data/official_schedules_real.json`, `data/schedules_status.json`, `data/live_feed_sample.json`, `feed.xml`). Navigations + data JSON + `feed.xml` = **network-first (4s)**, other shell = stale-while-revalidate; `sw.js` itself is never intercepted.
+- `manifest.json` + `icons/` — PWA manifest and 5 icons.
+
+**Backend (`collector/`, stdlib Python only):**
+- `collector/rss_collector.py` — free RSS fetcher → `data/live_feed.json` (SHA-256 dedup, rumor flagging).
+- `collector/translate_cache.py` — fills 7-language `translations` into `live_feed.json` via the cache; new articles only (`--max-new 25`), Google gtx → MyMemory fallback, failures keep original with `fallback`/`partial`. Contract: `collector/V22_BACKEND_CONTRACT.md`.
+- `collector/schedule_lifecycle.py` — reads the two official JSONs (read-only) → `data/schedules_status.json`.
+- `collector/generate_feeds.py` — `feed.xml` · `sitemap.xml` · `robots.txt`.
+- `collector/generate_og_image.py` — `og-image.png` (1200×630).
+- `collector/notify_bot.py` — optional Telegram/Discord breaking-news alert; no-op exit 0 without secrets (`TELEGRAM_BOT_TOKEN`+`TELEGRAM_CHAT_ID` or `DISCORD_WEBHOOK_URL`).
+- `collector/dispatch_format.py` — $0 webhook payload formatter (dry-run safe). `collector/LIVE_FEED_CONTRACT.md` documents the live feed schema.
+- `gate/verify_gate.py` — publish-blocking QA gate & KST→UTC/EST/PST/JST/WIB converter.
+
+**CI / automation (`.github/workflows/`):**
+- `firstk-rss-sync.yml` — `cron: "*/30 * * * *"` + manual dispatch: unit tests → collect → validate non-empty → translate new → schedule lifecycle → feeds/sitemap/robots → optional bot → commit changed tracked outputs as `[bot] Update live_feed.json (translations, schedules_status, feed.xml)`.
+- `firstk-ci.yml` — on push/PR to `main`: JSON syntax + required files, `test_rss_collector.py`, `test_v22_backend.py` (50 tests), `gate/verify_gate.py` smoke (PASS 0 / BLOCK 1 / QUARANTINE 2), trap sentences 20/20.
+
+**Tests / docs:** `tests/test_v22_backend.py`, `tests/test_rss_collector.py`, `tests/run_trap_tests.py` + `tests/trap_sentences_20.json`, `tests/check_sql.py`, `schema.sql`/`schema.sqlite.sql`/`schema.json`, `ARCHITECTURE_AND_RESEARCH.md`, `audit/` reports.
 
 ## How to Verify Before Pushing
 ```bash
+python3 -m unittest discover -s tests -p "test_rss_collector.py"
+python3 -m unittest discover -s tests -p "test_v22_backend.py"
 python3 tests/run_trap_tests.py
 python3 tests/check_sql.py
+python3 collector/schedule_lifecycle.py && python3 collector/generate_feeds.py   # only if data changed
 ```
-If `index.html` is edited, verify JS syntax and confirm:
-- 7 languages switch cleanly (`ar` sets `dir="rtl"`)
-- `boy_group` / `girl_group` filter works
-- Zero external unapproved CDN/font requests when offline, or explicitly list any CDN added later
-- No `alert()`, `confirm()`, or `prompt()` calls
+If front-end files are edited, verify in a real browser:
+- zero console/page errors, 7-language bar works (`ar` sets `dir="rtl"`), `Translated · EN` badge + original toggle, `LIVE`/`D-N` + `Hide past events`, 12 map pins clickable, `My Bias` heart toggle, `Copy link`/`Share on X`, `og:image`/`rss` meta in DOM
+- no `alert()`, `confirm()`, `prompt()`; no external unapproved CDN/font requests
+- bump `SW_VERSION` in `sw.js` whenever shell/data files change
 
 ## Deploy Flow
-- Push to `main` → GitHub Pages publishes automatically.
-- Keep `rss_collector.py` scheduled via GitHub Actions cron (`.github/workflows/rss-sync.yml`, free tier) when live automation is enabled.
+- Push/upload to `main` → GitHub Pages publishes automatically.
+- `firstk-rss-sync.yml` refreshes the feed every 30 minutes on `main`; keep the RSS collector workflow enabled.
+- After deploy, check `firstk-ci.yml` and the Pages build are green, then verify the live URL (HTTP 200 for all assets, no stale SW cache).

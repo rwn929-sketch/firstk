@@ -1,0 +1,5 @@
+# FirstK — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://rwn929-sketch.github.io/firstk/sitemap.xml

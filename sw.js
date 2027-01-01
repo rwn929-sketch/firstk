@@ -4,13 +4,13 @@
  *
  * Strategy
  *   - navigations (HTML)           : network-first, fallback cached ./index.html
- *   - ./data/*.json                : network-first (4s timeout), cache fallback
- *   - shell (html/manifest/icons)  : stale-while-revalidate
+ *   - ./data/*.json + ./feed.xml   : network-first (4s timeout), cache fallback
+ *   - shell (html/manifest/icons/css/js/i18n.json/og-image) : stale-while-revalidate
  *   - cross-origin / non-GET       : untouched (browser default)
  */
 'use strict';
 
-const SW_VERSION = 'v21.1-2026-12-31';
+const SW_VERSION = 'v22.0-2027-01-01';
 const SHELL_CACHE = 'firstk-shell-' + SW_VERSION;
 const DATA_CACHE = 'firstk-data-' + SW_VERSION;
 const DATA_TIMEOUT_MS = 4000;
@@ -23,14 +23,23 @@ const SHELL_FILES = [
   './icons/icon-512.png',
   './icons/icon-192-maskable.png',
   './icons/icon-512-maskable.png',
-  './icons/apple-touch-icon.png'
+  './icons/apple-touch-icon.png',
+  './assets/styles.css',
+  './assets/app.js',
+  './assets/i18n.json',
+  './og-image.png'
 ];
 
+/* v2.2: data/translation_cache.json is backend-only (never fetched by the
+ * front end — translations are embedded in data/live_feed.json), so it is
+ * intentionally NOT precached or cached here. */
 const DATA_FILES = [
   './data/live_feed.json',
   './data/interviews_live_real.json',
   './data/official_schedules_real.json',
-  './data/live_feed_sample.json'
+  './data/schedules_status.json',
+  './data/live_feed_sample.json',
+  './feed.xml'
 ];
 
 function absUrl(path) {
@@ -44,6 +53,14 @@ function isUnderScope(url) {
 
 function isDataJson(url) {
   return /\/data\/[^/]+\.json$/.test(url.pathname);
+}
+
+function isFeedXml(url) {
+  return /\/feed\.xml$/.test(url.pathname);
+}
+
+function isNetworkFirstData(url) {
+  return isDataJson(url) || isFeedXml(url);
 }
 
 function isSwScript(url) {
@@ -163,6 +180,12 @@ async function handleData(request, url) {
       headers.set('X-FirstK-Cache', 'hit');
       return new Response(cached.body, { status: cached.status, statusText: cached.statusText, headers: headers });
     }
+    if (isFeedXml(url)) {
+      return new Response('', {
+        status: 503,
+        headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }
+      });
+    }
     return new Response(JSON.stringify({ error: 'offline', cached: false }), {
       status: 503,
       headers: { 'Content-Type': 'application/json; charset=utf-8' }
@@ -204,7 +227,7 @@ self.addEventListener('fetch', function (event) {
   if (!isUnderScope(url)) return;          // external origins / other paths: browser default
   if (isSwScript(url)) return;             // let the browser check sw.js updates itself
 
-  if (isDataJson(url)) {
+  if (isNetworkFirstData(url)) {
     event.respondWith(handleData(request, url));
     return;
   }

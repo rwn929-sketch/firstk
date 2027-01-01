@@ -5,7 +5,7 @@
     <link>https://rwn929-sketch.github.io/firstk/</link>
     <description>Korea-first K-pop comeback, live and broadcast news in 7 languages (EN · ES · ZH · JA · AR · RU · KO) with official schedule D-Day tracking.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:36:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:39:01 GMT</lastBuildDate>
     <generator>firstk-generate-feeds 1.0.0</generator>
     <atom:link href="https://rwn929-sketch.github.io/firstk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -153,15 +153,6 @@
       <dc:creator>동아일보 연예</dc:creator>
     </item>
     <item>
-      <title>Liz takes on the challenge of being the sole MC for her YouTube channel... “What are you dreaming about now?” (&apos;Nothing but K-POP&apos;) - MHN Sports</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lRDhXbXlkN1BNWGF4dmpxNVphYmlGLUt5bjFtVnEtcnh4ZnFXZFJiT2ZSTGlLWDk0OWd3RThXNldpYVBjZzQ4aGVmTTF2UzhxRS1wRzgwTnlZbWRYckl0UFR6OA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lRDhXbXlkN1BNWGF4dmpxNVphYmlGLUt5bjFtVnEtcnh4ZnFXZFJiT2ZSTGlLWDk0OWd3RThXNldpYVBjZzQ4aGVmTTF2UzhxRS1wRzgwTnlZbWRYckl0UFR6OA?oc=5</guid>
-      <pubDate>Fri, 01 Jan 2027 05:28:43 GMT</pubDate>
-      <description>Liz takes on the challenge of being the sole MC for her YouTube channel... “What are you dreaming about now?” (&apos;Nothing but K-POP&apos;) MHN Sports — Source: Google News (K-pop 검색)</description>
-      <category>other</category>
-      <dc:creator>Google News (K-pop 검색)</dc:creator>
-    </item>
-    <item>
       <title>ILLIT moves past &apos;copying NewJeans&apos; controversy and overtakes NewJeans [K-pop Scene] - Sports Kyunghyang</title>
       <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX3FORmx3NFRNTjJmZGxiWnNUWkJNZURqNjA2b1YxZXh0NmJSM1VRQWdYVUdOMDFSazB0aGE1MkNXdmFwa1Y4QW5UWWVRZmhaSGtnaWdhLVB2NjJlcUVjakNn?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX3FORmx3NFRNTjJmZGxiWnNUWkJNZURqNjA2b1YxZXh0NmJSM1VRQWdYVUdOMDFSazB0aGE1MkNXdmFwa1Y4QW5UWWVRZmhaSGtnaWdhLVB2NjJlcUVjakNn?oc=5</guid>
@@ -276,6 +267,15 @@
       <pubDate>Fri, 01 Jan 2027 02:09:00 GMT</pubDate>
       <description>The group i-dle performed a joint stage with Lee Sang-mi, vocalist of the band EX, that transcended 21 years of time. Soyeon appeared on the &apos;2026 MBC Song Festival&apos; and &apos;2026 Seoul Con - Billboard Korea Night: Countdown&apos; held from December 31st to 1st and performed a stage connecting the end of the year and the new year. At the &apos;MBC Song Festival&apos;, Soyeon and Lee Sang-mi attracted attention even before the broadcast. Special performances of ‘Please take care of me’ and ‘I will resign’ were per… — Source: SBS 연예</description>
       <category>other</category>
+      <dc:creator>SBS 연예</dc:creator>
+    </item>
+    <item>
+      <title>Stray Kids, &apos;10 years since debut&apos;, goes to Gocheok Dome after passing through the American TV show... New Year&apos;s Day solo performance</title>
+      <link>https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434</link>
+      <guid isPermaLink="true">https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434</guid>
+      <pubDate>Fri, 01 Jan 2027 02:09:00 GMT</pubDate>
+      <description>The group Stray Kids ended 2026 by decorating the US CNN New Year&apos;s Eve special broadcast with a special performance of &apos;SLASH&apos;. Stray Kids met global viewers by appearing on the US CNN New Year&apos;s Eve special program &apos;New Year&apos;s Eve Live: Around the World&apos;, which aired on December 31st local time. — Source: SBS 연예</description>
+      <category>live</category>
       <dc:creator>SBS 연예</dc:creator>
     </item>
   </channel>

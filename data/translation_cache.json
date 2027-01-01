@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T01:39:31+09:00",
+  "updated_at": "2027-01-02T02:31:59+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 99,
+  "entry_count": 100,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -7141,35 +7141,107 @@
           "is_original": false
         }
       }
+    },
+    "bcf16949da66fda5aacf621b314a1a84bc45f744d17e548acaf35475a3ec58e5": {
+      "source_url_hash": "bcf16949da66fda5aacf621b314a1a84bc45f744d17e548acaf35475a3ec58e5",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lRDhXbXlkN1BNWGF4dmpxNVphYmlGLUt5bjFtVnEtcnh4ZnFXZFJiT2ZSTGlLWDk0OWd3RThXNldpYVBjZzQ4aGVmTTF2UzhxRS1wRzgwTnlZbWRYckl0UFR6OA?oc=5",
+      "text_sha256": "3e5fe122654e5313b186c25e174987c2565d3e20dafd5072c483eb6982afa508",
+      "source_lang": "ko",
+      "original_title": "리즈, 유튜브 채널 단독 MC 도전… \"여러분은 지금 어떤 꿈을 꾸고 있느냐\" ('Nothing but K-POP') - MHN스포츠",
+      "original_summary": "리즈, 유튜브 채널 단독 MC 도전… \"여러분은 지금 어떤 꿈을 꾸고 있느냐\" ('Nothing but K-POP') MHN스포츠",
+      "translated_at": "2027-01-02T02:31:59+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Liz takes on the challenge of being the sole MC for her YouTube channel... “What are you dreaming about now?” ('Nothing but K-POP') - MHN Sports",
+          "summary": "Liz takes on the challenge of being the sole MC for her YouTube channel... “What are you dreaming about now?” ('Nothing but K-POP') MHN Sports",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Liz asume el desafío de ser la única MC de su canal de YouTube... “¿Con qué estás soñando ahora?” ('Nada más que K-POP') - MHN Sports",
+          "summary": "Liz asume el desafío de ser la única MC de su canal de YouTube... “¿Con qué estás soñando ahora?” ('Nada más que K-POP') MHN Sports",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "莉兹接受挑战，成为她的 YouTube 频道的唯一主持人……“你现在梦想什么？” （“只有 K-POP”）- MHN 体育",
+          "summary": "莉兹接受挑战，成为她的 YouTube 频道的唯一主持人……“你现在梦想什么？” （“只有 K-POP”）MHN 体育",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "リーズ、YouTubeチャンネル単独MC挑戦… 「皆さんは今どんな夢を見ているのか」('Nothing but K-POP') - MHNスポーツ",
+          "summary": "リーズ、YouTubeチャンネル単独MC挑戦… 「皆さんは今どんな夢を見ているのか」('Nothing but K-POP') MHNスポーツ",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "تواجه ليز التحدي المتمثل في كونها المقدمة الوحيدة لقناتها على YouTube... \"ما الذي تحلم به الآن؟\" (\"لا شيء سوى K-POP\") - MHN Sports",
+          "summary": "تواجه ليز التحدي المتمثل في كونها المقدمة الوحيدة لقناتها على YouTube... \"ما الذي تحلم به الآن؟\" (\"لا شيء سوى K-POP\") MHN Sports",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Лиз берет на себя задачу стать единственной ведущей своего канала на YouTube… «О чем ты сейчас мечтаешь?» («Ничего, кроме K-POP») - MHN Sports",
+          "summary": "Лиз берет на себя задачу стать единственной ведущей своего канала на YouTube… «О чем ты сейчас мечтаешь?» («Ничего, кроме K-POP») MHN Sports",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "리즈, 유튜브 채널 단독 MC 도전… \"여러분은 지금 어떤 꿈을 꾸고 있느냐\" ('Nothing but K-POP') - MHN스포츠",
+          "summary": "리즈, 유튜브 채널 단독 MC 도전… \"여러분은 지금 어떤 꿈을 꾸고 있느냐\" ('Nothing but K-POP') MHN스포츠",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T01:39:31+09:00",
+    "ran_at": "2027-01-02T02:31:59+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 46,
-    "items_examined": 46,
-    "items_translated": 0,
-    "items_reused_cached": 46,
+    "items_in_feed": 45,
+    "items_examined": 45,
+    "items_translated": 1,
+    "items_reused_cached": 44,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 46,
-    "cache_misses": 0,
-    "new_articles_attempted": 0,
-    "language_calls_ok": 0,
+    "cache_hits": 44,
+    "cache_misses": 1,
+    "new_articles_attempted": 1,
+    "language_calls_ok": 6,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 0,
-      "ok": 0,
+      "requests": 6,
+      "ok": 6,
       "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 0,
+          "ok": 6,
           "failed": 0,
           "disabled": false
         },

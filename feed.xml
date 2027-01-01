@@ -5,7 +5,7 @@
     <link>https://rwn929-sketch.github.io/firstk/</link>
     <description>Korea-first K-pop comeback, live and broadcast news in 7 languages (EN · ES · ZH · JA · AR · RU · KO) with official schedule D-Day tracking.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:31:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:36:31 GMT</lastBuildDate>
     <generator>firstk-generate-feeds 1.0.0</generator>
     <atom:link href="https://rwn929-sketch.github.io/firstk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -90,15 +90,6 @@
       <dc:creator>Google News (K-pop 검색)</dc:creator>
     </item>
     <item>
-      <title>&quot;I Will Be Ending All Entertainment Activities…&quot; — Male K-Pop Idol Shocks Fans With Sudden Announcement</title>
-      <link>https://www.koreaboo.com/news/ending-entertainment-activities-male-kpop-idol-shocks-fans-announcement/</link>
-      <guid isPermaLink="true">https://www.koreaboo.com/news/ending-entertainment-activities-male-kpop-idol-shocks-fans-announcement/</guid>
-      <pubDate>Fri, 01 Jan 2027 08:03:33 GMT</pubDate>
-      <description>A K-Pop boy group member greeted the New Year with a message that gave his fans the shock of their lives. On December 31st, a photo was shared on social… — Source: Koreaboo</description>
-      <category>other</category>
-      <dc:creator>Koreaboo</dc:creator>
-    </item>
-    <item>
       <title>&apos;Empress&apos; Ahn Se-young, 968 million won in prize money alone... Ranked 1st among men&apos;s and women&apos;s singles players in 2026</title>
       <link>https://isplus.com/article/view/isp202701010045</link>
       <guid isPermaLink="true">https://isplus.com/article/view/isp202701010045</guid>
@@ -115,15 +106,6 @@
       <description>ITZY member Ryujin suffered a car accident and will not be attending the stage greeting for the movie &apos;High School Detective&apos; scheduled for the first day of the new year, JYP Entertainment... — Source: SBS 연예</description>
       <category>schedule</category>
       <dc:creator>SBS 연예</dc:creator>
-    </item>
-    <item>
-      <title>ITZY&apos;s Ryujin Misses Schedule Following Traffic Accident</title>
-      <link>https://www.koreaboo.com/news/itzy-ryujin-misses-schedule-following-traffic-accident/</link>
-      <guid isPermaLink="true">https://www.koreaboo.com/news/itzy-ryujin-misses-schedule-following-traffic-accident/</guid>
-      <pubDate>Fri, 01 Jan 2027 06:37:20 GMT</pubDate>
-      <description>ITZY member Ryujin was involved in a traffic accident. Her agency JYP Entertainment announced on its official website on January 1st, &quot;This morning, while on the way to a schedule, the… — Source: Koreaboo</description>
-      <category>schedule</category>
-      <dc:creator>Koreaboo</dc:creator>
     </item>
     <item>
       <title>&apos;Kim Byeong-woo♥&apos; Ham Eun-jung, loving daughter-in-law... “My mother-in-law gave me a huge birthday present” [KBS Drama Awards]</title>
@@ -276,6 +258,24 @@
       <pubDate>Fri, 01 Jan 2027 02:09:00 GMT</pubDate>
       <description>The special teaser for SBS&apos;s &apos;Judge from Hell 2&apos;, which features actress Park Shin-hye&apos;s return as the devil judge, was released on December 31 and will be aired for the first time in 2027... — Source: SBS 연예</description>
       <category>comeback</category>
+      <dc:creator>SBS 연예</dc:creator>
+    </item>
+    <item>
+      <title>&apos;True Education&apos; Kim Mu-yeol, this time a former assassination agent with a 100% success rate... ‘Mr. Barcode’ to be launched in September</title>
+      <link>https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437</link>
+      <guid isPermaLink="true">https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437</guid>
+      <pubDate>Fri, 01 Jan 2027 02:09:00 GMT</pubDate>
+      <description>The special teaser for SBS&apos; new Friday-Saturday drama &apos;Mr. Barcode&apos;, in which actor Kim Moo-yeol transforms into the world&apos;s strongest former assassin, has been unveiled. The teaser of this work, which is scheduled to be broadcast in September 2027, was released at the &apos;2026 SBS Drama Awards&apos; broadcast on December 31 and is attracting attention. &apos;Mr. Barcode&apos;, produced by Studio S and Neo Entertainment, is a vermin extermination cider in which the world&apos;s strongest secret intelligence assassin,… — Source: SBS 연예</description>
+      <category>comeback</category>
+      <dc:creator>SBS 연예</dc:creator>
+    </item>
+    <item>
+      <title>“Once a star, always a star”... Children&apos;s Soyeon</title>
+      <link>https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448</link>
+      <guid isPermaLink="true">https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448</guid>
+      <pubDate>Fri, 01 Jan 2027 02:09:00 GMT</pubDate>
+      <description>The group i-dle performed a joint stage with Lee Sang-mi, vocalist of the band EX, that transcended 21 years of time. Soyeon appeared on the &apos;2026 MBC Song Festival&apos; and &apos;2026 Seoul Con - Billboard Korea Night: Countdown&apos; held from December 31st to 1st and performed a stage connecting the end of the year and the new year. At the &apos;MBC Song Festival&apos;, Soyeon and Lee Sang-mi attracted attention even before the broadcast. Special performances of ‘Please take care of me’ and ‘I will resign’ were per… — Source: SBS 연예</description>
+      <category>other</category>
       <dc:creator>SBS 연예</dc:creator>
     </item>
   </channel>

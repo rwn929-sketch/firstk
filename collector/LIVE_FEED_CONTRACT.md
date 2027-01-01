@@ -4,6 +4,8 @@
 > 생산 경로: `.github/workflows/firstk-rss-sync.yml` — 30분마다(`cron: "*/30 * * * *"`, UTC) + `workflow_dispatch`
 > 소비자: `index.html` — `fetch('./data/live_feed.json')` → 실패/빈 응답 시 내장 스냅샷(`LIVE_RSS`)으로 fallback
 > 최초 작성: 2026-12-31 (collector v1.0.0 / `schema_version` 1.0 기준)
+>
+> **v2.2 추가 (2027-01-01, 하위 호환 · 선택 필드):** `collector/translate_cache.py`가 각 item에 `original_title`, `original_lang`, `translation_status`, `translated_at`, `translations: {en, es, zh, ja, ar, ru, ko}`(각 `{title, summary, lang, provider, status, is_original}`)를 **추가**하고, 최상위에 `translation_stats`를 넣는다. 기존 필드는 변경 없음. 상세 스키마·일정 상태(`data/schedules_status.json`)·`feed.xml`/`sitemap.xml`/`robots.txt`/`og-image.png`·알림 봇·워크플로우는 **`collector/V22_BACKEND_CONTRACT.md`** 참고.
 
 저장소 루트 = 사이트 루트다(`index.html`, `collector/`, `data/`, `gate/`, `tests/`). 로컬 작업 사본에서는 `kpop-live-hub/`가 그 루트에 해당한다. 따라서 워크플로 안의 경로는 `data/live_feed.json`, 로컬은 `kpop-live-hub/data/live_feed.json`이다.
 

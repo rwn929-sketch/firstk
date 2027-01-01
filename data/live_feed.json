@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "collector": "firstk-rss-collector",
   "collector_version": "1.0.0",
-  "generated_at": "2027-01-01T09:59:20+09:00",
+  "generated_at": "2027-01-01T12:18:18+09:00",
   "run_date_kst": "2027-01-01",
   "window": {
     "max_age_hours": 24.0,
-    "cutoff_kst": "2026-12-31T09:59:20+09:00",
+    "cutoff_kst": "2026-12-31T12:18:18+09:00",
     "max_items": 50,
     "per_source_cap": 10
   },
@@ -14,29 +14,31 @@
     "feeds_configured": 7,
     "feeds_ok": 7,
     "items_parsed": 469,
-    "items_keyword_matched": 143,
+    "items_keyword_matched": 150,
     "duplicates_removed_by_url_hash": 0,
-    "duplicates_removed_by_title": 0,
-    "items_output": 40,
+    "duplicates_removed_by_title": 1,
+    "items_output": 47,
     "unconfirmed_flagged": 0,
     "by_source": {
-      "일간스포츠": 6,
       "동아일보 연예": 5,
-      "SBS 연예": 4,
+      "연합뉴스 연예": 7,
+      "SBS 연예": 7,
+      "일간스포츠": 10,
       "Google News (K-pop 검색)": 10,
-      "연합뉴스 연예": 6,
-      "Koreaboo": 4,
+      "Koreaboo": 3,
       "Soompi": 5
     },
     "by_category": {
-      "comeback": 12,
+      "other": 23,
+      "comeback": 14,
       "live": 6,
-      "other": 20,
+      "broadcast": 1,
+      "schedule": 1,
       "award": 2
     },
     "by_gate_category": {
-      "comeback": 12,
-      "kr_first": 28
+      "kr_first": 33,
+      "comeback": 14
     }
   },
   "feed_status": [
@@ -46,14 +48,14 @@
       "url": "https://www.yna.co.kr/rss/entertainment.xml",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 102016,
-      "duration_sec": 1.94,
+      "bytes": 101327,
+      "duration_sec": 1.02,
       "ok": true,
       "items_in_feed": 120,
-      "items_matched": 32,
-      "items_kept": 6,
+      "items_matched": 34,
+      "items_kept": 7,
       "error": null,
-      "response_sha256": "c5cad7b01c27e5cdcc499444a92764dab8283d56415ed33c655c8d91a0f49043"
+      "response_sha256": "8a0ac1095f689cc84bd7d909924fc03f6936ddfa6711c2aaf69557560919d89a"
     },
     {
       "key": "isplus",
@@ -61,14 +63,14 @@
       "url": "https://isplus.com/rss",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 214734,
-      "duration_sec": 1.92,
+      "bytes": 248869,
+      "duration_sec": 1.4,
       "ok": true,
       "items_in_feed": 100,
-      "items_matched": 6,
-      "items_kept": 6,
+      "items_matched": 10,
+      "items_kept": 10,
       "error": null,
-      "response_sha256": "89e38add609e30ddad8d2872d23a517d280d4d4deb94e87c88cd4ad6d8741e41"
+      "response_sha256": "1074ed3c8e6cf29cba6d14293a249648e51f2887a28dff18d3447f9fb3c5d9be"
     },
     {
       "key": "donga_entertainment",
@@ -76,14 +78,14 @@
       "url": "https://rss.donga.com/entertainment.xml",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 89894,
-      "duration_sec": 1.38,
+      "bytes": 90030,
+      "duration_sec": 0.99,
       "ok": true,
       "items_in_feed": 50,
-      "items_matched": 12,
+      "items_matched": 10,
       "items_kept": 5,
       "error": null,
-      "response_sha256": "1a4400dd7a021f39ccc23f50d734d1f43852798978240a5fcafa8fbd93c3a608"
+      "response_sha256": "7c3172c75b90e812bba343a8cb313be8de4c4ded46640fc88eb5a319a112a209"
     },
     {
       "key": "sbs_entertainment",
@@ -91,14 +93,14 @@
       "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=14",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 247647,
-      "duration_sec": 1.82,
+      "bytes": 253126,
+      "duration_sec": 0.83,
       "ok": true,
       "items_in_feed": 29,
-      "items_matched": 13,
-      "items_kept": 4,
+      "items_matched": 14,
+      "items_kept": 7,
       "error": null,
-      "response_sha256": "c6e610d499c9d3c08af3dbd5ee3e86b57f9b949aad91ec04eb791592c165a5fd"
+      "response_sha256": "1f8ef2d360f8e96aa1bb45c6300c6b93e194e6a01c4bad0e3babc74bd70d00ea"
     },
     {
       "key": "soompi",
@@ -106,14 +108,14 @@
       "url": "https://www.soompi.com/feed",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 149504,
-      "duration_sec": 0.35,
+      "bytes": 151685,
+      "duration_sec": 0.33,
       "ok": true,
       "items_in_feed": 60,
-      "items_matched": 14,
+      "items_matched": 13,
       "items_kept": 5,
       "error": null,
-      "response_sha256": "95833f92b4f9cd15dd4f71ea3e759ef675d4f9de685405d562f68298a8fb08a7"
+      "response_sha256": "ad005fc5f1199bb5bf9c47c9d0836da465c8b1142710fe37aee91ce9ff599765"
     },
     {
       "key": "koreaboo",
@@ -121,14 +123,14 @@
       "url": "https://www.koreaboo.com/feed/",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 13143,
-      "duration_sec": 0.36,
+      "bytes": 13093,
+      "duration_sec": 0.12,
       "ok": true,
       "items_in_feed": 10,
-      "items_matched": 4,
-      "items_kept": 4,
+      "items_matched": 3,
+      "items_kept": 3,
       "error": null,
-      "response_sha256": "82f1b99370ac8fe196b68fe30adefaffed585a3a5be1ac674423415ad5c0338c"
+      "response_sha256": "7d45f182bae8a3ebf73096b3957cc423315e6bb851a6de6a6caa2ef45f44f043"
     },
     {
       "key": "google_news_kpop",
@@ -136,17 +138,804 @@
       "url": "https://news.google.com/rss/search?q=K-pop+OR+%EC%BB%B4%EB%B0%B1+OR+%EC%95%84%EC%9D%B4%EB%8F%8C&hl=ko&gl=KR&ceid=KR%3Ako",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 116022,
-      "duration_sec": 0.66,
+      "bytes": 116611,
+      "duration_sec": 0.44,
       "ok": true,
       "items_in_feed": 100,
-      "items_matched": 62,
-      "items_kept": 28,
+      "items_matched": 66,
+      "items_kept": 21,
       "error": null,
-      "response_sha256": "243341e9bc30fcc7065f982d1492fd03f191b950c2a37a86bb955c703a405030"
+      "response_sha256": "7f0e5586eaef3668016560fe740fc854487b2c8370b7f55bef4b45cae75c96e7"
     }
   ],
   "items": [
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20270101/135301701/1",
+      "source_url_hash": "f424af11e3ce57194e1f496f718077a6b5648767182defc4fb7c5c771e50a081",
+      "source_posted_at": "2027-01-01T11:44:13+09:00",
+      "source_posted_at_raw": "Fri, 01 Jan 2027 11:44:13 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'군인 가족' 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
+      "raw_summary": "[스포츠동아 이정연 기자] 군인 가족으로 알려진 그룹 에스파의 윈터가 생일을 맞아 순직·부상 군인과 경제적 어려움을 겪는 환자들을 위해 2억 원을 기부했다.1일 소속사 SM엔터테인먼트에 따르면 윈터는 이날 호국장학재단과 삼성서울병원 환자행복기금에 각각 1억 원을 전달했다.군인 가족인 윈터는 평소 국가와 국민의 안전을 위해 헌신하는 군인들에게 존경과 감사의 마음을 가져왔다. 이를 계기로 순직하거나 공무 수행 중 부상을 입은 군인들을 지원하기 위해 기부를 결정했다.삼성서울병원에는 에스파의 공식 팬클럽 '마이(MY)' 이름으로 1억 원…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "SM엔터",
+        "에스파"
+      ],
+      "matched_strong_keywords": [
+        "SM엔터",
+        "에스파"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:f424af11e3ce5719",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20270101/135301701/1",
+        "source_url_hash": "f424af11e3ce57194e1f496f718077a6b5648767182defc4fb7c5c771e50a081",
+        "raw_kr": "'군인 가족' 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원\n\n[스포츠동아 이정연 기자] 군인 가족으로 알려진 그룹 에스파의 윈터가 생일을 맞아 순직·부상 군인과 경제적 어려움을 겪는 환자들을 위해 2억 원을 기부했다.1일 소속사 SM엔터테인먼트에 따르면 윈터는 이날 호국장학재단과 삼성서울병원 환자행복기금에 각각 1억 원을 전달했다.군인 가족인 윈터는 평소 국가와 국민의 안전을 위해 헌신하는 군인들에게 존경과 감사의 마음을 가져왔다. 이를 계기로 순직하거나 공무 수행 중 부상을 입은 군인들을 지원하기 위해 기부를 결정했다.삼성서울병원에는 에스파의 공식 팬클럽 '마이(MY)' 이름으로 1억 원을 기부했다. 후원금은 경제적 사정으로 치료비 부담을 겪는 환자들의 의료비 지원에 사용될 예정이다.윈터의 기부는 이번이 처음이 아니다. 지난해 3월에도 유니세프 한국위원회와 삼성서울병원에 각각 1억 원씩 전달했다. 두 차례에 걸친 기부금만 총 4억 원에 달한다. 유니세프 고액 후원자 모임인 '유니세프 아너스클럽'에도 가입했다.한편 윈터가 속한 에스파는 14일",
+        "raw_kr_sha256": "8d0c2f83313993f491b84e569520d666fe2ab05968209bb612f2adff9e043f50",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:44:13+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:44:13+09:00",
+        "utc_epoch": 1798771453,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:44:13+00:00",
+        "est": "2026-12-31T21:44:13-05:00",
+        "pst": "2026-12-31T18:44:13-08:00",
+        "jst": "2027-01-01T11:44:13+09:00",
+        "wib": "2027-01-01T09:44:13+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "99ed02f5fa0ca6ae32326e70988fe8ccf584ae1377f6fb75cb1f071663727bad"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "연합뉴스 연예",
+      "source_lang": "ko",
+      "source_url": "https://www.yna.co.kr/view/AKR20270101037400005",
+      "source_url_hash": "000ababb63d87e2933b90bc9033ba71573c4befd88d5728c85a08e20d1ab8888",
+      "source_posted_at": "2027-01-01T11:41:57+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:41:57 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+      "raw_summary": "(서울=연합뉴스) 김선우 기자 = ▲ 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부 = 그룹 에스파 윈터가 1일 생일을 맞아 2억원을 기부했다...",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "에스파"
+      ],
+      "matched_strong_keywords": [
+        "에스파"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:000ababb63d87e29",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://www.yna.co.kr/view/AKR20270101037400005",
+        "source_url_hash": "000ababb63d87e2933b90bc9033ba71573c4befd88d5728c85a08e20d1ab8888",
+        "raw_kr": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부\n\n(서울=연합뉴스) 김선우 기자 = ▲ 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부 = 그룹 에스파 윈터가 1일 생일을 맞아 2억원을 기부했다...",
+        "raw_kr_sha256": "5c67c76990d04b3779888f2e3d81a18659790d618b770a18587fb8ea5bfe4a6d",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:41:57+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:41:57+09:00",
+        "utc_epoch": 1798771317,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:41:57+00:00",
+        "est": "2026-12-31T21:41:57-05:00",
+        "pst": "2026-12-31T18:41:57-08:00",
+        "jst": "2027-01-01T11:41:57+09:00",
+        "wib": "2027-01-01T09:41:57+07:00"
+      },
+      "guid": "https://www.yna.co.kr/view/AKR20270101037400005",
+      "raw_item_sha256": "149420344dd5fc385d22dda59d349d572697414cb7f7a96ee34f303dfa8f216b"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "연합뉴스 연예",
+      "source_lang": "ko",
+      "source_url": "https://www.yna.co.kr/view/AKR20270101035400005",
+      "source_url_hash": "fbd4ce6fc17b99ef136d5dbbbf10ed1010636929c34db6ead6815b45ce3c7037",
+      "source_posted_at": "2027-01-01T11:28:13+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:28:13 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+      "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 우주소녀가 2019년 발표한 '이루리'가 정미년(丁未年) 새해에도 어김없이 음원 차트에서 역주행했다.",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "음원",
+        "우주소녀"
+      ],
+      "matched_strong_keywords": [
+        "음원",
+        "우주소녀"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:fbd4ce6fc17b99ef",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://www.yna.co.kr/view/AKR20270101035400005",
+        "source_url_hash": "fbd4ce6fc17b99ef136d5dbbbf10ed1010636929c34db6ead6815b45ce3c7037",
+        "raw_kr": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"\n\n(서울=연합뉴스) 김선우 기자 = 그룹 우주소녀가 2019년 발표한 '이루리'가 정미년(丁未年) 새해에도 어김없이 음원 차트에서 역주행했다.",
+        "raw_kr_sha256": "f2720409085edbf988007554e22338f8e34f155d2c0e6beced1a3e33ee81d83e",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:28:13+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:28:13+09:00",
+        "utc_epoch": 1798770493,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:28:13+00:00",
+        "est": "2026-12-31T21:28:13-05:00",
+        "pst": "2026-12-31T18:28:13-08:00",
+        "jst": "2027-01-01T11:28:13+09:00",
+        "wib": "2027-01-01T09:28:13+07:00"
+      },
+      "guid": "https://www.yna.co.kr/view/AKR20270101035400005",
+      "raw_item_sha256": "f80eb13b9254e38dcf326211bb50a0b00cde320274dd386717691056fcdd8fca"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "SBS 연예",
+      "source_lang": "ko",
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919366",
+      "source_url_hash": "11fc47281ae905becd2181427e4fb5f6e77f21b49cc347b1a161167d8feb63ce",
+      "source_posted_at": "2027-01-01T11:09:00+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "\"진짜 재판을 시작할게요\"…'지옥에서 온 판사2' 박신혜, 2027년 컴백",
+      "raw_summary": "배우 박신혜의 악마 판사 복귀를 담은 SBS '지옥에서 온 판사2' 스페셜 티저가 지난 12월 31일 공개되며 2027년 첫 방송…",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "티저"
+      ],
+      "matched_strong_keywords": [
+        "컴백"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:11fc47281ae905be",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919366",
+        "source_url_hash": "11fc47281ae905becd2181427e4fb5f6e77f21b49cc347b1a161167d8feb63ce",
+        "raw_kr": "\"진짜 재판을 시작할게요\"…'지옥에서 온 판사2' 박신혜, 2027년 컴백\n\n배우 박신혜의 악마 판사 복귀를 담은 SBS '지옥에서 온 판사2' 스페셜 티저가 지난 12월 31일 공개되며 2027년 첫 방송…",
+        "raw_kr_sha256": "9bd5cbfd514d7299378ab04c49df0176cb635d2074f170cfc49f6a0a0e9c02d1",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:09:00+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:09:00+09:00",
+        "utc_epoch": 1798769340,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:09:00+00:00",
+        "est": "2026-12-31T21:09:00-05:00",
+        "pst": "2026-12-31T18:09:00-08:00",
+        "jst": "2027-01-01T11:09:00+09:00",
+        "wib": "2027-01-01T09:09:00+07:00"
+      },
+      "guid": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919366",
+      "raw_item_sha256": "91252ae0fae72ff3a1d025215e597463a7af45380673496a51fe37318051e8c7"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "SBS 연예",
+      "source_lang": "ko",
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437",
+      "source_url_hash": "3ad2802a7af127f40e29a8d38371158bf88ab2dcda19dd132282d21bfad02e3b",
+      "source_posted_at": "2027-01-01T11:09:00+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'참교육' 김무열, 이번엔 성공률 100% 전직 암살요원…'미스터 바코드' 9월 출격",
+      "raw_summary": "배우 김무열이 지상 최강의 전직 암살요원으로 변신하는 SBS 새 금토드라마 '미스터 바코드'의 스페셜 티저가 베일을 벗었다. 2027년 9월 방송 예정인 이 작품의 티저는 지난 12월 31일 방송된 '2026 SBS 연기대상'에서 공개돼 화제를 모으고 있다.스튜디오S와 네오엔터테인먼트가 제작하는 '미스터 바코드'는 13년 만에 나타난 친딸 때문에 강제 은퇴당한 지상 최강의 국가 비밀첩보암살요원이 편의점 아저씨가 돼 취미로 밤거리의 빌런들을 청소하는 해충 박멸 사이다 프로젝트다.김무열은 전직 에이스 암살요원이자 현직 편의점 점장인…",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "정국",
+        "티저"
+      ],
+      "matched_strong_keywords": [
+        "정국"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:3ad2802a7af127f4",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437",
+        "source_url_hash": "3ad2802a7af127f40e29a8d38371158bf88ab2dcda19dd132282d21bfad02e3b",
+        "raw_kr": "'참교육' 김무열, 이번엔 성공률 100% 전직 암살요원…'미스터 바코드' 9월 출격\n\n배우 김무열이 지상 최강의 전직 암살요원으로 변신하는 SBS 새 금토드라마 '미스터 바코드'의 스페셜 티저가 베일을 벗었다. 2027년 9월 방송 예정인 이 작품의 티저는 지난 12월 31일 방송된 '2026 SBS 연기대상'에서 공개돼 화제를 모으고 있다.스튜디오S와 네오엔터테인먼트가 제작하는 '미스터 바코드'는 13년 만에 나타난 친딸 때문에 강제 은퇴당한 지상 최강의 국가 비밀첩보암살요원이 편의점 아저씨가 돼 취미로 밤거리의 빌런들을 청소하는 해충 박멸 사이다 프로젝트다.김무열은 전직 에이스 암살요원이자 현직 편의점 점장인 '윤정국' 역을 맡았다.",
+        "raw_kr_sha256": "e41b42d0f147727cf0d00071b2111e62db7c4bf0d53f4d07cd189e72521ba50e",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:09:00+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:09:00+09:00",
+        "utc_epoch": 1798769340,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:09:00+00:00",
+        "est": "2026-12-31T21:09:00-05:00",
+        "pst": "2026-12-31T18:09:00-08:00",
+        "jst": "2027-01-01T11:09:00+09:00",
+        "wib": "2027-01-01T09:09:00+07:00"
+      },
+      "guid": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437",
+      "raw_item_sha256": "6df13fbb25afc0e9834fbf97b1e2880de8aef9e0c79f9546085bfce6b4fbeec7"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "SBS 연예",
+      "source_lang": "ko",
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448",
+      "source_url_hash": "5201c9fac7d01c2a7409fa8c0bc068795bef182bb0766b30ad1e0de32b8ba5f7",
+      "source_posted_at": "2027-01-01T11:09:00+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "\"한번 별은 영원한 별\"…아이들 소연X이상미, 'MBC 가요대제전' 손편지 감동",
+      "raw_summary": "그룹 i-dle이 밴드 익스의 보컬 이상미와 21년의 시간을 초월한 합동 무대를 꾸몄다.소연은 12월 31일부터 1일까지 진행된 '2026 MBC 가요대제전'과 '2026 서울콘 - 빌보드 코리아 나이트 : 카운트다운'에 출연해 연말과 새해를 잇는 무대를 선보였다.'MBC 가요대제전'에서 소연은 이상미와 함께 방송 전부터 화제를 모은 '잘 부탁드립니다'와 '퇴사할게여 ' 스페셜 무대를 펼쳤다.",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "빌보드",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "빌보드"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:5201c9fac7d01c2a",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448",
+        "source_url_hash": "5201c9fac7d01c2a7409fa8c0bc068795bef182bb0766b30ad1e0de32b8ba5f7",
+        "raw_kr": "\"한번 별은 영원한 별\"…아이들 소연X이상미, 'MBC 가요대제전' 손편지 감동\n\n그룹 i-dle이 밴드 익스의 보컬 이상미와 21년의 시간을 초월한 합동 무대를 꾸몄다.소연은 12월 31일부터 1일까지 진행된 '2026 MBC 가요대제전'과 '2026 서울콘 - 빌보드 코리아 나이트 : 카운트다운'에 출연해 연말과 새해를 잇는 무대를 선보였다.'MBC 가요대제전'에서 소연은 이상미와 함께 방송 전부터 화제를 모은 '잘 부탁드립니다'와 '퇴사할게여 ' 스페셜 무대를 펼쳤다.",
+        "raw_kr_sha256": "0a222d61f32f9fa4c3e594bc56f3dba6f52a47e0e1305b397eb45c2e464b5ecb",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:09:00+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:09:00+09:00",
+        "utc_epoch": 1798769340,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:09:00+00:00",
+        "est": "2026-12-31T21:09:00-05:00",
+        "pst": "2026-12-31T18:09:00-08:00",
+        "jst": "2027-01-01T11:09:00+09:00",
+        "wib": "2027-01-01T09:09:00+07:00"
+      },
+      "guid": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448",
+      "raw_item_sha256": "337ec2d0b68b7bfc2248365180d93e62c6ca9061be644afcb8aac8c815fa2916"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "SBS 연예",
+      "source_lang": "ko",
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434",
+      "source_url_hash": "760821e436ae8eeff154e4bed54a8543034217984e7b892c7df8ffd0bad799e5",
+      "source_posted_at": "2027-01-01T11:09:00+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 11:09:00 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'데뷔 10년 차' 스트레이 키즈, 美 안방 거쳐 고척돔으로…새해 첫날 단독 공연",
+      "raw_summary": "그룹 스트레이 키즈가 'SLASH' 스페셜 퍼포먼스로 미국 CNN 새해 전야 특집 방송을 장식하며 2026년을 마무리했다.스트레이 키즈는 현지시간 12월 31일 방송된 미국 CNN 새해맞이 특집 프로그램 'New Year's Eve Live: Around the World'(뉴 이어스 이브 라이브: 어라운드 더 월드)에 출연해 글로벌 시청자와 만났다.",
+      "category": "kr_first",
+      "topic_category": "live",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "스트레이 키즈",
+        "데뷔",
+        "라이브",
+        "공연",
+        "live"
+      ],
+      "matched_strong_keywords": [
+        "스트레이 키즈"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:760821e436ae8eef",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434",
+        "source_url_hash": "760821e436ae8eeff154e4bed54a8543034217984e7b892c7df8ffd0bad799e5",
+        "raw_kr": "'데뷔 10년 차' 스트레이 키즈, 美 안방 거쳐 고척돔으로…새해 첫날 단독 공연\n\n그룹 스트레이 키즈가 'SLASH' 스페셜 퍼포먼스로 미국 CNN 새해 전야 특집 방송을 장식하며 2026년을 마무리했다.스트레이 키즈는 현지시간 12월 31일 방송된 미국 CNN 새해맞이 특집 프로그램 'New Year's Eve Live: Around the World'(뉴 이어스 이브 라이브: 어라운드 더 월드)에 출연해 글로벌 시청자와 만났다.",
+        "raw_kr_sha256": "d551be29d305dd5e5b55d45e24d1672cfe457f88db53cbedffbaabb0a1469bdf",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T11:09:00+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T11:09:00+09:00",
+        "utc_epoch": 1798769340,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T02:09:00+00:00",
+        "est": "2026-12-31T21:09:00-05:00",
+        "pst": "2026-12-31T18:09:00-08:00",
+        "jst": "2027-01-01T11:09:00+09:00",
+        "wib": "2027-01-01T09:09:00+07:00"
+      },
+      "guid": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434",
+      "raw_item_sha256": "837f9a9e1815aefc2405469e51ea83472f68a3a45ba387c075c96b775f74a3ed"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701010025",
+      "source_url_hash": "9afcf0036ebfc627365704d81f5dc78dd26c4c1631458400f1a1d1ae59901759",
+      "source_posted_at": "2027-01-01T10:54:27+09:00",
+      "source_posted_at_raw": "2027-01-01 10:54:27",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'중국 보아'라더니…A2O 라이트 아이찡, 보아 데뷔곡 '피스 비' 소환에 \"소름 쫙\" [왓IS]",
+      "raw_summary": "그룹 A2O 라이트가 '아시아의 별' 보아 커버 무대로 뜨거운 반응을 얻고 있다.전날인 지난 31일 방송된 '2026 MBC 가요대제전'은 한 해 동안 대중의 사랑을 받은 아티스트들이 서로를 향한 존중과 응원의 메시지를 담은 '샤라웃'을 주제로 다채로운 무대가 꾸며졌다.그중에서도 신인 걸그룹 A2O 라이트의 보아 '샤라웃'이 눈길을 끌었다. A2O 라이트는 자신들의 데뷔곡 'NEON'에 앞서, 2000년 발매된 보아의 데뷔곡인 'ID; Peace B' 무대를 선보였다.멤버 아이찡이 전주에 맞춰 독무로 시선을 집중시켰다. 보아의 어…",
+      "category": "kr_first",
+      "topic_category": "broadcast",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "걸그룹",
+        "음원",
+        "음원차트",
+        "가요대전",
+        "데뷔",
+        "발매",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "걸그룹",
+        "음원",
+        "음원차트",
+        "가요대전"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:9afcf0036ebfc627",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701010025",
+        "source_url_hash": "9afcf0036ebfc627365704d81f5dc78dd26c4c1631458400f1a1d1ae59901759",
+        "raw_kr": "'중국 보아'라더니…A2O 라이트 아이찡, 보아 데뷔곡 '피스 비' 소환에 \"소름 쫙\" [왓IS]\n\n그룹 A2O 라이트가 '아시아의 별' 보아 커버 무대로 뜨거운 반응을 얻고 있다.전날인 지난 31일 방송된 '2026 MBC 가요대제전'은 한 해 동안 대중의 사랑을 받은 아티스트들이 서로를 향한 존중과 응원의 메시지를 담은 '샤라웃'을 주제로 다채로운 무대가 꾸며졌다.그중에서도 신인 걸그룹 A2O 라이트의 보아 '샤라웃'이 눈길을 끌었다. A2O 라이트는 자신들의 데뷔곡 'NEON'에 앞서, 2000년 발매된 보아의 데뷔곡인 'ID; Peace B' 무대를 선보였다.멤버 아이찡이 전주에 맞춰 독무로 시선을 집중시켰다. 보아의 어릴 적과 닮은꼴로 회자된 중국 멤버로 '중국 보아' '리틀 보아' 등 수식어를 단 그는 아크로바틱한 고난도 동작도 절도있게 소화하면서 현장을 달궜다. 이어 긴 생머리에 하얀 제복풍 의상을 입고 등장한 멤버들이 함께 후렴구를 소화했다. 최근 무릎 인대 부상으로 인해 'SBS 가요대전' 등 몇몇 연말 무대에 불참했던 시리도 함께했다. 군더더기 없는 무대에 누리꾼들은 \"진짜 잘하네, 이거지\" \"보아가 다시 데뷔한 줄\" \"소름이 쫙\" \"예전에 사람들이 보아를 처음 봤을 때 이런 느낌이었을까\" 등 반응을 남겼다.한편 A2O 라이트는 보아를 탄생시킨 이수만 프로듀서가 SM 엔터테인먼트를 떠나 설립한 A2O 엔터테인먼트에서 지난 10월 데뷔시킨 9인조 걸그룹이다. 유영진 프로듀서가 참여한 데뷔곡 'NEON'은 중독성과 칼군무로 화제를 모아 국내 각종 음원차트 정상에 오르며 단기간에 폭발적인 성장세를 보여준 그룹으로 평가받고 있다. 이주인 기자 juin27@edaily.co.kr",
+        "raw_kr_sha256": "25f5a74365401624eda48e619eca55d2b0b347ab59eadfa0734a3668eee6caaf",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T10:54:27+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T10:54:27+09:00",
+        "utc_epoch": 1798768467,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T01:54:27+00:00",
+        "est": "2026-12-31T20:54:27-05:00",
+        "pst": "2026-12-31T17:54:27-08:00",
+        "jst": "2027-01-01T10:54:27+09:00",
+        "wib": "2027-01-01T08:54:27+07:00"
+      },
+      "guid": "isp202701010025",
+      "raw_item_sha256": "22e5b9b69d9a2930924cb7a6511546f1b265dd386c1618dc44d8b18938c50d38"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701010023",
+      "source_url_hash": "8a1d11686e8d3f8296a55c02fc6aedc0428e03f3787af44d21e5991127859ed2",
+      "source_posted_at": "2027-01-01T10:26:20+09:00",
+      "source_posted_at_raw": "2027-01-01 10:26:20",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'피 묻은 돈' 비판 속 공연 강행…비 측 \"미얀마 팬들과의 약속, 정치적 목적 없어\" [전문]",
+      "raw_summary": "가수 겸 배우 비(정지훈) 측이 공연 철회 요구 속 강행한 미얀마 새해맞이 콘서트에 대해 해명했다.1일 소속사 레인컴퍼니는\"어제(12월 31일) 양곤에서 열린 새해맞이 공연과 관련해 여러 우려의 목소리가 있었던 점을 잘 알고 있다. 걱정해 주신 마음을 무겁게 받아들이며, 주최 측으로부터 확인한 내용과 당사의 입장을 말씀드린다\"며 공식입장을 냈다.소속사는 \"우려가 제기된 직후부터 주최 측에 사실관계를 거듭 확인한 결과, 미얀마 투자기업관리국 법인 등기부상 군부 관계자의 지분 보유나 임원 등재 사실이 없으며 미국 등 국제사회의 제재…",
+      "category": "kr_first",
+      "topic_category": "live",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "엑소",
+        "공연",
+        "콘서트",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "엑소"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:8a1d11686e8d3f82",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701010023",
+        "source_url_hash": "8a1d11686e8d3f8296a55c02fc6aedc0428e03f3787af44d21e5991127859ed2",
+        "raw_kr": "'피 묻은 돈' 비판 속 공연 강행…비 측 \"미얀마 팬들과의 약속, 정치적 목적 없어\" [전문]\n\n가수 겸 배우 비(정지훈) 측이 공연 철회 요구 속 강행한 미얀마 새해맞이 콘서트에 대해 해명했다.1일 소속사 레인컴퍼니는\"어제(12월 31일) 양곤에서 열린 새해맞이 공연과 관련해 여러 우려의 목소리가 있었던 점을 잘 알고 있다. 걱정해 주신 마음을 무겁게 받아들이며, 주최 측으로부터 확인한 내용과 당사의 입장을 말씀드린다\"며 공식입장을 냈다.소속사는 \"우려가 제기된 직후부터 주최 측에 사실관계를 거듭 확인한 결과, 미얀마 투자기업관리국 법인 등기부상 군부 관계자의 지분 보유나 임원 등재 사실이 없으며 미국 등 국제사회의 제재 명단에도 포함되어 있지 않다는 공식 서한과 확인 문서를 전달받았다\"며 주최 측 공식 서한도 함께 공개했다.이어 \"미얀마에서 열렸다는 이유만으로 특정 국가나 정치 세력과 연관 짓는 해석은 사실과 다르다\"며 \"이번 행사는 미얀마 전역에서 열린 7개의 카운트다운 행사 중 하나일 뿐이며, 비의 단독 공연이 아닌 현지 아티스트들과 함께한 일반적인 새해맞이 순수 민간 문화 행사였다\"고 강조했다.또한 소속사는 \"이번 공연은 수개월 전부터 현지 팬들과 교민 여러분과 약속해 온 일정이었다\"며 \"사실관계가 확인되지 않은 의혹만으로 아티스트나 당사가 일방적으로 무대를 취소할 수는 없었으며, 공연의 취소나 일정 변경은 계약상 주최 측의 공식 결정에 따라 이뤄져야 하는 사안이었다\"고 설명했다.행사 참여 배경에 대해 소속사는 \"평소 한국 공연을 직접 접하기 어려웠던 현지 시민들과 교민 여러분이 한 해의 끝과 새해의 시작을 조금이나마 따뜻하게 맞이하실 수 있기를 바라는 마음으로 참여한 무대였다\"고 밝혔다.그러면서 \"이번 공연이 본래의 취지를 넘어 과대 해석되거나 왜곡되지 않기를 진심으로 바란다. 앞으로도 당사는 아티스트의 활동과 관련된 모든 사안을 더욱 신중하게 살피겠다\"고 덧붙였다.앞서 비는 지난달 31일 밤(현지시간) 미얀마 양곤에서 열린 '2027년 뉴 이어 카운트다운 쇼' 무대에 올랐다.공연을 앞두고 공연 주최사가 2021년 군부 쿠데타를 주도한 민 아웅 흘라잉 대통령 가족과 연계된 의혹을 받으면서 비를 비롯한 출연진들에게 출연을 취소하라는 목소리가 쏟아진 바 있다. 현직 유엔 미얀마 인권 특별보고관, 국내외 시민사회단체들도 비 측에 출연 취소를 촉구했다.아웅산 수치 전 국가고문의 차남 킴 에어리스 또한 지난달 28일 비에게 출연 철회를 요청하는 공개 서한을 보냈다고 밝혔다. 그는 비의 명성이 군부 범죄를 은폐하는 데 이용될 수 있다며 '피 묻은 돈'을 언급하기도 했다.같은 행사에 출연할 예정이었던 그룹 엑소 멤버 수호는 팬들의 반대 캠페인 끝에 출연을 취소한 바 있다.이하 레인컴퍼니 공식 입장 전문.안녕하세요, 레인컴퍼니입니다.어제(12월 31일) 양곤에서 열린 새해맞이 공연과 관련해 여러 우려의 목소리가 있었던 점을 잘 알고 있습니다. 걱정해 주신 마음을 무겁게 받아들이며, 주최 측으로부터 확인한 내용과 당사의 입장을 말씀드립니다.첫째, 우려가 제기된 직후부터 주최 측에 사실관계를 거듭 확인한 결과, 미얀마 투자기업관리국(DICA/MyCO) 법인 등기부상 군부 관계자의 지분 보유나 임원 등재 사실이 없으며 미국 등 국제사회의 제재 명단에도 포함되어 있지 않다는 공식 서한과 확인 문서를 전달받았습니다. 이에 주최 측 공식 서한도 함께 제공합니다. 미얀마에서 열렸다는 이유만으로 특정 국가나 정치 세력과 연관 짓는 해석은 사실과 다릅니다. 이번 행사는 미얀마 전역에서 열린 7개의 카운트다운 행사 중 하나일 뿐이며, 비의 단독 공연이 아닌 현지 아티스트들과 함께한 일반적인 새해맞이 순수 민간 문화 행사였습니다. 아티스트와 당사는 어떠한 정치적 목적이나 입장도 없이, 오직 오랜 시간 기다려 준 현지 팬들과 교민들에게 좋은 무대와 추억을 전하고자 하는 마음으로 무대에 올랐습니다.둘째, 이번 공연은 수개월 전부터 현지 팬들과 교민 여러분과 약속해 온 일정이었습니다. 사실관계가 확인되지 않은 의혹만으로 아티스트나 당사가 일방적으로 무대를 취소할 수는 없었으며, 공연의 취소나 일정 변경은 계약상 주최 측의 공식 결정에 따라 이뤄져야 하는 사안이었음을 말씀드립니다.셋째, 일부 보도에서 언급된 티켓 가격과 관련해 주최 측에 확인한 바에 따르면, VVIP(500만 짯)는 6인 이상이 함께 이용하는 식음료 포함 테이블석이었으며, 일반 좌석인 GA(5만 짯)와 PGA(10만 짯)도 별도로 운영되었습니다.넷째, 평소 한국 공연을 직접 접하기 어려웠던 현지 시민들과 교민 여러분이 한 해의 끝과 새해의 시작을 조금이나마 따뜻하게 맞이하실 수 있기를 바라는 마음으로 참여한 무대였습니다.아티스트가 본인의 자리에서 팬들과의 약속을 지키기 위해 최선을 다한 점 너그러이 살펴봐 주시길 부탁드리며, 이번 공연이 본래의 취지를 넘어 과대 해석되거나 왜곡되지 않기를 진심으로 바랍니다. 앞으로도 당사는 아티스트의 활동과 관련된 모든 사안을 더욱 신중하게 살피겠습니다.감사합니다. 이주인 기자 juin27@edaily.co.kr",
+        "raw_kr_sha256": "c06593563b00ef0379a1249b7f548b73221eccf770df2abeefca481050321611",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T10:26:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T10:26:20+09:00",
+        "utc_epoch": 1798766780,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T01:26:20+00:00",
+        "est": "2026-12-31T20:26:20-05:00",
+        "pst": "2026-12-31T17:26:20-08:00",
+        "jst": "2027-01-01T10:26:20+09:00",
+        "wib": "2027-01-01T08:26:20+07:00"
+      },
+      "guid": "isp202701010023",
+      "raw_item_sha256": "1196eb22ac23333bac1366d2f5f6f42bfdc9dfd2215d9de9c5e98b34965eee64"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "연합뉴스 연예",
+      "source_lang": "ko",
+      "source_url": "https://www.yna.co.kr/view/AKR20270101031800005",
+      "source_url_hash": "182d0ed80b64b6213edac2ead4da9313f127496a3a30e9b2e34d138a6ec1f219",
+      "source_posted_at": "2027-01-01T10:18:58+09:00",
+      "source_posted_at_raw": "Fri, 1 Jan 2027 10:18:58 +0900",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+      "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 새해를 맞아 팬들에게 감사 인사를 전하고 올해 활동에 대한 기대감을 드러냈다.",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "방탄소년단",
+        "BTS"
+      ],
+      "matched_strong_keywords": [
+        "방탄소년단",
+        "BTS"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:182d0ed80b64b621",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://www.yna.co.kr/view/AKR20270101031800005",
+        "source_url_hash": "182d0ed80b64b6213edac2ead4da9313f127496a3a30e9b2e34d138a6ec1f219",
+        "raw_kr": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"\n\n(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 새해를 맞아 팬들에게 감사 인사를 전하고 올해 활동에 대한 기대감을 드러냈다.",
+        "raw_kr_sha256": "0778a7c224967c2876f63d066f21655178fe75de8022b9f7af96722dc705128f",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T10:18:58+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T10:18:58+09:00",
+        "utc_epoch": 1798766338,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T01:18:58+00:00",
+        "est": "2026-12-31T20:18:58-05:00",
+        "pst": "2026-12-31T17:18:58-08:00",
+        "jst": "2027-01-01T10:18:58+09:00",
+        "wib": "2027-01-01T08:18:58+07:00"
+      },
+      "guid": "https://www.yna.co.kr/view/AKR20270101031800005",
+      "raw_item_sha256": "9c0d4964477f8b486ce86578aa4ce38f5876ff7b99fa5f8b7eba7da239c6c4d8"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701010021",
+      "source_url_hash": "ea6f77a137f22fe3a5515e876d925c8c4a6c0905a4a891e9235ecfb773ed87da",
+      "source_posted_at": "2027-01-01T10:05:43+09:00",
+      "source_posted_at_raw": "2027-01-01 10:05:43",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "트와이스 쯔위, 자필로 전한 \"개인 활동도 시작\"…외신은 '결별 가능성' 주목 [왓IS]",
+      "raw_summary": "그룹 트와이스 쯔위가 2027년 새해를 맞아 향후 활동 방향을 직접 팬들에게 알렸다.쯔위는 1일 새벽 자신의 SNS에 한국어·중국어로 쓴 자필 편지를 게재했다. 그는 \"새해를 맞아 저를 응원해 주시는 모든 팬분들께 다시 한번 감사하다는 말을 전하고 싶다\"며 편지를 쓴 취지를 밝혔다.이어 \"여러분이 저를 위해 해주시는 모든 노력과 마음이 당연한 것도, 쉬운 것도 아니라는 걸 잘 알고 있다. 지금까지 여러분이 보내 주신 사랑은 저에게 정말 큰 힘이 되었고 다양한 일에 도전할 수 있는 많은 용기를 줬다\"며 \"그동안 마음속에 담아 두었던…",
+      "category": "kr_first",
+      "topic_category": "schedule",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "JYP",
+        "트와이스",
+        "데뷔",
+        "팬덤"
+      ],
+      "matched_strong_keywords": [
+        "JYP",
+        "트와이스"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:ea6f77a137f22fe3",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701010021",
+        "source_url_hash": "ea6f77a137f22fe3a5515e876d925c8c4a6c0905a4a891e9235ecfb773ed87da",
+        "raw_kr": "트와이스 쯔위, 자필로 전한 \"개인 활동도 시작\"…외신은 '결별 가능성' 주목 [왓IS]\n\n그룹 트와이스 쯔위가 2027년 새해를 맞아 향후 활동 방향을 직접 팬들에게 알렸다.쯔위는 1일 새벽 자신의 SNS에 한국어·중국어로 쓴 자필 편지를 게재했다. 그는 \"새해를 맞아 저를 응원해 주시는 모든 팬분들께 다시 한번 감사하다는 말을 전하고 싶다\"며 편지를 쓴 취지를 밝혔다.이어 \"여러분이 저를 위해 해주시는 모든 노력과 마음이 당연한 것도, 쉬운 것도 아니라는 걸 잘 알고 있다. 지금까지 여러분이 보내 주신 사랑은 저에게 정말 큰 힘이 되었고 다양한 일에 도전할 수 있는 많은 용기를 줬다\"며 \"그동안 마음속에 담아 두었던 이야기 있는데, 새해를 맞아 여러분께 직접 전해 드리고 싶다\"고 운을 뗐다.쯔위는 지난 2012년 11월 15일 한국에 와 2015년 트와이스로 데뷔한 뒤 지금까지 이어 온 14년 여의 시간을 돌아봤다. 그는 \"지금까지 저를 보살펴 주시고 성장할 수 있도록 이끌어 주신 JYP에도 감사드린다\"며 소속사와 그룹 멤버들, 관계자·스태프, 팬덤 원스에게 고마움을 전했다.또 쯔위는 \"트와이스의 멤버로서 그룹 활동을 계속 이어나갈 것\"이라면서도 \"여러분께 저의 다양한 모습, 새로운 모습도 보여드리고 싶다는 바람이 있다. 그래서 정말 어렵지만 저에게는 아주 중요한 결정을 내리게 됐다\"며 개인 활동을 본격적으로 시작하겠다고 알렸다.그러면서 \"이 길이 꼭 쉬운 길이 아니라고 생각하고, 어쩌면 더 많은 도전과 어려움을 마주하게 될 수도 있다\"면서도 \"트와이스의 막내 쯔위로서든, 솔로로 활동하는 저로서든 앞으로도 여러분이 제 곁에 함께해 주시는 건 가장 큰 원동력\"이라고 각오를 밝혔다. 종이 한 장을 빽빽한 손글씨로 채운 손편지지만, 외신의 관심은 쯔위의 향후 거취에 쏠렸다. 미국 경제지 포브스는 쯔위가 정연, 채영, 지효에 이어 JYP 엔터테인먼트를 떠나는 네 번째 멤버라고 보도했다.대만 매체 중시신문망을 비롯한 현지 매체들은 쯔위가 JYP와 재계약 불발을 알린 것이라며 쯔위의 모친이 설립한 위하이 엔터테인먼트가 향후 쯔위를 담당하게 될 것이라 전망했다. 쯔위는 지난 2024년 첫 솔로 EP '어바웃 쯔'를 발표한 뒤 솔로 가수로 활동할 기반을 다져왔다.다만 쯔위는 자필 편지를 통해 JYP엔터테인먼트와의 계약 여부를 밝히거나, 새 소속사 및 향후 활동 일정을 밝히지 않았다. JYP 역시 별도의 공식 입장을 발표하지 않았다.한편 트와이스는 2015년 데뷔 후 2022년 멤버 전원 재계약을 맺었으나, 최근 재논의 시점을 맞아 일부 멤버들이 새 소속사를 찾아 개별 행보도 구체화하기 시작했다. 정연은 연기 활동을 병행하기 위해 바로엔터테인먼트로 이적했으며, 채영은 독립 프로젝트 릴 판타지 활동을 이어간다. 지효 또한 독자 레이블 이밋하우스 설립을 발표했다. 다만 멤버들은 트와이스 그룹활동을 이어갈 의지를 밝혔다.이주인 기자 juin27@edaily.co.kr",
+        "raw_kr_sha256": "4807a32d31afb5f6cadbc6e57e6ae9f8b2892b6481fdaa918a30e93b63a0d008",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T10:05:43+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T10:05:43+09:00",
+        "utc_epoch": 1798765543,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T01:05:43+00:00",
+        "est": "2026-12-31T20:05:43-05:00",
+        "pst": "2026-12-31T17:05:43-08:00",
+        "jst": "2027-01-01T10:05:43+09:00",
+        "wib": "2027-01-01T08:05:43+07:00"
+      },
+      "guid": "isp202701010021",
+      "raw_item_sha256": "a0f59f0cfaf13e3d2539c674f9b1557cfe8e6251851dc2b1a9ba98e16aa397c2"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202612300092",
+      "source_url_hash": "d3bc28fcefbe557e66b79443deae80f0764a1212e216f19743b83772233496f2",
+      "source_posted_at": "2027-01-01T10:00:05+09:00",
+      "source_posted_at_raw": "2027-01-01 10:00:05",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "피닉스다트, QWER과 함께 즐기는 다트…18개국서 참여형 이벤트 전개",
+      "raw_summary": "-공식 앰배서더 QWER의 이미지와 목소리를 다트 게임 콘텐츠에 접목-다트 입문자부터 기존 이용자까지 함께 즐기는 다양한 프로모션 선보여 글로벌 전자다트 브랜드 피닉스다트(PHOENIXDARTS)가 K-POP 걸밴드 QWER을 공식 브랜드 앰배서더로 발탁하고, 한국을 포함한 18개국에서 누구나 다트를 쉽고 재미있게 경험할 수 있는 다양한 프로모션을 전개하고 있다.다트 게임 화면에서 QWER을 만나고, 과녁 중앙에 다트를 맞히면 멤버들의 모습이 담긴 특별 연출을 즐길 수 있다. 피닉스다트 공식 앱에서 QWER 전용 추천인 코드 'Q…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "QWER",
+        "K-pop"
+      ],
+      "matched_strong_keywords": [
+        "QWER",
+        "K-pop"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:d3bc28fcefbe557e",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202612300092",
+        "source_url_hash": "d3bc28fcefbe557e66b79443deae80f0764a1212e216f19743b83772233496f2",
+        "raw_kr": "피닉스다트, QWER과 함께 즐기는 다트…18개국서 참여형 이벤트 전개\n\n-공식 앰배서더 QWER의 이미지와 목소리를 다트 게임 콘텐츠에 접목-다트 입문자부터 기존 이용자까지 함께 즐기는 다양한 프로모션 선보여 글로벌 전자다트 브랜드 피닉스다트(PHOENIXDARTS)가 K-POP 걸밴드 QWER을 공식 브랜드 앰배서더로 발탁하고, 한국을 포함한 18개국에서 누구나 다트를 쉽고 재미있게 경험할 수 있는 다양한 프로모션을 전개하고 있다.다트 게임 화면에서 QWER을 만나고, 과녁 중앙에 다트를 맞히면 멤버들의 모습이 담긴 특별 연출을 즐길 수 있다. 피닉스다트 공식 앱에서 QWER 전용 추천인 코드 'QWER4'를 입력해 신규 가입하면 이 같은 한정판 게임 아이템을 이용할 수 있다.앱의 다양한 기능을 익히고 실제 다트를 플레이하며 스탬프를 모으는 스탬프 퀘스트도 진행 중이다. 신규 회원과 기존 이용자 모두 참여할 수 있으며, 미션을 완료하면 QWER 멤버들의 목소리가 담긴 게임 아이템을 받을 수 있다. 국내를 비롯한 일부 아시아 국가에서는 추첨을 통해 다트 머신 회원 인증에 사용할 수 있는 한정판 포토카드도 증정한다.게임 외에도 QWER과 함께 사진을 촬영한 듯한 추억을 남길 수 있는 다트 머신 전용 포토프레임을 출시했으며, 크리스마스 시즌에는 멤버들의 특별한 모습이 담긴 아이템을 선보였다.피닉스다트는 QWER 특유의 밝고 역동적인 에너지가 누구나 즐길 수 있는 다트의 매력과 맞닿아 있다는 점에 주목해 이번 협업을 추진했다. 지난 11월 공식 앰배서더 공개 이후 게임과 이벤트를 매개로 기존 다트 이용자층은 물론 젊은 세대와 일반 대중으로 브랜드 접점을 넓히고 있다.새해에는 QWER의 개성을 담은 다트 게임 콘텐츠와 한정판 굿즈, 다양한 참여형 이벤트를 순차적으로 선보일 예정이다. 아시아·유럽·북미 등 글로벌 네트워크를 바탕으로 온·오프라인에서 K-POP과 다트가 어우러진 스포츠 엔터테인먼트 경험을 확대할 계획이다.피닉스다트 관계자는 \"QWER의 긍정적인 에너지와 피닉스다트가 지향하는 즐거움이 만나 의미 있는 시너지를 낼 것으로 기대한다\"며 \"전 세계 더 많은 이들이 일상 속에서 다트를 경험할 수 있도록 협업을 이어가겠다\"고 말했다.이벤트 세부 내용과 참여 방법은 피닉스다트 공식 홈페이지와 SNS에서 확인할 수 있다.",
+        "raw_kr_sha256": "d245b00f1e397126a9feb9ea58abad3b5344df8bde51e5e2891815439dda3ee0",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T10:00:05+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T10:00:05+09:00",
+        "utc_epoch": 1798765205,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T01:00:05+00:00",
+        "est": "2026-12-31T20:00:05-05:00",
+        "pst": "2026-12-31T17:00:05-08:00",
+        "jst": "2027-01-01T10:00:05+09:00",
+        "wib": "2027-01-01T08:00:05+07:00"
+      },
+      "guid": "isp202612300092",
+      "raw_item_sha256": "957bbfd373e4941161b220a4bb4a25eb84919b07023a89f655fb0f7e3a252833"
+    },
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
@@ -156,7 +945,7 @@
       "source_url_hash": "dc33ef43fc8bf1d1effd0e5c9bdf96e40456abb56638bd18629880bbd33d1469",
       "source_posted_at": "2027-01-01T09:40:36+09:00",
       "source_posted_at_raw": "2027-01-01 09:40:36",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'완전체' 방탄소년단, 새해 자정 '땡'치고 아미 찾았다 \"더 많은 추억 만들길\"",
       "raw_summary": "방탄소년단이 2027년 새해에도 완전체 활약을 예고했다.방탄소년단은 1일 자정 팀 공식 유튜브 채널에 새해 인사 영상을 공개했다. 일곱 멤버는 완전체로 돌아온 정규 5집 '아리랑'(ARIRANG)과 대규모 월드투어로 전 세계 아미와 함께한 지난 한 해를 돌아보고 새해 포부를 드러냈다.RM이 먼저 \"여러분, 드디어 2027년 새해가 밝았습니다!\"라고 힘찬 박수와 함께 시작을 열었다. 진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 소회를 밝혔다.지민은 \"다시 일곱 명이 함께 무대에 서고…",
       "category": "comeback",
@@ -196,7 +985,7 @@
         "raw_kr_sha256": "3a79a0f6544c4e8fe1ccb2482dd1f92ddc2f3a49a3ff532ea5636017f90da88b",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T09:40:36+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -233,7 +1022,7 @@
       "source_url_hash": "b7f71588249e87d640b90111a14a4fec31ab7fb23819859cab0962bc3db5cb43",
       "source_posted_at": "2027-01-01T09:19:09+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 09:19:09 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
       "raw_summary": "[동아닷컴 최윤나 기자] 가수 딘딘(DINDIN)이 연말 기부로 따뜻한 나눔을 실천했다.1일 소속사 슈퍼벨컴퍼니에 따르면 딘딘은 지난해 12월 31일 대한적십자사에 위기 가정 지원을 위한 기부금 3000만 원을 전달했다.딘딘은 자신의 SNS를 통해 \"부디 제가 올해 받은 사랑의 일부가 위기 가정에 지원이 돼서, 말 그대로 위기를 조금이나마 이겨낼 수 있기를 바란다\"며 \"앞으로도 감사함을 계속 느끼고 감사해 할 수 있는 삶을 살 수 있는 딘딘이 되도록 노력하겠다\"고 밝혔다.이어 \"2027년 모두 대박 나시고, 1월 15일에 발매되는…",
       "category": "comeback",
@@ -260,7 +1049,7 @@
         "raw_kr_sha256": "f1d9259481707a7854cbed2e3f12e35b2d2934a0d0b41896eb8ba14674a1ecab",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T09:19:09+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -290,6 +1079,74 @@
     },
     {
       "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw?oc=5",
+      "source_url_hash": "93449ca3ee21ce272a293e795c7059ea7c244cccd06e6a57f2ad22340b697d64",
+      "source_posted_at": "2027-01-01T09:06:17+09:00",
+      "source_posted_at_raw": "Fri, 01 Jan 2027 00:06:17 GMT",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어",
+      "raw_summary": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 뉴스파이어",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "슈퍼주니어",
+        "MV",
+        "티저"
+      ],
+      "matched_strong_keywords": [
+        "컴백",
+        "슈퍼주니어",
+        "MV"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:93449ca3ee21ce27",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw?oc=5",
+        "source_url_hash": "93449ca3ee21ce272a293e795c7059ea7c244cccd06e6a57f2ad22340b697d64",
+        "raw_kr": "'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 - 뉴스파이어\n\n'컴백 D-3' 슈퍼주니어-D&E, 더블 타이틀 'SALT & PEPPER' MV 티저 공개…경쾌한 에너지 예고 뉴스파이어",
+        "raw_kr_sha256": "0f36c4e0b6fa7e3019a84450b0d8a0728342600665c3868292ad25264ddfe6dc",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-01T09:06:17+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-01T09:06:17+09:00",
+        "utc_epoch": 1798761977,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-01T00:06:17+00:00",
+        "est": "2026-12-31T19:06:17-05:00",
+        "pst": "2026-12-31T16:06:17-08:00",
+        "jst": "2027-01-01T09:06:17+09:00",
+        "wib": "2027-01-01T07:06:17+07:00"
+      },
+      "guid": "CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw",
+      "raw_item_sha256": "e512e6ce14ca90770c7a02bf167f637e999caf5fb8b73684de89e9ce32466e2b"
+    },
+    {
+      "source_platform": "rss",
       "source_feed_type": "news_rss",
       "source_name": "일간스포츠",
       "source_lang": "ko",
@@ -297,9 +1154,9 @@
       "source_url_hash": "d8cf3e1cb049043ea741ddd72fbcd6355d10255adfc0c59352eff82ceff24493",
       "source_posted_at": "2027-01-01T09:04:58+09:00",
       "source_posted_at_raw": "2027-01-01 09:04:58",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "'농구 아이콘' 김현중, 새해 첫 날부터 경쾌한 소식 전해...3점슛 성공률 75%",
-      "raw_summary": "한국 남자농구 아이콘 김현중이 2027년 첫 날부터 활약 소식을 전했다. 립시티 리믹스 소속 이현중은 1일(한국시간) 미국 포틀랜드에서 열린 2026~27 미국프로농구(NBA) G리그 수폴스 스카이포스와 홈 경기에 출전, 12점·6리바운드·3어시스트를 기록하며 소속팀 133-127 승리에 기여했다.벤치에서 시작한 이현중은 1쿼터 종료 2분 40초를 남기도 코트에 투입됐다. 자신이 나선 뒤 첫 공격에서 3덤슛을 때려냈고, 1쿼터 종료 직전에도 다시 한 번 성공했다. 김현중의 외곽 공략은 이후에도 이어졌다. 2쿼터 2분 14초 제일런…",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
+      "raw_title": "'농구 아이콘' 이현중, 새해 첫 날부터 경쾌한 소식 전해...3점슛 성공률 75%",
+      "raw_summary": "한국 남자농구 아이콘 이현중이 2027년 첫 날부터 활약 소식을 전했다. 립시티 리믹스 소속 이현중은 1일(한국시간) 미국 포틀랜드에서 열린 2026~27 미국프로농구(NBA) G리그 수폴스 스카이포스와 홈 경기에 출전, 12점·6리바운드·3어시스트를 기록하며 소속팀 133-127 승리에 기여했다.벤치에서 시작한 이현중은 1쿼터 종료 2분 40초를 남기도 코트에 투입됐다. 자신이 나선 뒤 첫 공격에서 3덤슛을 때려냈고, 1쿼터 종료 직전에도 다시 한 번 성공했다. 이현중의 외곽 공략은 이후에도 이어졌다. 2쿼터 2분 14초 제일런…",
       "category": "kr_first",
       "topic_category": "live",
       "status": "needs_translation",
@@ -319,11 +1176,11 @@
         "source_account": null,
         "source_url": "https://isplus.com/article/view/isp202701010015",
         "source_url_hash": "d8cf3e1cb049043ea741ddd72fbcd6355d10255adfc0c59352eff82ceff24493",
-        "raw_kr": "'농구 아이콘' 김현중, 새해 첫 날부터 경쾌한 소식 전해...3점슛 성공률 75%\n\n한국 남자농구 아이콘 김현중이 2027년 첫 날부터 활약 소식을 전했다. 립시티 리믹스 소속 이현중은 1일(한국시간) 미국 포틀랜드에서 열린 2026~27 미국프로농구(NBA) G리그 수폴스 스카이포스와 홈 경기에 출전, 12점·6리바운드·3어시스트를 기록하며 소속팀 133-127 승리에 기여했다.벤치에서 시작한 이현중은 1쿼터 종료 2분 40초를 남기도 코트에 투입됐다. 자신이 나선 뒤 첫 공격에서 3덤슛을 때려냈고, 1쿼터 종료 직전에도 다시 한 번 성공했다. 김현중의 외곽 공략은 이후에도 이어졌다. 2쿼터 2분 14초 제일런 마틴으로부터 받은 기회에서 3점슛을 성공했다. 2쿼터 중반에도 다시 추가 득점에 성공했다. 김현중은 3점슛 5개를 시도해 4개를 성공시키며 변함 없이 '머신 모드'를 보여줬다. 레귤러 시즌(쇼케이스 이후 일정) 4경기에서 경기당 11.8점 6.3리바운드 2.0어시스트를 기록했다. 3점슛 성공률은 50%다. 한편 립시티 모구단 포틀랜드 트레일블레이저스 소속 중국 국가대표 센터 양한센은 이 경기에 나서 11점 8리바운드를 기록했다.안희수 기자 anheesoo@edaily.co.kr",
-        "raw_kr_sha256": "dcb75e8e6ff1da9c39c95f2011e8a72203809a34682da6792a6119c38f0bc7a1",
+        "raw_kr": "'농구 아이콘' 이현중, 새해 첫 날부터 경쾌한 소식 전해...3점슛 성공률 75%\n\n한국 남자농구 아이콘 이현중이 2027년 첫 날부터 활약 소식을 전했다. 립시티 리믹스 소속 이현중은 1일(한국시간) 미국 포틀랜드에서 열린 2026~27 미국프로농구(NBA) G리그 수폴스 스카이포스와 홈 경기에 출전, 12점·6리바운드·3어시스트를 기록하며 소속팀 133-127 승리에 기여했다.벤치에서 시작한 이현중은 1쿼터 종료 2분 40초를 남기도 코트에 투입됐다. 자신이 나선 뒤 첫 공격에서 3덤슛을 때려냈고, 1쿼터 종료 직전에도 다시 한 번 성공했다. 이현중의 외곽 공략은 이후에도 이어졌다. 2쿼터 2분 14초 제일런 마틴으로부터 받은 기회에서 3점슛을 성공했다. 2쿼터 중반에도 다시 추가 득점에 성공했다. 이현중은 3점슛 5개를 시도해 4개를 성공시키며 변함 없이 '머신 모드'를 보여줬다. 레귤러 시즌(쇼케이스 이후 일정) 4경기에서 경기당 11.8점 6.3리바운드 2.0어시스트를 기록했다. 3점슛 성공률은 50%다. 한편 립시티 모구단 포틀랜드 트레일블레이저스 소속 중국 국가대표 센터 양한센은 이 경기에 나서 11점 8리바운드를 기록했다.안희수 기자 anheesoo@edaily.co.kr",
+        "raw_kr_sha256": "aa39aeef30efbd673410da50aaec9dcf5e6f9ab356492e4e768623d9b920434e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T09:04:58+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -349,7 +1206,7 @@
         "wib": "2027-01-01T07:04:58+07:00"
       },
       "guid": "isp202701010015",
-      "raw_item_sha256": "c3168000b163127196d1e78731dbdcdd7ba0aedc7418d9c2547d08d10fa31ef1"
+      "raw_item_sha256": "1cc932e132aa6320da47f4c7d8da8bc88a9a4a5f5df971454edc357c72d378e3"
     },
     {
       "source_platform": "rss",
@@ -360,7 +1217,7 @@
       "source_url_hash": "dda22292d28360f95a8b7c480a01c031c7fe47a9914a39317e30d60481adf906",
       "source_posted_at": "2027-01-01T08:48:20+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 08:48:20 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "딘딘, 15살 어린 야구선수에 자존심 긁혔다…\"형 랩 한다면서요?\" (1박2일)",
       "raw_summary": "[스포츠동아 이정연 기자] 15년 차 래퍼 딘딘이 자신보다 15살 어린 프로야구 선수 박재현에게 제대로 허를 찔린다.3일 방송되는 KBS2 '1박 2일 시즌4'에서는 현역 프로야구 선수 8명과 함께하는 '1박 야구단 윈터 캠프' 두 번째 이야기가 펼쳐진다.이날 사자성어 퀴즈를 앞두고 박재현은 언어유희를 섞은 농담을 던진다. 딘딘이 이를 받아주지 않자 박재현은 \"일부러 라임 맞춘 거예요. 형 라임을 알아요? 랩 한다면서요\"라고 반격한다.2006년생인 박재현의 당돌한 발언에 당황한 딘딘은 \"공식 힙합 라임은 아냐\"라며 응수하지만, 이…",
       "category": "comeback",
@@ -386,7 +1243,7 @@
         "raw_kr_sha256": "7ffb8f2e565810efb68172def18ac3bf370cb531871e1698edb7f2316c4137a1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T08:48:20+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -423,7 +1280,7 @@
       "source_url_hash": "4b168d25fcffd216ddc362099ccf731b334c8dc82a91c26b98efe56ed39a8895",
       "source_posted_at": "2027-01-01T08:44:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 08:44:00 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "올해 새 출발 앞둔 뉴진스, SNS로 새해 인사",
       "raw_summary": "올해 새출발을 앞둔 '뉴진스' 멤버들이 SNS를 통해 새해 인사를 전했습니다.먼저 '민지' 씨는 새해에도 늘 그랬던…",
       "category": "kr_first",
@@ -449,7 +1306,7 @@
         "raw_kr_sha256": "a789d0b797207672a8773a8211149e96ae700ffc753027f88a3c46e29dbe95f4",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T08:44:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -486,7 +1343,7 @@
       "source_url_hash": "e55e5301d4fc743e48806140cb6d8efda261db5b6236ced25b256bc714f7de81",
       "source_posted_at": "2027-01-01T07:55:33+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 22:55:33 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 - 톱스타뉴스",
       "raw_summary": "'2026 MBC 가요대제전' 샤라웃, 세대 잇는 K-POP 축제 톱스타뉴스",
       "category": "kr_first",
@@ -512,7 +1369,7 @@
         "raw_kr_sha256": "92b3dfd10096fa7e2e00653497d154b2067d91a80a3a6adacb90416e604d2f7d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T07:55:33+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -549,7 +1406,7 @@
       "source_url_hash": "5f20fba8e140552e6388d35522b667d43ae2d705998f40b0825a3cd0b436bef9",
       "source_posted_at": "2027-01-01T07:11:28+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 07:11:28 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "방탄소년단, 완전체로 맞은 새해…\"함께하고 싶은 순간 많아\"",
       "raw_summary": "[스포츠동아 이정연 기자] 지난해 완전체 컴백으로 글로벌 음악시장을 휩쓴 그룹 방탄소년단(BTS)이 새해에도 월드투어를 이어간다.방탄소년단은 1일 0시 공식 유튜브 채널을 통해 새해 인사 영상을 공개했다. 일곱 멤버는 정규 5집 '아리랑'(ARIRANG)과 월드투어로 전 세계 팬들을 만났던 지난해를 돌아봤다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 말했다. 지민은 \"다시 일곱 명이 함께 무대에 서고 여러분과 소중한 순간들을 나눌 수 있어서 정말 행복했다\"고 밝혔다.정국은 \"202…",
       "category": "comeback",
@@ -589,7 +1446,7 @@
         "raw_kr_sha256": "1b54f6675d757bdf80f44008b6d4ce88ae6ed81a85f28a9351ba413769986ddd",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T07:11:28+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -626,7 +1483,7 @@
       "source_url_hash": "dce378fd88a2a6ea08f6b392d04dde8eb19559deedce903ac2e9748006ed5930",
       "source_posted_at": "2027-01-01T06:25:01+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 06:25:01 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "산울림 50주년·소녀시대 20주년…특별한 해 맞는 스타들",
       "raw_summary": "(서울=연합뉴스) 이태수 기자 = '붉은 양의 해'인 2027년 정미년(丁未年) 첫 해가 밝은 가운데 새해가 뜻깊은 의미로 다가오는 스타들이 있...",
       "category": "kr_first",
@@ -652,7 +1509,7 @@
         "raw_kr_sha256": "734e9f10673211f183330c48673c4b993cb6befebcd85c4e569591972d9cb8c3",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T06:25:01+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -689,7 +1546,7 @@
       "source_url_hash": "e5d2adf30836e0d17e703ef122ba44b2b1d1393deca2a373f9279d6dc914a9b5",
       "source_posted_at": "2027-01-01T06:00:10+09:00",
       "source_posted_at_raw": "2027-01-01 06:00:10",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'그알'에 나온 마크툽 사진, 얼굴을 가려도 명예훼손일까 [노종언 엔터법정]",
       "raw_summary": "모자이크는 방송이 사람을 보호하는 가장 익숙한 방법이다. 얼굴을 가렸으니 누구인지 모를 것이고, 누구인지 모르니 다칠 사람도 없으리라 믿는다. 그러나 모자이크는 얼굴을 가릴 뿐, 그 얼굴이 놓인 맥락까지 가려 주지는 않는다.최근 SBS '그것이 알고 싶다'에 나온 사진 한 장도 이를 보여준다. 지난달 26일 방영분에서 부산 영도 동거녀 학대치사 사건을 다루며 재판 중인 남성의 어린 시절을 소개했다. 아이의 증명사진과 성인 남성의 사진을 나란히 놓고 두 얼굴을 흐리게 처리했다. 그런데 일부 시청자가 아이 사진을 알아봤다. 사건과 무…",
       "category": "comeback",
@@ -719,7 +1576,7 @@
         "raw_kr_sha256": "09a031235a7efe0dfa8f13bf17a989a8a490e4980c28fceb1dad2360efa03574",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T06:00:10+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -756,7 +1613,7 @@
       "source_url_hash": "6222ad4a7cb9e4cb5e32ab57c312aa279b121d9db89dfa9212844aee3ae4c9e9",
       "source_posted_at": "2027-01-01T06:00:09+09:00",
       "source_posted_at_raw": "2027-01-01 06:00:09",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'흑백' 굳히는 넷플·'무속' 재미 본 디플…연애·서바이벌 말고도 많네 [2027 신년라인업-OTT 예능]",
       "raw_summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주> 연애 프로그램·서바이벌만 예상하면 섭섭하다. '글로벌 OTT 쌍강' 넷플릭스와 디즈니플러스는 물론, 티빙, 웨이브, 쿠팡플레이 등 한국 토종 OTT까지. 새해에는 오리지널 예능 라인업에 힘을 줬다. 시즌제를 통한 브랜딩 효과는 물론, 동시에 신선한 소재의 발굴로 차별화까지 잡…",
       "category": "kr_first",
@@ -782,7 +1639,7 @@
         "raw_kr_sha256": "5791c1beb49db7816249a1d262fa6b0d2711c07c3fb49c4cce07cac795338a23",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T06:00:09+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -819,7 +1676,7 @@
       "source_url_hash": "0f25b0048fb6a5194c7350a3ca574c66853c1cac46ee015a37a0fccc53414267",
       "source_posted_at": "2027-01-01T04:11:56+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 19:11:56 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "방탄소년단 뷔, TC 캔들러 '세계에서 가장 잘생긴 얼굴' 6위 - 아세안익스프레스",
       "raw_summary": "방탄소년단 뷔, TC 캔들러 '세계에서 가장 잘생긴 얼굴' 6위 아세안익스프레스",
       "category": "kr_first",
@@ -845,7 +1702,7 @@
         "raw_kr_sha256": "546460c86c42eaba25531fcaf5d2ec0d9a3b725aabb36e93ff1644c7e684f86e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T04:11:56+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -882,7 +1739,7 @@
       "source_url_hash": "2e0c6648502804a44d092a3edc562a87d4516c8c5ded774bfafc13a50ab261c5",
       "source_posted_at": "2027-01-01T04:07:32+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 19:07:32 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "Girls' Generation's Taeyeon Draws Attention With Her Blunt Answer To A Fan's Question",
       "raw_summary": "Girls' Generation (also known as SNSD) member Taeyeon offers a blunt answer when asked a question about her concert. Recently, Taeyeon communicated with fans through a live broadcast on the…",
       "category": "kr_first",
@@ -937,7 +1794,7 @@
       "source_url_hash": "a2ede0516132fecf435610608a19aa0a08ce0857c49a2d6e70bfb07dcb6f2ef8",
       "source_posted_at": "2027-01-01T02:49:53+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 17:49:53 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "Girl Group Idol Shows Off Her Gorgeous Baby Bump",
       "raw_summary": "A K-Pop girl group idol shared photos of her baby bump taken during a prenatal trip to Bali about two months before giving birth. On December 30th, several photos were…",
       "category": "kr_first",
@@ -989,7 +1846,7 @@
       "source_url_hash": "18578128ef01ac99ad3c3f3c826fefe2e26ef1e52ef52500f9c9dbd599ae2c23",
       "source_posted_at": "2027-01-01T02:11:21+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 17:11:21 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "4 RIIZE Members Launch Personal Instagram Accounts",
       "raw_summary": "Four RIIZE members have opened their own Instagram accounts! On January 1, RIIZE confirmed the Instagram accounts of Shotaro, Sungchan, Wonbin, and Anton by following them with the group's official account. Sungchan shared a group photo for his first post: Follow the members below! The post 4 RIIZE…",
       "category": "kr_first",
@@ -1038,7 +1895,7 @@
       "source_url_hash": "9e6884373c3964f9942de4d9bacaaa45967d348f794d3a6ebc29885ddc194aba",
       "source_posted_at": "2027-01-01T00:00:31+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 15:00:31 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "[PROJECT ROUND] Nothing but K-POP | Official Channel Teaser - Howl.Link",
       "raw_summary": "[PROJECT ROUND] Nothing but K-POP | Official Channel Teaser Howl.Link",
       "category": "comeback",
@@ -1065,7 +1922,7 @@
         "raw_kr_sha256": "1ae3f8fb4fe5741d9afe073cb867f6cea6f9f8aebfc42273cbd4e4bd22b3d80d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T00:00:31+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1102,7 +1959,7 @@
       "source_url_hash": "c75ee3abadcfffb49abff7804a8739920204ac9e7a7bf2643e8dde0ec3d36a78",
       "source_posted_at": "2026-12-31T23:59:21+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 14:59:21 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "Beloved Girl Group Finally Announces Comeback After 14-Month Hiatus",
       "raw_summary": "The members have been through a lot since their debut.",
       "category": "comeback",
@@ -1154,7 +2011,7 @@
       "source_url_hash": "93162e1fa256b8d7460360dc74bf50ff6c6e92bd8e072bfed93fefbb55dbeaae",
       "source_posted_at": "2026-12-31T22:19:11+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 13:19:11 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "Artists Pose For Photo Wall At 2026 MBC Music Festival",
       "raw_summary": "Get ready to close out the year with this year's MBC Music Festival! On December 31, various artists posed for the photo wall ahead of their performances at the 2026 MBC Music Festival. Check out the photos below! A2O SOUL A2O LITE TUIDE IDID LNGSHOT LNGSHOT and IShowSpeed tripleS ALPHA DRIVE ONE A…",
       "category": "kr_first",
@@ -1208,7 +2065,7 @@
       "source_url_hash": "ddc3a7d3324d738fc19c6be3fcfc7a4d3bea27c5cac0858ed0d6000f3cf030b5",
       "source_posted_at": "2026-12-31T21:54:11+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 12:54:11 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "K-POP 넘보는 해외 한국 게임 인지율...무려 71.9% - 게임와이",
       "raw_summary": "K-POP 넘보는 해외 한국 게임 인지율...무려 71.9% 게임와이",
       "category": "kr_first",
@@ -1234,7 +2091,7 @@
         "raw_kr_sha256": "c66268c161488ce67a37c5e03ac96c65423f946bba7b2c61317c77b1a13add8c",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T21:54:11+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1265,64 +2122,13 @@
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
-      "source_name": "Koreaboo",
-      "source_lang": "en",
-      "source_url": "https://www.koreaboo.com/news/kpop-dead-hybe-set-take-6-major-brands-in-massive-acquisition/",
-      "source_url_hash": "beff2c1949c38a88331d1520a8c483e390e0271cb056d1ef0efcc8785e62808a",
-      "source_posted_at": "2026-12-31T20:57:58+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 11:57:58 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "\"K-Pop Is Dead\": HYBE Set To Take Over 6+ Major Brands In Massive Acquisition",
-      "raw_summary": "Here are all the big names included.",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "K-pop",
-        "HYBE"
-      ],
-      "matched_strong_keywords": [
-        "K-pop",
-        "HYBE"
-      ],
-      "gate_bundle_eligible": false,
-      "gate_source_item": null,
-      "times_converted": {
-        "kst": "2026-12-31T20:57:58+09:00",
-        "utc_epoch": 1798718278,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T11:57:58+00:00",
-        "est": "2026-12-31T06:57:58-05:00",
-        "pst": "2026-12-31T03:57:58-08:00",
-        "jst": "2026-12-31T20:57:58+09:00",
-        "wib": "2026-12-31T18:57:58+07:00"
-      },
-      "guid": "https://www.koreaboo.com/?p=2003741",
-      "raw_item_sha256": "48de86e68f5a7849a66882e41131367425405356ba4af150a13cbab19479218f"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
       "source_name": "일간스포츠",
       "source_lang": "ko",
       "source_url": "https://isplus.com/article/view/isp202612310286",
       "source_url_hash": "c7e50db2987b01d587a9251284ad1bb12748236fcdf8994b9728b6e8c7864aba",
       "source_posted_at": "2026-12-31T20:57:33+09:00",
       "source_posted_at_raw": "2026-12-31 20:57:33",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "장혁, '고구려'와 베스트 커플상…이현욱에 \"현욱아 견뎌, 나도 견디고 있다\" [KBS 연기대상]",
       "raw_summary": "배우 장혁이 고구려와 베스트 커플상을 받는 진풍경을 연출했다.31일 오후 서울 영등포구 여의도 KBS홀에서 '2026 KBS 연기대상'이 열렸다. 진행은 방송인 장성규와 배우 최수영, 문상민이 맡았다.대하드라마 '문무'에서 연개소문 역을 맡은 장혁은 이날 베스트 커플상 수상자로 호명되자 고구려 군사 복장을 한 배우들과 함께 무대에 올랐다.장성규가 수상을 예상했느냐고 묻자 장혁은 태연한 표정으로 \"예상했다. 고구려랑 받으려고 왔다\"며 \"고구려와 함께 받았기 때문에 너무 좋다\"고 답해 웃음을 자아냈다.극중 명대사를 보여달라는 요청에도…",
       "category": "kr_first",
@@ -1349,7 +2155,7 @@
         "raw_kr_sha256": "5ddb2a3d35014ff6a2a9c9c6c40d53301e3a53cb4195516d337fb11798383afd",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T20:57:33+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1386,7 +2192,7 @@
       "source_url_hash": "3f7b003c716c3b65e2aac0b51c33aceb59042c061c484936016df981be9e7d49",
       "source_posted_at": "2026-12-31T20:48:58+09:00",
       "source_posted_at_raw": "2026-12-31 20:48:58",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "서강준·안은진, 베스트 커플상…'체포하겠어' 댄스에 시상식도 들썩 [KBS 연기대상]",
       "raw_summary": "배우 서강준과 안은진이 '2026 KBS 연기대상' 베스트 커플상을 받으며 드라마 밖에서도 호흡을 뽐냈다.31일 오후 서울 영등포구 여의도 KBS홀에서 '2026 KBS 연기대상'이 열렸다. 진행은 방송인 장성규와 배우 최수영, 문상민이 맡았다.이날 '너 말고 다른 연애'로 수상한 서강준과 안은진은 다정한 커플 포즈로 객석의 환호를 이끌어냈다.특히 안은진은 최근 '제4회 핑계고 시상식'에서 이상이, 심은경과 함께 선보여 화제를 모은 그룹 아일릿의 '체포하겠어' 댄스를 요청받았다. 안은진은 망설임 없이 직접 노래를 부르며 안무를 선…",
       "category": "kr_first",
@@ -1414,7 +2220,7 @@
         "raw_kr_sha256": "d1ce91b78a4377cf245f4d191e32a2e51a3c717de9d9d3ba2a6bbb2d8ffc9240",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T20:48:58+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1451,7 +2257,7 @@
       "source_url_hash": "fd63681477b74d41362afcb224b5bb303fbaeaa74ed47863785ebcf6f8eb7434",
       "source_posted_at": "2026-12-31T20:12:00+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 11:12:00 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'Within the Frame' explores K-pop in Hollywood···An interview with 'K-Pop Superstar' actors Gia Kim·Tony Revolori - 스포츠경향",
       "raw_summary": "'Within the Frame' explores K-pop in Hollywood···An interview with 'K-Pop Superstar' actors Gia Kim·Tony Revolori 스포츠경향",
       "category": "kr_first",
@@ -1477,7 +2283,7 @@
         "raw_kr_sha256": "6ebf21a94f36ef335876f92d764e8c663f2513e5352c1d81fbd198f3be61985d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T20:12:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1514,7 +2320,7 @@
       "source_url_hash": "966360107a60c5cc7cf66df9abcc44485915269e7d6410050b02bde5868345a7",
       "source_posted_at": "2026-12-31T19:32:16+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 10:32:16 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "[영웅시대] 지드래곤 소속사, 휴머노이드 걸그룹 '오로라 소울' 1월 CES 데뷔…\"얼굴은 가상 아이돌, 몸은 아직 안갯속\" - 뉴스스페이스",
       "raw_summary": "[영웅시대] 지드래곤 소속사, 휴머노이드 걸그룹 '오로라 소울' 1월 CES 데뷔…\"얼굴은 가상 아이돌, 몸은 아직 안갯속\" 뉴스스페이스",
       "category": "kr_first",
@@ -1543,7 +2349,7 @@
         "raw_kr_sha256": "ff7e338a2090acffdde7c95a5ce0f5cb3c0dce14c9aade1dcfe12ac2d4a43b8e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T19:32:16+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1580,7 +2386,7 @@
       "source_url_hash": "7e5f4f1130603d07aa277255cf454818f5fbc5bb37fc613134643da3e49c39c6",
       "source_posted_at": "2026-12-31T19:26:53+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 10:26:53 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "[K팝] 아이유, 새해 첫 주 컴백…방콕에서 월드투어 시작 - 굿모닝베트남미디어",
       "raw_summary": "[K팝] 아이유, 새해 첫 주 컴백…방콕에서 월드투어 시작 굿모닝베트남미디어",
       "category": "comeback",
@@ -1611,7 +2417,7 @@
         "raw_kr_sha256": "48c8c7c906dc8fe405ccc2439a53cc6f50a630191159dbdffe62bf6492bcafa1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T19:26:53+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1648,7 +2454,7 @@
       "source_url_hash": "d4415b52c1e4b53e5a9757410b9491c0ca31bf5e4c8a494c54851d69c5c930a5",
       "source_posted_at": "2026-12-31T19:14:19+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 10:14:19 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'뉴진스로 컴백' 해린·혜인만 '버니즈' 외쳤다…우연의 일치? [엑's 이슈] - 엑스포츠뉴스",
       "raw_summary": "'뉴진스로 컴백' 해린·혜인만 '버니즈' 외쳤다…우연의 일치? [엑's 이슈] 엑스포츠뉴스",
       "category": "comeback",
@@ -1676,7 +2482,7 @@
         "raw_kr_sha256": "10ac8e2575819f1c9cbc8da58934622097c98846177e639343d475543e574439",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T19:14:19+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1713,7 +2519,7 @@
       "source_url_hash": "97d323f8a92d179bcd354cb027eaa7551fc2eac0ae48ab564dd89f20a2958325",
       "source_posted_at": "2026-12-31T18:07:14+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 09:07:14 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "| 🏆아.통.대🏅 | EP.7| 오늘은 내가 이겼닭! 아이돌 닭싸움 대격돌! > K-POP 아이돌 통일대회(아통대) > 예능 > 통일부 영상 - 통일부",
       "raw_summary": "| 🏆아.통.대🏅 | EP.7| 오늘은 내가 이겼닭! 아이돌 닭싸움 대격돌! > K-POP 아이돌 통일대회(아통대) > 예능 > 통일부 영상 통일부",
       "category": "kr_first",
@@ -1739,7 +2545,7 @@
         "raw_kr_sha256": "d43a1970f701edbb7db82df14f58b60b751d030c68a260d66f95e11b45a9b7ee",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T18:07:14+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1776,7 +2582,7 @@
       "source_url_hash": "2f0518e7ae7761e12ed991213421e2131e9d4a4796114dde1c85828f477916ce",
       "source_posted_at": "2026-12-31T18:00:00+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 18:00:00 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "'실조찬' 수지 \"'국민 첫사랑' 노리는 후배들? 위기감 없어\" [DA인터뷰③]",
       "raw_summary": "[동아닷컴 김승현 기자] 배우 수지가 '국민 첫사랑'이라는 수식어에 대한 솔직한 생각부터 앞으로의 연기 목표, 가수 제니와의 친분까지 다양한 이야기를 전했다.수지는 28일 오전 서울 종로구 삼청동의 한 카페에서 동아닷컴과 만나 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'(이하 '실조찬')에 관한 이야기를 나눴다.'실조찬'은 헤어짐의 상처를 안고 모인 특별한 모임에서 사강(수지 분)과 지훈(이진욱 분)이 우연히 뒤바뀐 이별의 흔적을 찾아 나서며 진짜 이별과 마주하는 이야기다.수지는 영화 '실조찬'과 디즈니+ '현혹'을 통해 연…",
       "category": "kr_first",
@@ -1802,7 +2608,7 @@
         "raw_kr_sha256": "baf0872e5734bbf77642ae81a387f4f1e92d2543489924f7a7557abcaf135bd7",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T18:00:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1832,69 +2638,6 @@
     },
     {
       "source_platform": "rss",
-      "source_feed_type": "google_news",
-      "source_name": "Google News (K-pop 검색)",
-      "source_lang": "ko",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXNFYVJVbkg4eWNtQk54UnFlT3NHYVByeXZPSDJmaUNDTktqcmxmRVd1MF9vLVBtM3A0MENrdDN4b3pBSjFEazVELU5VNU5Fdm8zYnJVMUlEaXA5enV1S19TNS03VHl2UmluaThHdTVJSHZXS0duUXZQNjl3TlFuNmVMVEQyaWllR3dWV3ZSbw?oc=5",
-      "source_url_hash": "a003dbe844a8fd6eb4afec3f57658818620140d81ea5693bffa1c87758f29520",
-      "source_posted_at": "2026-12-31T17:46:00+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 08:46:00 GMT",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진 - 조선일보",
-      "raw_summary": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진 조선일보",
-      "category": "comeback",
-      "topic_category": "comeback",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "컴백"
-      ],
-      "matched_strong_keywords": [
-        "컴백"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:a003dbe844a8fd6e",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXNFYVJVbkg4eWNtQk54UnFlT3NHYVByeXZPSDJmaUNDTktqcmxmRVd1MF9vLVBtM3A0MENrdDN4b3pBSjFEazVELU5VNU5Fdm8zYnJVMUlEaXA5enV1S19TNS03VHl2UmluaThHdTVJSHZXS0duUXZQNjl3TlFuNmVMVEQyaWllR3dWV3ZSbw?oc=5",
-        "source_url_hash": "a003dbe844a8fd6eb4afec3f57658818620140d81ea5693bffa1c87758f29520",
-        "raw_kr": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진 - 조선일보\n\n성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진 조선일보",
-        "raw_kr_sha256": "1ecc976e37012fbe6080e0900401bec77950cd5dd48b39047c5605308e8a9563",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2026-12-31T17:46:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
-        "category": "comeback",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2026-12-31T17:46:00+09:00",
-        "utc_epoch": 1798706760,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T08:46:00+00:00",
-        "est": "2026-12-31T03:46:00-05:00",
-        "pst": "2026-12-31T00:46:00-08:00",
-        "jst": "2026-12-31T17:46:00+09:00",
-        "wib": "2026-12-31T15:46:00+07:00"
-      },
-      "guid": "CBMijwFBVV95cUxOUXNFYVJVbkg4eWNtQk54UnFlT3NHYVByeXZPSDJmaUNDTktqcmxmRVd1MF9vLVBtM3A0MENrdDN4b3pBSjFEazVELU5VNU5Fdm8zYnJVMUlEaXA5enV1S19TNS03VHl2UmluaThHdTVJSHZXS0duUXZQNjl3TlFuNmVMVEQyaWllR3dWV3ZSbw",
-      "raw_item_sha256": "d2b5b18e981935b6cb56ffeaf165c955e7af759db5ec05bf53845e78e88fd91b"
-    },
-    {
-      "source_platform": "rss",
       "source_feed_type": "news_rss",
       "source_name": "연합뉴스 연예",
       "source_lang": "ko",
@@ -1902,7 +2645,7 @@
       "source_url_hash": "0d1f6133352324727a5c9ce160dd3ee17f8bae1cf7424dfbc634ee3af99987d8",
       "source_posted_at": "2026-12-31T15:58:34+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 15:58:34 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
       "raw_summary": "(서울=연합뉴스) 이태수 기자 = ▲ NCT 재현, 솔로로 KSPO돔 입성 = 그룹 NCT의 재현이 내년 3월 13∼14일 서울 올림픽공원 KS...",
       "category": "kr_first",
@@ -1929,7 +2672,7 @@
         "raw_kr_sha256": "135eba220e27e86d4681c1e3d812cde57e8a1d64412f033653e85a27778a4eb3",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T15:58:34+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1966,7 +2709,7 @@
       "source_url_hash": "1b7cfb699c734b82ff4ee90a85b7676dbb60d762c0ef4617cb5262895700b945",
       "source_posted_at": "2026-12-31T15:37:37+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 15:37:37 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "CJ 이미경·하이브 이재상, 2년 연속 '영향력 있는 경영진' 선정(종합)",
       "raw_summary": "(서울=연합뉴스) 장진리 김선우 기자 = 이미경 CJ그룹 부회장과 하이브 이재상 대표가 전 세계 엔터테인먼트 산업에서 가장 영향력 있는 경영진에...",
       "category": "kr_first",
@@ -1992,7 +2735,7 @@
         "raw_kr_sha256": "f78dd615fb66c9515a0bae9f3763a77b7df01121f4b2f69ff62196734100bb68",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T15:37:37+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2029,7 +2772,7 @@
       "source_url_hash": "c9ab6e383589b0b0ad671f9cbd7571820811a1238230940fde7d3e648c38d253",
       "source_posted_at": "2026-12-31T15:16:54+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 06:16:54 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "N.Flying's Kim Jae Hyun To Sit Out Billboard Korea NIGHT : COUNTDOWN Due To Health",
       "raw_summary": "N.Flying's Kim Jae Hyun will be sitting out tonight's Billboard Korea NIGHT : COUNTDOWN due to health reasons. On December 31, FNC Entertainment announced that Kim Jae Hyun would be unable to participate in the event due to feeling unwell. The performance will proceed with the remaining four member…",
       "category": "kr_first",
@@ -2080,7 +2823,7 @@
       "source_url_hash": "4c5c3e4f9681ebf87c39c1f1a3e1df1a05a7c6de6083805614817460ad9d6b8c",
       "source_posted_at": "2026-12-31T15:04:00+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 15:04:00 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
       "raw_summary": "가수 겸 배우 아이유가 연말을 맞아 3억 원을 기부하며 따뜻한 나눔으로 2026년을 마무리했다.소속사 EDAM엔터테인먼트는 31일 \"아이유가 연말을 맞아 '아이유애나' 이름으로 6곳에 각각 5천만 원씩 총 3억 원을 기부했다\"고 밝혔다.이번 기부금은 사단법인 사랑의달팽이, 사단법인 어르신의 안부를 묻는 우유배달, 사단법인 열린복지, 한국백혈병어린이재단, 사단법인 한국희귀·난치성질환연합회, 행복나눔재단 곧장기부에 전달됐다.기부금은 청각장애인의 인공달팽이관 수술 및 보청기 지원, 홀로 생활하는 어르신들의 고독사 예방을 위한 안부 우유…",
       "category": "kr_first",
@@ -2106,7 +2849,7 @@
         "raw_kr_sha256": "2cd40daa729a4a73b61e28b5c8f339fa5502f14e3992409151521945f58eb16e",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T15:04:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2143,7 +2886,7 @@
       "source_url_hash": "7ae7a72490f80ac9985fc6aef231005baee1abc35862a390fd0a8542cb091943",
       "source_posted_at": "2026-12-31T15:03:00+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 15:03:00 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
       "raw_summary": "그룹 에스파가 올해 음악과 공연, 글로벌 활동을 아우르며 2026년을 채웠다.지난 5월 29일 발표한 정규 2집 'LEMONADE'로는 통산 8번째 밀리언셀러를 달성했다.",
       "category": "comeback",
@@ -2173,7 +2916,7 @@
         "raw_kr_sha256": "b32142ea2e25f39d135f17b367dec15a38e265466e83312bff44c275ae8a9b49",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T15:03:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2210,7 +2953,7 @@
       "source_url_hash": "9878233a2a776bfb03c16e3b7d2059f1c5866e1fb63acfd81166b24fa94d0a86",
       "source_posted_at": "2026-12-31T14:57:05+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 05:57:05 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "NCT's Jaehyun Announces First Solo Concert Tour In Asia + New Album Release Date",
       "raw_summary": "NCT's Jaehyun has announced the dates and cities for his first solo concert tour in Asia! On December 31, SM Entertainment unveiled the schedule for Jaehyun's solo concert tour \"NO.001 : STEREO.\" Under the theme \"BEYOND THE FRAME,\" the concert will showcase Jaehyun's diverse charms and unique sensi…",
       "category": "comeback",
@@ -2266,7 +3009,7 @@
       "source_url_hash": "838db7b14c299507d5cdb34a47b9322894dc897edf17a849a3af9d449e5cdec1",
       "source_posted_at": "2026-12-31T14:28:06+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 14:28:06 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "아이유, 사랑의달팽이 등 6곳에 3억원 기부…올해 누적 9억원",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = 가수 겸 배우 아이유가 연말을 맞아 3억원을 기부했다고 소속사 이담엔터테인먼트가 31일 밝혔다.",
       "category": "kr_first",
@@ -2292,7 +3035,7 @@
         "raw_kr_sha256": "19ef58df6ca240cf274f49a48a0f659f94a2cb0e6df08e4274f6486b5b21a032",
         "raw_lang": "ko-KR",
         "source_posted_at": "2026-12-31T14:28:06+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
+        "ingested_at": "2027-01-01T12:18:18+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2329,7 +3072,7 @@
       "source_url_hash": "0e076f9c72af3e71546961ff175ee0f3b8318566ea8432beb1f4ae19b5b14d07",
       "source_posted_at": "2026-12-31T14:12:28+09:00",
       "source_posted_at_raw": "Thu, 31 Dec 2026 05:12:28 +0000",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
+      "fetched_at": "2027-01-01T12:18:18+09:00",
       "raw_title": "IU Makes Generous Year-End Donations To 6 Organizations",
       "raw_summary": "IU has made another generous donation to wrap up 2026! On December 31, her agency EDAM Entertainment announced, \"To mark the end of the year, IU donated a total of 300 million won (approximately $225,000) under the name 'IUENA' [a combination of IU and her fan club UAENA], with 50 million won (appr…",
       "category": "kr_first",
@@ -2368,273 +3111,6 @@
       },
       "guid": "https://www.soompi.com/article/1901758wpp/?p=1901758",
       "raw_item_sha256": "f82a3a1afd62b9336bee28de9fd1126d694d9c6fcfc93581365b91d199fb2b08"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "동아일보 연예",
-      "source_lang": "ko",
-      "source_url": "https://sports.donga.com/ent/article/all/20261231/135285174/1",
-      "source_url_hash": "2388a1adc595e9ecd7360c9188291a7ee5a944d90be2a81c2eada561f6c9cceb",
-      "source_posted_at": "2026-12-31T12:08:03+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 12:08:03 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "가수와 저작권은 있고 없고…2026년 K팝이 건넌 'AI 분수령'",
-      "raw_summary": "[스포츠동아 장은지 기자] 2026년은 인공지능(AI)을 활용한 음원이 음악 산업의 근간을 흔들며 시장 전반의 '뉴노멀'을 재편한 분수령과도 같은 해였다. 기술이 창작의 보조 도구를 넘어 기존 시장의 질서를 뒤바꾸는 주체로 올라선 가운데, 2027년은 창작자의 권리를 지키며 AI와의 공존 해법을 정립하는 원년이 될 것이란 진단이 나온다.글로벌 음원 플랫폼 디저에 따르면 올해 하반기 들어 AI를 활용한 노래는 일일 신규 등록 음원 전체 양의 절반 이상(하루 약 9만 곡)을 차지할 만큼 그 수가 폭증한 것으로 드러났다. 일상에서 AI…",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "음원"
-      ],
-      "matched_strong_keywords": [
-        "음원"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:2388a1adc595e9ec",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://sports.donga.com/ent/article/all/20261231/135285174/1",
-        "source_url_hash": "2388a1adc595e9ecd7360c9188291a7ee5a944d90be2a81c2eada561f6c9cceb",
-        "raw_kr": "가수와 저작권은 있고 없고…2026년 K팝이 건넌 'AI 분수령'\n\n[스포츠동아 장은지 기자] 2026년은 인공지능(AI)을 활용한 음원이 음악 산업의 근간을 흔들며 시장 전반의 '뉴노멀'을 재편한 분수령과도 같은 해였다. 기술이 창작의 보조 도구를 넘어 기존 시장의 질서를 뒤바꾸는 주체로 올라선 가운데, 2027년은 창작자의 권리를 지키며 AI와의 공존 해법을 정립하는 원년이 될 것이란 진단이 나온다.글로벌 음원 플랫폼 디저에 따르면 올해 하반기 들어 AI를 활용한 노래는 일일 신규 등록 음원 전체 양의 절반 이상(하루 약 9만 곡)을 차지할 만큼 그 수가 폭증한 것으로 드러났다. 일상에서 AI 음원을 접하는 빈도도 크게 늘었다. SNS에서는 AI로 제작한 광고 음원을 흔하게 만날 수 있으며, 글로벌 플랫폼 유튜브에서도 창작자가 생성형 AI로 순식간에 음원을 만들어내는 과정을 담은 영상이 잇따라 화제를 모으며 하나의 콘텐츠로 소비됐다. 급기야 지난달에는 '가수 없는' AI 활용 곡인 프로젝트 머무르의 '꿈꾸던 어른이 되었나요?'가 국내 주요 대중음",
-        "raw_kr_sha256": "561ba44531a394a015d10bdfc477653b08ac9c1d4e33d65ce7996b2b27f546f5",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2026-12-31T12:08:03+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2026-12-31T12:08:03+09:00",
-        "utc_epoch": 1798686483,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T03:08:03+00:00",
-        "est": "2026-12-30T22:08:03-05:00",
-        "pst": "2026-12-30T19:08:03-08:00",
-        "jst": "2026-12-31T12:08:03+09:00",
-        "wib": "2026-12-31T10:08:03+07:00"
-      },
-      "guid": null,
-      "raw_item_sha256": "37e168f26bd45eee75dc49114c7f8e94e9052bc8fc08a6427f8882d1b5c3307d"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "연합뉴스 연예",
-      "source_lang": "ko",
-      "source_url": "https://www.yna.co.kr/view/AKR20261231071500005",
-      "source_url_hash": "6d59ce6c64e6745df31169b29265f8fc0912d63bcea7b8ebda6f7477312a3d8c",
-      "source_posted_at": "2026-12-31T11:54:20+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 11:54:20 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
-      "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 올해 월드투어 '아리랑'(ARIRANG)으로 전 세계 30개 도시에서 483만여명의...",
-      "category": "kr_first",
-      "topic_category": "live",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "월드투어",
-        "방탄소년단",
-        "BTS",
-        "공연",
-        "투어"
-      ],
-      "matched_strong_keywords": [
-        "월드투어",
-        "방탄소년단",
-        "BTS"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:6d59ce6c64e6745d",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://www.yna.co.kr/view/AKR20261231071500005",
-        "source_url_hash": "6d59ce6c64e6745df31169b29265f8fc0912d63bcea7b8ebda6f7477312a3d8c",
-        "raw_kr": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)\n\n(서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 올해 월드투어 '아리랑'(ARIRANG)으로 전 세계 30개 도시에서 483만여명의...",
-        "raw_kr_sha256": "63611f179de9512e52a483f786777bb57c02a06b5c59d98171e88d3070d70dd7",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2026-12-31T11:54:20+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2026-12-31T11:54:20+09:00",
-        "utc_epoch": 1798685660,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T02:54:20+00:00",
-        "est": "2026-12-30T21:54:20-05:00",
-        "pst": "2026-12-30T18:54:20-08:00",
-        "jst": "2026-12-31T11:54:20+09:00",
-        "wib": "2026-12-31T09:54:20+07:00"
-      },
-      "guid": "https://www.yna.co.kr/view/AKR20261231071500005",
-      "raw_item_sha256": "2a00b6d314d57c1f44364c39e0a2300400128d7eab62c013c8f9a75792c608db"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "연합뉴스 연예",
-      "source_lang": "ko",
-      "source_url": "https://www.yna.co.kr/view/AKR20261231075500005",
-      "source_url_hash": "8b09df0099cb652673f8688f9ec682129d5ee4215375c91bf666313d9cd126bc",
-      "source_posted_at": "2026-12-31T11:34:58+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 11:34:58 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-      "raw_summary": "(서울=연합뉴스) 이태수 기자 = ▲ 베스티 유튜브 월간 시청자 2억명 돌파 = 걸그룹 베스티의 유튜브 월간 시청자 수가 2억명을 돌파했다고 유...",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "걸그룹"
-      ],
-      "matched_strong_keywords": [
-        "걸그룹"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:8b09df0099cb6526",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://www.yna.co.kr/view/AKR20261231075500005",
-        "source_url_hash": "8b09df0099cb652673f8688f9ec682129d5ee4215375c91bf666313d9cd126bc",
-        "raw_kr": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명\n\n(서울=연합뉴스) 이태수 기자 = ▲ 베스티 유튜브 월간 시청자 2억명 돌파 = 걸그룹 베스티의 유튜브 월간 시청자 수가 2억명을 돌파했다고 유...",
-        "raw_kr_sha256": "a3a973e31611256e67fa34e3c82043474ce20413dfe753cfa95f5f0fd1f0f270",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2026-12-31T11:34:58+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2026-12-31T11:34:58+09:00",
-        "utc_epoch": 1798684498,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T02:34:58+00:00",
-        "est": "2026-12-30T21:34:58-05:00",
-        "pst": "2026-12-30T18:34:58-08:00",
-        "jst": "2026-12-31T11:34:58+09:00",
-        "wib": "2026-12-31T09:34:58+07:00"
-      },
-      "guid": "https://www.yna.co.kr/view/AKR20261231075500005",
-      "raw_item_sha256": "7db2863400e30f8c54a79748467f98cac77b7620ace8b07e51f53efd167e3d06"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "SBS 연예",
-      "source_lang": "ko",
-      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917972",
-      "source_url_hash": "e03e88b8e745a2fc8531675727f685af0a6201b187bd44abdb0074bae2205e1c",
-      "source_posted_at": "2026-12-31T11:30:00+09:00",
-      "source_posted_at_raw": "Thu, 31 Dec 2026 11:30:00 +0900",
-      "fetched_at": "2027-01-01T09:59:20+09:00",
-      "raw_title": "방탄소년단, 올해만 483만 관객 동원…30개 도시 77회 전석 매진 대기록",
-      "raw_summary": "그룹 방탄소년단이 30개 도시 77회 공연 전석 매진이라는 대기록을 세우며 2026년 월드투어 일정을 성공적으로 마무리했다.방탄소년단은 지난 26, 27, 29일 인도네시아 자카르타에서 'BTS WORLD TOUR 'ARIRANG''의 올해 마지막 공연을 펼쳤다.",
-      "category": "kr_first",
-      "topic_category": "live",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "월드투어",
-        "방탄소년단",
-        "BTS",
-        "world tour",
-        "공연",
-        "투어",
-        "tour"
-      ],
-      "matched_strong_keywords": [
-        "월드투어",
-        "방탄소년단",
-        "BTS",
-        "world tour"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:e03e88b8e745a2fc",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917972",
-        "source_url_hash": "e03e88b8e745a2fc8531675727f685af0a6201b187bd44abdb0074bae2205e1c",
-        "raw_kr": "방탄소년단, 올해만 483만 관객 동원…30개 도시 77회 전석 매진 대기록\n\n그룹 방탄소년단이 30개 도시 77회 공연 전석 매진이라는 대기록을 세우며 2026년 월드투어 일정을 성공적으로 마무리했다.방탄소년단은 지난 26, 27, 29일 인도네시아 자카르타에서 'BTS WORLD TOUR 'ARIRANG''의 올해 마지막 공연을 펼쳤다.",
-        "raw_kr_sha256": "a057c9a763b629fd55b1df001efd1924b3729b9f62264ebcd2fd74e45d359138",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2026-12-31T11:30:00+09:00",
-        "ingested_at": "2027-01-01T09:59:20+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2026-12-31T11:30:00+09:00",
-        "utc_epoch": 1798684200,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2026-12-31T02:30:00+00:00",
-        "est": "2026-12-30T21:30:00-05:00",
-        "pst": "2026-12-30T18:30:00-08:00",
-        "jst": "2026-12-31T11:30:00+09:00",
-        "wib": "2026-12-31T09:30:00+07:00"
-      },
-      "guid": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917972",
-      "raw_item_sha256": "d3e4cf1f0680827186e76263c6cf747e0c2aafcdfdcd7b09576b03eca7fdce6a"
     }
   ]
 }

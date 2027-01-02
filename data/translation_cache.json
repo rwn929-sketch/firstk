@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T11:42:04+09:00",
+  "updated_at": "2027-01-02T13:40:11+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 126,
+  "entry_count": 131,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -8877,64 +8877,59 @@
       "source_lang": "ko",
       "original_title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
       "original_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
-      "translated_at": "2027-01-02T11:42:04+09:00",
-      "status": "fallback",
-      "providers": [],
-      "failed_languages": [
-        "ko->ar",
-        "ko->en",
-        "ko->es",
-        "ko->ja",
-        "ko->ru",
-        "ko->zh"
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
       ],
+      "failed_languages": [],
       "translations": {
         "en": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "Celebrating the 30th anniversary of JYP’s establishment… Jinyoung Park \"I'm happy that my dream is becoming a reality little by little.\"",
+          "summary": "(Seoul = Yonhap News) Reporter Kim Seon-woo = JYP Entertainment (hereinafter referred to as JY...",
           "lang": "en",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "es": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "Celebrando el 30 aniversario del establecimiento de JYP... Jinyoung Park \"Estoy feliz de que mi sueño se esté convirtiendo en realidad poco a poco\".",
+          "summary": "(Seúl = Yonhap News) Reportero Kim Seon-woo = JYP Entertainment (en adelante, JY...",
           "lang": "es",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "zh": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "庆祝JYP成立30周年……Jinyoung Park“我很高兴我的梦想正在一点点变成现实。”",
+          "summary": "（首尔=韩联社）记者金善宇=JYP Entertainment（以下简称JY...",
           "lang": "zh",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ja": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "JYP設立30周年そうだ…パク・ジニョン「夢が少しずつ現実になって幸せ」",
+          "summary": "(ソウル=ヨンハップニュース)キム・ソンウ記者=グループワンダーガールズ、TWICE、ストレイキッズなど多くのKポップスターを輩出した歌謡企画会社JYPエンターテインメント(以下JY...",
           "lang": "ja",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ar": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "الاحتفال بالذكرى الثلاثين لتأسيس JYP... جينيونغ بارك \"أنا سعيد لأن حلمي أصبح حقيقة شيئًا فشيئًا.\"",
+          "summary": "(سيئول = أخبار يونهاب) المراسل كيم سيون وو = شركة JYP للترفيه (يشار إليها فيما يلي بـ JY...",
           "lang": "ar",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ru": {
-          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
-          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "title": "Празднование 30-летия со дня основания JYP… Джинён Пак: «Я рад, что моя мечта постепенно становится реальностью».",
+          "summary": "(Сеул = Yonhap News) Репортер Ким Сон У = JYP Entertainment (далее именуемый JY...",
           "lang": "ru",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ko": {
@@ -8954,64 +8949,59 @@
       "source_lang": "ko",
       "original_title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
       "original_summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
-      "translated_at": "2027-01-02T11:42:04+09:00",
-      "status": "fallback",
-      "providers": [],
-      "failed_languages": [
-        "ko->ar",
-        "ko->en",
-        "ko->es",
-        "ko->ja",
-        "ko->ru",
-        "ko->zh"
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
       ],
+      "failed_languages": [],
       "translations": {
         "en": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "Vilitsky has all the physical requirements of an idol! Ant waist, firm thighs, slender body - Newsen",
+          "summary": "Vilitsky has all the physical requirements of an idol! Ant waist, toned thighs, slender body, Newsen",
           "lang": "en",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "es": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "¡Vilitsky tiene todos los requisitos físicos de un ídolo! Cintura de hormiga, muslos firmes, cuerpo esbelto - Newsen",
+          "summary": "¡Vilitsky tiene todos los requisitos físicos de un ídolo! Cintura de hormiga, muslos tonificados, cuerpo esbelto, Newsen",
           "lang": "es",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "zh": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "维利茨基拥有偶像的所有身体条件！蚂蚁腰、紧实大腿、修长身材 - 纽森",
+          "summary": "维利茨基拥有偶像的所有身体条件！蚂蚁腰、健美大腿、修长身材、纽森",
           "lang": "zh",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ja": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "ビリーツキアイドル身体条件全部揃えた！",
+          "summary": "ビリーツキアイドル身体条件全部揃えた！",
           "lang": "ja",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ar": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "فيليتسكي لديه كل المتطلبات الجسدية للمعبود! خصر نملة، فخذان مشدودتان، جسم نحيف - نيوسن",
+          "summary": "فيليتسكي لديه كل المتطلبات الجسدية للمعبود! خصر نملة، فخذان منغمتان، جسم نحيف، نيوسن",
           "lang": "ar",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ru": {
-          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
-          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "title": "У Вилицкого есть все физические данные кумира! Муравьиная талия, крепкие бедра, стройное тело - Newsen",
+          "summary": "У Вилицкого есть все физические данные кумира! Муравьиная талия, подтянутые бедра, стройное тело, Newsen",
           "lang": "ru",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ko": {
@@ -9031,64 +9021,59 @@
       "source_lang": "ko",
       "original_title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
       "original_summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
-      "translated_at": "2027-01-02T11:42:04+09:00",
-      "status": "fallback",
-      "providers": [],
-      "failed_languages": [
-        "ko->ar",
-        "ko->en",
-        "ko->es",
-        "ko->ja",
-        "ko->ru",
-        "ko->zh"
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
       ],
+      "failed_languages": [],
       "translations": {
         "en": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "9-member Extince takes off its veil with its first single ‘Bungee’… 11th music industry entry list",
+          "summary": "SM Entertainment's new boy group Exteenth will take their first step into the music industry by releasing their first digital single 'Bungee' at 6 PM on the 11th. The team consists of 9 members including Hanbi, Songha, Daniel, Hyunjun, Hamin, Justin, Haruta, and Charlie, all from the trainee project 'SMTR25', and new face Yeowoon. Leader Hanbi's rap, Songha's all-rounder ability, Daniel's dancing and DJing, Hyunjun's vocals and visuals, Hamin's 'bicycle boy' image, Justin's award-winning dance history, Haruta, Charlie with trilingual and guitar skills, and vocalist maknae Yeowoon are each equipped with different weapons. On the 1st, ‘Who is…’ was posted on the official YouTube channel.",
           "lang": "en",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "es": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "Extince, de 9 miembros, se quita el velo con su primer sencillo 'Bungee'... 11.ª lista de inscritos en la industria musical",
+          "summary": "El nuevo grupo masculino de SM Entertainment, Exteenth, dará su primer paso en la industria musical al lanzar su primer sencillo digital 'Bungee' a las 6 p.m. del día 11. El equipo consta de 9 miembros, incluidos Hanbi, Songha, Daniel, Hyunjun, Hamin, Justin, Haruta y Charlie, todos del proyecto de aprendices 'SMTR25' y la nueva cara Yeowoon. El rap del líder Hanbi, la habilidad todoterreno de Songha, el baile y el DJ de Daniel, la voz y las imágenes de Hyunjun, la imagen de 'niño ciclista' de Hamin, la galardonada historia del baile de Justin, Haruta, Charlie con habilidades trilingües y de guitarra, y el vocalista maknae Yeowoon están cada uno equipado con diferentes armas. El día 1 se publicó 'Quién es...' en el canal oficial de YouTube.",
           "lang": "es",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "zh": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "9人组成的Extince以首张单曲《Bungee》揭开面纱……进入音乐界第11名",
+          "summary": "SM娱乐新人男子组合Exteenth将于11日下午6点发行首张数码单曲《Bungee》，迈出进军音乐界的第一步。该团队由来自练习生项目“SMTR25”的 Hanbi、Songha、Daniel、Hyunjun、Hamin、Justin、Haruta 和 Charlie 以及新面孔 Yeowoon 等 9 名成员组成。队长 Hanbi 的说唱、Songha 的全能能力、Daniel 的舞蹈和 DJ、Hyunjun 的声音和视觉效果、Hamin 的“自行车男孩”形象、Justin 的获奖舞蹈历史、Haruta、具有三语和吉他技能的 Charlie 以及歌手老内 Yeowoon 都配备了不同的武器。 1日，YouTube官方频道发布了《谁是……》。",
           "lang": "zh",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ja": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "9人組エクステンス、初のシングル「バンジー」でベールを脱ぐ… 11日歌謡界出社表",
+          "summary": "SMエンターテインメント新ボーイズグループエクステンスが来る11日午後6時初のデジタルシングル「バンジー」を出して歌謡界に初足を踏み出す。構成された。リーダーハンビーのラップ、ソンハのオーラウンダー力量、ダニエルのダンス・ディジェイン、ヒョンジュンのボーカル・ビジュアル、ハミンの「自転車少年」イメージ、ジャスティンのダンス受賞履歴にハルタ、3つの国語・その他実力のチャーリー、ボーカル末っ子余韻までそれぞれ違う武器を。去る1日公式YouTubeに『フイズ…",
           "lang": "ja",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ar": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "فرقة Extince المكونة من 9 أعضاء تخلع حجابها بأول أغنية منفردة لها بعنوان \"Bungee\"... القائمة الحادية عشر لدخول صناعة الموسيقى",
+          "summary": "ستأخذ فرقة الفتيان الجديدة Exteenth التابعة لشركة SM Entertainment خطوتها الأولى في صناعة الموسيقى من خلال إصدار أول أغنية رقمية لها بعنوان \"Bungee\" في الساعة 6 مساءً يوم 11. يتكون الفريق من 9 أعضاء من بينهم هانبي، سونغها، دانيال، هيونجون، هامين، جاستن، هاروتا، وتشارلي، جميعهم من مشروع المتدرب \"SMTR25\"، والوجه الجديد يوون. موسيقى الراب للزعيم هانبي، وقدرة سونغها الشاملة، ورقص دانيال ودي جي، وغناء هيونجون ومرئياته، وصورة هامين \"فتى الدراجة\"، وتاريخ رقص جاستن الحائز على جوائز، وهاروتا، وتشارلي بمهارات ثلاثية اللغات والغيتار، والمغني الماكني يوون مجهزون بأسلحة مختلفة. في اليوم الأول، تم نشر \"من هو...\" على القناة الرسمية على اليوتيوب.",
           "lang": "ar",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ru": {
-          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
-          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "title": "Extince из 9 участниц снимает завесу со своим первым синглом «Bungee»… 11-е место в списке участников музыкальной индустрии",
+          "summary": "Новая мужская группа Exteenth от SM Entertainment сделает свой первый шаг в музыкальную индустрию, выпустив свой первый цифровой сингл «Bungee» в 18:00 11 числа. Команда состоит из 9 участников, включая Ханби, Сонгу, Даниэля, Хёнджуна, Хамина, Джастина, Харуту и ​​Чарли, все из стажера проекта «SMTR25», и новое лицо Йеун. Рэп лидера Ханби, разносторонние способности Сонгхи, танцы и диджеинг Даниэля, вокал и визуальные эффекты Хёнджуна, образ «велосипедиста» Хамина, удостоенная наград танцевальная история Джастина, Харута, Чарли, владеющий тремя языками и навыками игры на гитаре, и вокалистка Макнэ Ёун — каждый вооружен разным оружием. 1-го числа «Кто такой…» был размещен на официальном YouTube-канале.",
           "lang": "ru",
-          "provider": "none",
-          "status": "fallback",
+          "provider": "google_gtx",
+          "status": "ok",
           "is_original": false
         },
         "ko": {
@@ -9100,43 +9085,403 @@
           "is_original": true
         }
       }
+    },
+    "5ec89c5addc048b97fd0e13a1605349bb2978b044de31dba5d45902d6a33f3a0": {
+      "source_url_hash": "5ec89c5addc048b97fd0e13a1605349bb2978b044de31dba5d45902d6a33f3a0",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81YXBfaXgxUkpsQkdVTzZxUTdOeE9CdkNkWS1qSVR5WGcxU3NiYlNaZmwwS2tvYVRJUW9TamNfUGxscTNjNm9jT09DY1FqOTVuNkJwbk9IWkFCV3RnSV82akpSTWNWZw?oc=5",
+      "text_sha256": "f32a3f7f67521c619e50a686584367b93a2b95562181d84686aac501f4655c97",
+      "source_lang": "ko",
+      "original_title": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 - 뉴스엔",
+      "original_summary": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 뉴스엔",
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "AEN, the first signal of the new year has been fired! First single comeback countdown - Newsen",
+          "summary": "AEN, the first signal of the new year has been fired! First single comeback countdown news",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "AEN, ¡se ha disparado la primera señal del nuevo año! Cuenta regresiva del primer single - Newsen",
+          "summary": "AEN, ¡se ha disparado la primera señal del nuevo año! Noticias de la cuenta regresiva del primer single",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "AEN，新年的第一个信号已经吹响！首张单曲回归倒计时 - Newsen",
+          "summary": "AEN，新年的第一个信号已经吹响！首张单曲回归倒计时消息",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "AENエイエン、新年初のシグナルを撃ち上げた！初のシングルカムバックカウントダウン - ニュース",
+          "summary": "AENエイエン、新年初のシグナルを撃ち上げた！初のシングルカムバックカウントダウンニュース",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "AEN، تم إطلاق الإشارة الأولى للعام الجديد! أول عد تنازلي لعودة فردية - Newsen",
+          "summary": "AEN، تم إطلاق الإشارة الأولى للعام الجديد! أول أخبار العد التنازلي لعودة منفردة",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "АЕН, первый сигнал нового года подан! Обратный отсчет возвращения первого сингла - Newsen",
+          "summary": "АЕН, первый сигнал нового года подан! Новости об обратном отсчете возвращения первого сингла",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 - 뉴스엔",
+          "summary": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 뉴스엔",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "fb9e2c6d5a2928cfe0a0dcd5c7ea921704147a4984e8bd94b1c63c0d3da7189c": {
+      "source_url_hash": "fb9e2c6d5a2928cfe0a0dcd5c7ea921704147a4984e8bd94b1c63c0d3da7189c",
+      "source_url": "https://www.koreaboo.com/stories/og-kpop-idol-confesses-seriously-ill-following-divorce/",
+      "text_sha256": "4b98e494ca37cafbb7af70cf63fc9bc6ca0c843b77943c81b8d94b4b5aeb9d3f",
+      "source_lang": "en",
+      "original_title": "OG K-Pop Idol Confesses To Have Been Seriously Ill Following Divorce",
+      "original_summary": "An OG K-Pop idol spoke about how she was seriously ill after her divorce. Recently, a YouTube channel uploaded a video titled \"Between harsh truths and comfort. Single mom's advice…",
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "OG K-Pop Idol Confesses To Have Been Seriously Ill Following Divorce",
+          "summary": "An OG K-Pop idol spoke about how she was seriously ill after her divorce. Recently, a YouTube channel uploaded a video titled \"Between harsh truths and comfort. Single mom's advice…",
+          "lang": "en",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        },
+        "es": {
+          "title": "OG K-Pop Idol confiesa haber estado gravemente enfermo después del divorcio",
+          "summary": "Una ídolo de OG K-Pop habló sobre cómo estuvo gravemente enferma después de su divorcio. Recientemente, un canal de YouTube subió un vídeo titulado \"Entre duras verdades y consuelo. El consejo de una madre soltera...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "OG 韩国流行偶像承认离婚后病情严重",
+          "summary": "一位 OG 韩国流行偶像谈到了离婚后她病得很重的情况。最近，YouTube 频道上传了一段视频，标题为“在严酷的事实和安慰之间。单亲妈妈的建议……”",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "OG K-POPアイドル、離婚後に重病だったことを告白",
+          "summary": "OGのK-Popアイドルが、離婚後に重病を患っていたことについて語った。最近、YouTube チャンネルが「厳しい真実と慰めの間。シングルマザーのアドバイス…」というタイトルのビデオをアップロードしました。",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "OG K-Pop Idol يعترف بأنه أصيب بمرض خطير بعد الطلاق",
+          "summary": "تحدثت إحدى آيدولز OG K-Pop عن مرضها الخطير بعد طلاقها. قامت إحدى القنوات على اليوتيوب مؤخرًا بتحميل مقطع فيديو بعنوان \"بين الحقيقة القاسية والراحة. نصيحة أم عازبة...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "OG K-Pop айдол признался, что серьезно заболел после развода",
+          "summary": "Айдол OG K-Pop рассказала о том, как она серьезно заболела после развода. Недавно на YouTube-канале было опубликовано видео под названием «Между суровой правдой и комфортом. Советы одинокой мамы…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "OG K팝 아이돌, 이혼 후 심각한 질병을 겪었다고 고백",
+          "summary": "OG K-Pop 아이돌이 이혼 후 자신이 얼마나 심하게 아팠는지에 대해 이야기했습니다. 최근 한 유튜브 채널에는 '가혹한 진실과 위로 사이. 싱글맘의 조언…",
+          "lang": "ko",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        }
+      }
+    },
+    "d024a79a0a472b020b0e68e146cf798b7fc225293f337b23f888f9488f191fa0": {
+      "source_url_hash": "d024a79a0a472b020b0e68e146cf798b7fc225293f337b23f888f9488f191fa0",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWTRqNTczQ1ZQZXh3aGtKelZibEo4M2JSdnFHbHpyeDhyYUhDVmtONExXamlpaENFbEt2QVhkTTVYaF9PM1BqQjVTRUxoQkxHcUlLVkNoQWF4VzlVTEtQQmZGcnU3M28wSS1FRWV2bGpOUQ?oc=5",
+      "text_sha256": "28d5cba01acac28f77de7bc975ac02fc70cf73bbad59bc818727e76116d9b4ab",
+      "source_lang": "ko",
+      "original_title": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 - 중앙이코노미뉴스",
+      "original_summary": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 중앙이코노미뉴스",
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Jinwon's popularity surges, he takes first place in the Star Trend K-POP male vote - JoongAng Economy News",
+          "summary": "Jinwon's popularity surges, he ranks 1st in the Start Trend K-POP male vote JoongAng Economy News",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "La popularidad de Jinwon aumenta y ocupa el primer lugar en la votación masculina de Star Trend K-POP - JoongAng Economy News",
+          "summary": "La popularidad de Jinwon aumenta, ocupa el primer lugar en el voto masculino Start Trend K-POP JoongAng Economy News",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Jinwon人气飙升，在明星趋势K-POP男性投票中排名第一 - 中央经济新闻",
+          "summary": "Jinwon人气飙升，在Start Trend K-POP男性投票中排名第一 中央经济新闻",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "ジンウォンの人気疾走、スタートレンドK-POP男投票1位 - 中央エコノミニュース",
+          "summary": "ジンウォンの人気疾走、スタートレンドK-POP男投票1位中央エコノミニュース",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "ارتفعت شعبية جينوون، وحصل على المركز الأول في تصويت الذكور في Star Trend K-POP - JoongAng Economy News",
+          "summary": "ارتفعت شعبية جينوون، حيث احتل المرتبة الأولى في تصويت الذكور في Start Trend K-POP",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Популярность Джинвона растет, он занимает первое место в мужском голосовании Star Trend K-POP - JoongAng Новости экономики",
+          "summary": "Популярность Джинвона растет, он занимает первое место в мужском голосовании K-POP Start Trend JoongAng Новости экономики",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 - 중앙이코노미뉴스",
+          "summary": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 중앙이코노미뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "94bc89d5b51ae1af08dc987223c48da46feb6084c307dac25c2a141da139ce7c": {
+      "source_url_hash": "94bc89d5b51ae1af08dc987223c48da46feb6084c307dac25c2a141da139ce7c",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305125/1",
+      "text_sha256": "ea24193d7abd232e3c7dcefc45137763f127ea447fcc98507d0a924e49aa22b3",
+      "source_lang": "ko",
+      "original_title": "장윤주, 런던 이주 4개월…영어 공부하다 나이 고민까지",
+      "original_summary": "[스포츠동아 이정연 기자] 모델 겸 배우 장윤주가 영국 런던에서 영어 공부에 매진하며 나이에 대한 고민을 털어놓았다.장윤주는 2일 자신의 유튜브 채널 '윤쥬르 장윤주'를 통해 영어 공부에 한창인 런던 생활을 공개했다.영상 촬영 당시 런던으로 이주한 지 약 4개월이 됐다는 장윤주는 개인 영어 수업을 받고 숙제를 하는 등 학구열을 불태웠다. 집에서도 남편과 딸 리사에게 영어로 대화해 달라고 부탁하는가 하면 자막 없이 애니메이션을 시청하며 영어에 익숙해지려 노력했다.하지만 마음처럼 실력이 늘지 않는 데 대한 답답함도 드러냈다. 완벽하게…",
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Jang Yoon-ju, moved to London for 4 months... While studying English, I worried about my age.",
+          "summary": "[Sports Donga Reporter Lee Jeong-yeon] Model and actress Jang Yoon-ju devoted herself to studying English in London, England and confessed her concerns about her age. Jang Yoon-ju revealed her life in London, where she is busy studying English, through her YouTube channel 'Yoonjour Jang Yoon-ju' on the 2nd. Jang Yoon-ju, who had moved to London for about four months at the time of filming the video, showed her passion for studying by taking private English classes and doing homework. At home, she asked her husband and daughter Lisa to speak English to her, and tried to get used to English by watching animations without subtitles. However, she also expressed her frustration at not improving her skills as much as she wanted. Perfectly...",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Jang Yoon-ju, se mudó a Londres por 4 meses... Mientras estudiaba inglés, me preocupaba mi edad.",
+          "summary": "[Reportero deportivo de Donga Lee Jeong-yeon] La modelo y actriz Jang Yoon-ju se dedicó a estudiar inglés en Londres, Inglaterra y confesó sus preocupaciones sobre su edad. Jang Yoon-ju reveló su vida en Londres, donde está ocupada estudiando inglés, a través de su canal de YouTube 'Yoonjour Jang Yoon-ju' el día 2. Jang Yoon-ju, que se había mudado a Londres durante unos cuatro meses en el momento de filmar el vídeo, mostró su pasión por estudiar tomando clases privadas de inglés y haciendo los deberes. En casa, pidió a su marido y a su hija Lisa que le hablaran en inglés e intentó acostumbrarse al inglés viendo animaciones sin subtítulos. Sin embargo, también expresó su frustración por no mejorar sus habilidades tanto como quería. Perfectamente...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Jang Yoon-ju，搬到伦敦四个月了……在学习英语的同时，我担心自己的年龄。",
+          "summary": "[东亚体育记者 李正妍] 模特兼演员张允珠在英国伦敦努力学习英语，坦言对自己年龄的担忧。张允珠2日通过YouTube频道“Yoonjour Jang Yoon-ju”公开了她在伦敦忙于学习英语的生活。张润珠在拍摄视频时已经搬到伦敦约四个月，她通过参加私人英语课程和做作业表现出了对学习的热情。在家里，她让丈夫和女儿丽莎给她说英语，并通过看没有字幕的动画来尝试习惯英语。然而，她也表达了对自己的技能没有如她所愿的提高感到沮丧。完美...",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "チャン・ユンジュ、ロンドン移住4ヶ月…英語を勉強する年齢の悩みまで",
+          "summary": "モデル兼俳優のチャン・ユンジュがイギリスのロンドンで英語の勉強に完売し、年齢に対する悩みを打ち明けた。宿題をするなど学区列を燃やした。家でも夫と娘のリサに英語で会話してほしいと頼むかと、字幕なしでアニメを視聴して英語に慣れようと努力したが、心のように実力が増えないことに対する苦しみも明らかにした。完璧に…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "انتقل جانغ يون جو إلى لندن لمدة 4 أشهر... أثناء دراستي للغة الإنجليزية، كنت قلقًا بشأن عمري.",
+          "summary": "[مراسل دونجا الرياضي لي جيونج يون] كرست عارضة الأزياء والممثلة جانغ يون جو نفسها لدراسة اللغة الإنجليزية في لندن بإنجلترا واعترفت بمخاوفها بشأن عمرها. وكشفت جانغ يون جو عن حياتها في لندن، حيث تنشغل بدراسة اللغة الإنجليزية، عبر قناتها على اليوتيوب \"Yoonjour Jang Yoon-ju\" يوم 2. وأظهرت جانغ يون جو، التي انتقلت إلى لندن لمدة أربعة أشهر تقريبًا وقت تصوير الفيديو، شغفها بالدراسة من خلال أخذ دروس خاصة في اللغة الإنجليزية وأداء الواجبات المنزلية. وفي المنزل، طلبت من زوجها وابنتها ليزا أن يتحدثا معها باللغة الإنجليزية، وحاولت التعود على اللغة الإنجليزية من خلال مشاهدة الرسوم المتحركة بدون ترجمة. ومع ذلك، أعربت أيضًا عن إحباطها لعدم تحسين مهاراتها بالقدر الذي أرادته. تماما...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Чан Юн Чжу переехал в Лондон на 4 месяца... Изучая английский, я беспокоился о своем возрасте.",
+          "summary": "[Спортивный репортер Donga Ли Чон Ён] Модель и актриса Чан Юн Чжу посвятила себя изучению английского языка в Лондоне, Англия, и призналась, что обеспокоена своим возрастом. Чан Юн Джу рассказала о своей жизни в Лондоне, где она занята изучением английского языка, на своем YouTube-канале «Yoonjour Jang Yoon-ju» 2-го числа. Чан Юн Чжу, которая переехала в Лондон примерно на четыре месяца на момент съемок видео, продемонстрировала свою страсть к учебе, посещая частные уроки английского языка и выполняя домашние задания. Дома она просила мужа и дочь Лизу говорить с ней по-английски и пыталась привыкнуть к английскому, просматривая мультфильмы без субтитров. Однако она также выразила разочарование тем, что не улучшила свои навыки настолько, насколько ей хотелось. Прекрасно...",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "장윤주, 런던 이주 4개월…영어 공부하다 나이 고민까지",
+          "summary": "[스포츠동아 이정연 기자] 모델 겸 배우 장윤주가 영국 런던에서 영어 공부에 매진하며 나이에 대한 고민을 털어놓았다.장윤주는 2일 자신의 유튜브 채널 '윤쥬르 장윤주'를 통해 영어 공부에 한창인 런던 생활을 공개했다.영상 촬영 당시 런던으로 이주한 지 약 4개월이 됐다는 장윤주는 개인 영어 수업을 받고 숙제를 하는 등 학구열을 불태웠다. 집에서도 남편과 딸 리사에게 영어로 대화해 달라고 부탁하는가 하면 자막 없이 애니메이션을 시청하며 영어에 익숙해지려 노력했다.하지만 마음처럼 실력이 늘지 않는 데 대한 답답함도 드러냈다. 완벽하게…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "1016c0fdeb697dd15d87bf275c2907baf61c6ddeef171d9b5ff1acb085e3c0e1": {
+      "source_url_hash": "1016c0fdeb697dd15d87bf275c2907baf61c6ddeef171d9b5ff1acb085e3c0e1",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305099/1",
+      "text_sha256": "22e4a5d0a18bc9d7c8c9ce11f469ff93dd08b63225aad29ba81bb931dc18c739",
+      "source_lang": "ko",
+      "original_title": "카즈하·레이, 둘만 절친인 줄 알았는데…엄마들까지 친구 됐다",
+      "original_summary": "[스포츠동아 이정연 기자] 르세라핌 카즈하와 아이브 레이의 우정이 두 사람의 어머니에게까지 이어졌다. 딸들이 친구가 된 것을 계기로 \"어머니들도 서로 연락을 주고받으며 친분을 쌓고 있다\"고 밝혔다.2일 유튜브 채널 '스튜디오 모닥'을 통해 공개된 '아이돌 집밥 향우회'에서는 일본 출신 동갑내기 카즈하와 레이가 함께 요리하며 학창 시절부터 아이돌 활동까지 다양한 이야기를 나눴다.카즈하는 어린 시절 어머니에게 자주 만들어 달라고 했던 일본식 쌀 그라탱인 도리아를 준비했다. 최근 오사카를 방문했을 때 어머니와 함께 요리를 연습하고 조리…",
+      "translated_at": "2027-01-02T13:40:11+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Kazuha and Rei, I thought they were best friends... Even mothers became friends.",
+          "summary": "[Sports Donga Reporter Lee Jeong-yeon] The friendship between Le Seraphim Kazha and Ive Ray continued to their mothers. As the daughters became friends, \"the mothers are also keeping in touch with each other and building friendships,\" he said. In the 'Idol Home Cooking Association', which was released on the YouTube channel 'Studio Modak' on the 2nd, Kazuha and Rei, who are the same age from Japan, cooked together and talked about various things from their school days to their idol activities. Kazuha prepared Doria, a Japanese rice gratin that she often asked her mother to make when she was young. During my recent visit to Osaka, I practiced cooking with my mother and cooked…",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Kazuha y Rei, pensé que eran mejores amigas... Incluso las madres se hicieron amigas.",
+          "summary": "[Reportero deportivo de Donga Lee Jeong-yeon] La amistad entre Le Seraphim Kazha e Ive Ray continuó hasta sus madres. A medida que las hijas se hicieron amigas, \"las madres también se mantienen en contacto y construyen amistades\", dijo. En la 'Idol Home Cooking Association', que se lanzó en el canal de YouTube 'Studio Modak' el día 2, Kazuha y Rei, que son japoneses de la misma edad, cocinaron juntos y hablaron sobre varias cosas desde sus días escolares hasta sus actividades de ídolos. Kazuha preparó Doria, un arroz japonés gratinado que a menudo le pedía a su madre que preparara cuando era joven. Durante mi reciente visita a Osaka, practiqué cocina con mi madre y cociné…",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "一叶和丽，我以为他们是最好的朋友……连母亲也成了朋友。",
+          "summary": "[东亚体育记者李正妍] Le Seraphim Kazha和Ive Ray之间的友谊延续到了他们的母亲。他说，随着女儿们成为朋友，“母亲们也彼此保持联系并建立了友谊”。 2日在YouTube频道“Studio Modak”上公开的“偶像家庭烹饪协会”中，来自日本的同龄人和叶和丽一起做饭，谈论了从学生时代到偶像活动的各种事情。 Kazuha 准备了 Doria，这是她年轻时经常要求母亲做的日本焗饭。在我最近访问大阪期间，我和妈妈一起练习烹饪并做了……",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "一葉・レイ、二人だけ親友だと思ったが…。お母さんまで友達になった",
+          "summary": "ル・セラフィム・カズハとアイブレイの友情が二人の母親にまで続いた。娘たちが友達になったことをきっかけに「母親もお互いに連絡を交わして親しみを積んでいる」と明らかにした。母親によく作ってもらった日本式米グラタンのドリアを用意した。最近大阪を訪れた時、母と一緒に料理を練習して調理…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "كازوها وري، اعتقدت أنهما كانا أفضل الأصدقاء... حتى الأمهات أصبحن صديقات.",
+          "summary": "[مراسل دونجا الرياضي لي جيونج يون] استمرت الصداقة بين لي سيرافيم كازها وإيف راي مع والدتيهما. وأضاف أنه عندما أصبحت البنات صديقات، \"بقيت الأمهات أيضًا على اتصال مع بعضهن البعض وقامن ببناء صداقات\". في \"Idol Home Cooking Association\"، الذي تم إصداره على قناة YouTube \"Studio Modak\" في اليوم الثاني، قام Kazuha وRei، وهما في نفس العمر من اليابان، بالطهي معًا وتحدثا عن أشياء مختلفة من أيام المدرسة إلى أنشطتهما المعبودة. أعدت كازوها دوريا، وهي غرتن أرز ياباني كانت تطلب من والدتها في كثير من الأحيان تحضيرها عندما كانت صغيرة. خلال زيارتي الأخيرة إلى أوساكا، تدربت على الطبخ مع والدتي وطبخت…",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Казуха и Рей, я думала, они лучшие друзья... Даже матери подружились.",
+          "summary": "[Спортивный репортер Donga Ли Чон Ён] Дружба между Ле Серафимом Кажа и Айвом Рэем продолжалась до их матерей. Поскольку дочери подружились, «матери также поддерживают связь друг с другом и строят дружеские отношения», - сказал он. В программе «Ассоциация домашней кухни айдолов», которая была выпущена на YouTube-канале «Studio Modak» 2-го числа, Казуха и Рей, ровесники из Японии, готовили вместе и говорили о разных вещах, начиная со школьных дней и заканчивая деятельностью своих айдолов. Казуха приготовила Дорию, японскую рисовую запеканку, которую она часто просила приготовить мать, когда была маленькой. Во время моего недавнего визита в Осаку я практиковался в кулинарии вместе с мамой и готовил…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "카즈하·레이, 둘만 절친인 줄 알았는데…엄마들까지 친구 됐다",
+          "summary": "[스포츠동아 이정연 기자] 르세라핌 카즈하와 아이브 레이의 우정이 두 사람의 어머니에게까지 이어졌다. 딸들이 친구가 된 것을 계기로 \"어머니들도 서로 연락을 주고받으며 친분을 쌓고 있다\"고 밝혔다.2일 유튜브 채널 '스튜디오 모닥'을 통해 공개된 '아이돌 집밥 향우회'에서는 일본 출신 동갑내기 카즈하와 레이가 함께 요리하며 학창 시절부터 아이돌 활동까지 다양한 이야기를 나눴다.카즈하는 어린 시절 어머니에게 자주 만들어 달라고 했던 일본식 쌀 그라탱인 도리아를 준비했다. 최근 오사카를 방문했을 때 어머니와 함께 요리를 연습하고 조리…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T11:42:04+09:00",
+    "ran_at": "2027-01-02T13:40:11+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 38,
-    "items_examined": 38,
-    "items_translated": 0,
-    "items_reused_cached": 35,
+    "items_in_feed": 34,
+    "items_examined": 34,
+    "items_translated": 8,
+    "items_reused_cached": 26,
     "items_partial": 0,
-    "items_fallback": 3,
+    "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 35,
-    "cache_misses": 3,
-    "new_articles_attempted": 3,
-    "language_calls_ok": 0,
-    "language_calls_failed": 18,
+    "cache_hits": 29,
+    "cache_misses": 5,
+    "new_articles_attempted": 5,
+    "language_calls_ok": 48,
+    "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 6,
-      "ok": 0,
-      "failed": 6,
+      "requests": 48,
+      "ok": 48,
+      "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 0,
-          "failed": 3,
-          "disabled": true
+          "ok": 48,
+          "failed": 0,
+          "disabled": false
         },
         "mymemory": {
           "requests": 0,
           "ok": 0,
-          "failed": 3,
-          "disabled": true
+          "failed": 0,
+          "disabled": false
         }
       }
     },

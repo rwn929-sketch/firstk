@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T18:30:24+09:00",
+  "updated_at": "2027-01-02T20:03:47+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 145,
+  "entry_count": 149,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -10453,35 +10453,323 @@
           "is_original": true
         }
       }
+    },
+    "b7465784afdd921e2e6c10f43c54a764aab55f7e328ff9405bd3159e7bdcebec": {
+      "source_url_hash": "b7465784afdd921e2e6c10f43c54a764aab55f7e328ff9405bd3159e7bdcebec",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305448/1",
+      "text_sha256": "dc16265b377280718ecda40b2df4719f1a344682d6085c1e9e7958493d6d579b",
+      "source_lang": "ko",
+      "original_title": "있지 유나, 황금 골반 비키니…아이돌 원톱 S라인이네",
+      "original_summary": "[동아닷컴 정희연 기자]그룹 있지(ITZY) 유나가 독보적인 비키니 자태를 뽐내며 지난 한 해의 행복했던 순간들을 돌아봤다.유나는 1일 자신의 SNS에 \"2026,행복의 조각들\"이라는 글과 함께 다양한 일상이 담긴 사진 여러 장을 게재했다.특히 눈길을 끈 것은 푸른 바다가 펼쳐진 테라스에서 촬영한 비키니 사진이다. 유나는 스터드 장식이 돋보이는 블랙 비키니에 허리춤을 느슨하게 풀어 내린 데님 팬츠를 매치해 감각적인 휴양지 패션을 완성했다.군살 없이 잘록한 허리와 볼륨감 있는 골반으로 이어지는 특유의 S라인이 감탄을 자아낸다. 자연…",
+      "translated_at": "2027-01-02T20:03:47+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "ITZY Yuna, golden pelvic bikini… It's the idol's top S line.",
+          "summary": "[Dong-A.com Reporter Jeong Hee-yeon] Group ITZY's Yuna showed off her unrivaled bikini figure and looked back on the happy moments of the past year. On the 1st, Yuna posted several photos of various daily lives on her SNS with the caption, \"2026, pieces of happiness.\" What particularly caught the eye was a bikini photo taken on a terrace overlooking the blue sea. Yuna completed a sensuous resort fashion by matching a black bikini with outstanding stud decoration and denim pants with a loose waist. The unique S-line that leads to a slim waist and a voluminous pelvis is impressive. nature…",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "ITZY Yuna, bikini pélvico dorado… Es el top S de la idol.",
+          "summary": "[Reportero de Dong-A.com, Jeong Hee-yeon] Yuna del grupo ITZY mostró su incomparable figura en bikini y recordó los momentos felices del año pasado. El día 1, Yuna publicó varias fotos de varias vidas cotidianas en sus redes sociales con la leyenda \"2026, pedazos de felicidad\". Lo que llamó especialmente la atención fue una foto en bikini tomada en una terraza con vistas al mar azul. Yuna completó una sensual moda turística combinando un bikini negro con una destacada decoración de tachuelas y pantalones de mezclilla con cintura holgada. La línea S única que conduce a una cintura delgada y una pelvis voluminosa es impresionante. naturaleza…",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "ITZY尤娜，金色骨盆比基尼……是偶像的顶级S线。",
+          "summary": "[东亚网记者 郑熙妍] 组合ITZY成员尤娜展示了无与伦比的比基尼身材，回顾了过去一年的幸福时刻。 1日，尤娜在自己的SNS上发布了多张日常生活的照片，并配文“2026年，幸福的碎片”。特别引人注目的是一张在俯瞰蓝色大海的露台上拍摄的比基尼照片。尤娜搭配了带有突出铆钉装饰的黑色比基尼和宽松腰部的牛仔裤，完成了感性的度假时尚。独特的S型线条带来纤细的腰部和丰盈的骨盆，令人印象深刻。自然…",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "あるユナ、ゴールデン骨盤ビキニ…アイドルワントップSラインです。",
+          "summary": "ユナは独歩的なビキニ姿を誇り、一年の幸せな瞬間を振り返った。撮影したビキニ写真だ。ユナはスタッドの飾りが際立つブラックビキニにウエストダンスを緩めたデニムパンツを合わせて感覚的なレクリエーションファッションを完成させた。自然…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "ITZY Yuna، بيكيني الحوض الذهبي... إنه خط S العلوي للآيدولز.",
+          "summary": "[مراسل Dong-A.com جيونج هي يون] أظهرت يونا عضوة فرقة ITZY شكل البيكيني الذي لا مثيل له واسترجعت اللحظات السعيدة في العام الماضي. في اليوم الأول، نشرت يونا عدة صور لحياة يومية مختلفة على موقع التواصل الاجتماعي الخاص بها مع تعليق \"2026، قطع من السعادة\". ما لفت الأنظار بشكل خاص هو صورة بالبكيني تم التقاطها على شرفة تطل على البحر الأزرق. أكملت يونا أزياء المنتجع الحسية من خلال مطابقة بيكيني أسود مع زخارف رائعة وسروال جينز بخصر فضفاض. إن خط S الفريد الذي يؤدي إلى خصر نحيف وحوض ضخم مثير للإعجاب. طبيعة…",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "ITZY Юна, золотое бикини… Это верхняя S-линия айдола.",
+          "summary": "[Репортер Dong-A.com Чон Хи Ён] Юна из группы ITZY продемонстрировала свою непревзойденную фигуру в бикини и вспомнила счастливые моменты прошлого года. Первого числа Юна разместила в своей социальной сети несколько фотографий из разных повседневных жизней с подписью «2026 год, кусочки счастья». Что особенно бросилось в глаза, так это фотография в бикини, сделанная на террасе с видом на синее море. Юна завершила чувственный курортный образ, надев черное бикини с яркими заклепками и джинсовые брюки со свободной талией. Уникальная S-образная линия, которая приводит к тонкой талии и объемному тазу, впечатляет. природа…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "있지 유나, 황금 골반 비키니…아이돌 원톱 S라인이네",
+          "summary": "[동아닷컴 정희연 기자]그룹 있지(ITZY) 유나가 독보적인 비키니 자태를 뽐내며 지난 한 해의 행복했던 순간들을 돌아봤다.유나는 1일 자신의 SNS에 \"2026,행복의 조각들\"이라는 글과 함께 다양한 일상이 담긴 사진 여러 장을 게재했다.특히 눈길을 끈 것은 푸른 바다가 펼쳐진 테라스에서 촬영한 비키니 사진이다. 유나는 스터드 장식이 돋보이는 블랙 비키니에 허리춤을 느슨하게 풀어 내린 데님 팬츠를 매치해 감각적인 휴양지 패션을 완성했다.군살 없이 잘록한 허리와 볼륨감 있는 골반으로 이어지는 특유의 S라인이 감탄을 자아낸다. 자연…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "a054a2acd88cfafb967180c277ad698e0fd0429c0cfcb4e4af383a74f8d40b9c": {
+      "source_url_hash": "a054a2acd88cfafb967180c277ad698e0fd0429c0cfcb4e4af383a74f8d40b9c",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iMm5kSjMzVFFkVXVpX3lhX2J0QTN1dVV3VkU5NXdvMFhmVWNDWFk5eXJjcFZaakdxZnBYQ3JGNGRPQ25zTFA2dnVR?oc=5",
+      "text_sha256": "17121ae119881d66d4f886c53cc209f6f605a1d198d2c989a39a1747975672ac",
+      "source_lang": "ko",
+      "original_title": "한 곡에 작곡가만 11명… K-POP은 어떻게 만들어질까 - 얼리어답터뉴스",
+      "original_summary": "한 곡에 작곡가만 11명… K-POP은 어떻게 만들어질까 얼리어답터뉴스",
+      "translated_at": "2027-01-02T20:03:47+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "11 composers per song... How is K-POP created - Early Adopter News",
+          "summary": "11 composers per song... How K-POP is made Early adopter news",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "11 compositores por canción... ¿Cómo se crea el K-POP? - Early Adopter News",
+          "summary": "11 compositores por canción... Cómo se hace el K-POP Noticias para los primeros usuarios",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "每首歌有 11 位作曲家……K-POP 是如何诞生的 - 早期采用者新闻",
+          "summary": "每首歌有 11 位作曲家……K-POP 是如何诞生的 早期采用者新闻",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "1曲に作曲家だけ11人… K-POPはどう作られるか",
+          "summary": "1曲に作曲家だけ11人… K-POPはどう作られるか",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "11 ملحنًا لكل أغنية... كيف يتم إنشاء موسيقى البوب الكورية - أخبار المتبني المبكر",
+          "summary": "11 ملحنًا لكل أغنية... كيف يتم إنشاء موسيقى البوب الكورية (K-POP) الأخبار المبكرة",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "В каждой песне 11 композиторов... Как создается K-POP - Новости ранних адоптеров",
+          "summary": "11 композиторов на каждую песню... Как создается K-POP Новости для ранних последователей",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "한 곡에 작곡가만 11명… K-POP은 어떻게 만들어질까 - 얼리어답터뉴스",
+          "summary": "한 곡에 작곡가만 11명… K-POP은 어떻게 만들어질까 얼리어답터뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "1ff643c3d4616a6f1b82d4991c10252cdfd661f18abbddae09088ec47f873c01": {
+      "source_url_hash": "1ff643c3d4616a6f1b82d4991c10252cdfd661f18abbddae09088ec47f873c01",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFLWI3VkRJemVkOEplRkt5S3pqM1ppeU9Cd2FCMlNQZGpkVnp4UDBZNV9jXzM0RTlxYzlpVXhHd0hrbWdIOVR4VEFLY2JRRkswY09kalhaZFJCZDlDbkHSAWNBVV95cUxOMmM5cHdZb1hCaFpUclJHcWJ2S0Z2MDJpOEZGamhOTkVFUl9tdEpnV2J5ay1KNHQ4YU9ocDJpR0thU1VTN3h3Q0VkS1hRS3hLTUcyMlpWVkg0c3ppNHppdmdmM2s?oc=5",
+      "text_sha256": "15d38868e2b089df4ec614f0aa6261fe645d02156574da38f2f7bcecd2a9673c",
+      "source_lang": "ko",
+      "original_title": "컴백하는 노현정…'현대家 며느리' 일상도 공개? - 채널A",
+      "original_summary": "컴백하는 노현정…'현대家 며느리' 일상도 공개? 채널A",
+      "translated_at": "2027-01-02T20:03:47+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Noh Hyun-jung’s comeback… Is the daily life of the ‘modern daughter-in-law’ also revealed? - Channel A",
+          "summary": "Noh Hyun-jung’s comeback… Is the daily life of the ‘modern daughter-in-law’ also revealed? Channel A",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El regreso de Noh Hyun-jung… ¿Se revela también la vida cotidiana de la 'nuera moderna'? - Canal A",
+          "summary": "El regreso de Noh Hyun-jung… ¿Se revela también la vida cotidiana de la 'nuera moderna'? Canal A",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "卢贤正复出……“现代儿媳妇”的日常生活也被曝光了吗？ - 频道A",
+          "summary": "卢贤正复出……“现代儿媳妇”的日常生活也被曝光了吗？频道A",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "カムバックするノ・ヒョンジョン… 「現代家嫁」日常も公開？ - チャンネルA",
+          "summary": "カムバックするノ・ヒョンジョン… 「現代家嫁」日常も公開？チャンネルA",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة نوه هيون جونغ... هل تم الكشف أيضًا عن الحياة اليومية لـ \"زوجة الابن الحديثة\"؟ - القناة أ",
+          "summary": "عودة نوه هيون جونغ... هل تم الكشف أيضًا عن الحياة اليومية لـ \"زوجة الابن الحديثة\"؟ القناة أ",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение Но Хён Чжон… Раскрыта ли также повседневная жизнь «современной невестки»? - Канал А",
+          "summary": "Возвращение Но Хён Чжон… Раскрыта ли также повседневная жизнь «современной невестки»? Канал А",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "컴백하는 노현정…'현대家 며느리' 일상도 공개? - 채널A",
+          "summary": "컴백하는 노현정…'현대家 며느리' 일상도 공개? 채널A",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "b8e4f033041c8ddc478809c56d1ef022a2139f876ded915725d6e1505ee82ba1": {
+      "source_url_hash": "b8e4f033041c8ddc478809c56d1ef022a2139f876ded915725d6e1505ee82ba1",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04ekhIbzZzR1hidENkSk9NdjV5Y1Bnd1lPWHJOYjFSWjVUb21yb0xOdjhZYTQxV25DR3FpWkQ5QlFjWWhTZU1ORzRvTE43dU05U1FTZEJ3?oc=5",
+      "text_sha256": "11cbcaf74080a795c95f7c62b4ec7e6c982df1186509a61a76963e3f89a24614",
+      "source_lang": "ko",
+      "original_title": "\"앞으로 무대에서 노래는 힘들거라 생각\"…아이유, 컴백 앞두고 '충격 고백' - 위키트리",
+      "original_summary": "\"앞으로 무대에서 노래는 힘들거라 생각\"…아이유, 컴백 앞두고 '충격 고백' 위키트리",
+      "translated_at": "2027-01-02T20:03:47+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "“I think singing on stage will be difficult in the future”… IU makes 'shocking confession' ahead of comeback - Wikitree",
+          "summary": "“I think singing on stage will be difficult in the future”… IU, 'Shocking confession' ahead of comeback Wikitree",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "“Creo que cantar en el escenario será difícil en el futuro”… IU hace una 'confesión impactante' antes de su regreso - Wikitree",
+          "summary": "“Creo que cantar en el escenario será difícil en el futuro”… IU, 'Confesión impactante' antes de su regreso Wikitree",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "“我觉得以后在舞台上唱歌会很困难”……IU在复出前做出“令人震惊的告白” - Wikitree",
+          "summary": "“我认为将来在舞台上唱歌会很困难”……IU，复出前的“令人震惊的告白”维基树",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「これから舞台で歌は大変だと思う」… IU、カムバックの前に「衝撃告白」 - ウィキツリー",
+          "summary": "「これから舞台で歌は大変だと思う」… IU、カムバックの前に「衝撃告白」ウィキツリー",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "\"أعتقد أن الغناء على المسرح سيكون صعبًا في المستقبل\"... آيو تقدم \"اعترافًا صادمًا\" قبل عودتها - Wikitree",
+          "summary": "\"أعتقد أن الغناء على المسرح سيكون صعبًا في المستقبل\"... آيو، \"اعتراف صادم\" قبل عودتها Wikitree",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "«Думаю, в будущем петь на сцене будет сложно»… АйЮ делает «шокирующее признание» перед возвращением - Wikitree",
+          "summary": "«Я думаю, что петь на сцене в будущем будет сложно»… АйЮ, «Шокирующее признание» перед возвращением Wikitree",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "\"앞으로 무대에서 노래는 힘들거라 생각\"…아이유, 컴백 앞두고 '충격 고백' - 위키트리",
+          "summary": "\"앞으로 무대에서 노래는 힘들거라 생각\"…아이유, 컴백 앞두고 '충격 고백' 위키트리",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T18:30:24+09:00",
+    "ran_at": "2027-01-02T20:03:47+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 35,
     "items_examined": 35,
-    "items_translated": 2,
-    "items_reused_cached": 33,
+    "items_translated": 4,
+    "items_reused_cached": 31,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 33,
-    "cache_misses": 2,
-    "new_articles_attempted": 2,
-    "language_calls_ok": 12,
+    "cache_hits": 31,
+    "cache_misses": 4,
+    "new_articles_attempted": 4,
+    "language_calls_ok": 24,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 12,
-      "ok": 12,
+      "requests": 24,
+      "ok": 24,
       "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 12,
+          "ok": 24,
           "failed": 0,
           "disabled": false
         },

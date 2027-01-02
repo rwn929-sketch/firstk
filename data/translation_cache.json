@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T13:40:11+09:00",
+  "updated_at": "2027-01-02T14:36:50+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 131,
+  "entry_count": 132,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -8657,68 +8657,68 @@
     "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef": {
       "source_url_hash": "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef",
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNF82SW9EQXJ3ejA5aUpzU3h4WWFNcXVLUWZHa3Awck5nUTdLVDN4b3ZhQ20tX3pFMmQ3OGVrZWFwRnpjcE5nTUhmRU5HRi03ZXBXS0paMHg5Qy1rNl9jX3J4YjdOS1RtaVB4VVBNbXZMQVJ6NEdqMVdRX3ozNUEyWA?oc=5",
-      "text_sha256": "bb863508c1c78e816fdccde9ce9edca026007151d76d1c5f22d45eefce7f0a28",
+      "text_sha256": "fd99b02a1a3e7d92fc97ae20463cfcc858e5f895e50123e3d48408a8cc857234",
       "source_lang": "ko",
-      "original_title": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 - 스타뉴스",
-      "original_summary": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 스타뉴스",
-      "translated_at": "2027-01-02T09:55:03+09:00",
+      "original_title": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스",
+      "original_summary": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 스타뉴스",
+      "translated_at": "2027-01-02T14:36:50+09:00",
       "status": "translated",
       "providers": [
-        "mymemory"
+        "google_gtx"
       ],
       "failed_languages": [],
       "translations": {
         "en": {
-          "title": "[Breaking News] 'Hyundai Family Daughter-in-Law' Noh Hyun-jung Returns to Her Home Network KBS After 20 Years... Appearing on 'Okmoonah' - Star News",
-          "summary": "[Breaking News] 'Hyundai Family Daughter-in-Law' Noh Hyun-jung Returns to Her Former Home, KBS, After 20 Years... Appears on 'Okmoonah' - Star News",
+          "title": "'Modern Family Daughter-in-Law' Noh Hyun-Jeong, Comeback to KBS After 20 Years - Star News",
+          "summary": "'Modern Family Daughter-in-Law' Noh Hyun-jung, KBS comeback after 20 years Star News",
           "lang": "en",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "es": {
-          "title": "[Últimas noticias] «La nuera de la familia Hyundai», Noh Hyun-jung, regresa a su antigua casa, KBS, después de 20 años... Aparece en «Ok Moon-ah» - Star News",
-          "summary": "[Últimas noticias] «La nuera de la familia Hyundai», Noh Hyun-jung, regresa a su antigua casa, la KBS, después de 20 años... Aparece en «Okmoonah» Star News",
+          "title": "'La nuera de Modern Family' Noh Hyun-Jeong, regresa a KBS después de 20 años - Star News",
+          "summary": "'Modern Family Daughter-in-Law' Noh Hyun-jung, regreso de KBS después de 20 años Star News",
           "lang": "es",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "zh": {
-          "title": "【快讯】“现代家媳妇”卢贤贞时隔20年回归娘家 KBS……出演《玉门儿》 - Star News",
-          "summary": "【快讯】“现代家族儿媳”卢贤贞时隔 20 年重返娘家 KBS……出演《玉门儿》星闻",
+          "title": "《摩登家庭儿媳妇》卢贤正时隔20年重返KBS - 明星新闻",
+          "summary": "《摩登家庭儿媳妇》卢贤静时隔20年回归KBS 明星新闻",
           "lang": "zh",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "ja": {
-          "title": "【速報】「現代家の嫁」ノ・ヒョンジョン、20年ぶりに古巣のKBSにカムバック。『オクムナ』に出演 - スターニュース",
-          "summary": "【速報】「現代家の嫁」ノ・ヒョンジョン、20年ぶりに古巣のKBSにカムバック。『オクムナ』に出演。スターニュース",
+          "title": "「現代家の嫁」ノ・ヒョンジョン、20年ぶりの親情KBSカムバック - スターニュース",
+          "summary": "「現代家の嫁」ノ・ヒョンジョン、20年ぶりの親情KBSカムバックスターニュース",
           "lang": "ja",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "ar": {
-          "title": "[خبر عاجل] \"كنة عائلة هيونداي\" نو هيون جونغ تعود إلى بيتها الأصلي KBS بعد 20 عامًا.. وتشارك في برنامج \"أوك مون آ\" - ستار نيوز",
-          "summary": "[خبر عاجل] \"كنة عائلة هيونداي\" نو هيون جونغ تعود إلى بيتها الأصلي KBS بعد 20 عامًا.. وتشارك في برنامج \"أوك مون آ\" - ستار نيوز",
+          "title": "زوجة ابن \"العائلة الحديثة\" نوه هيون جيونغ تعود إلى قناة KBS بعد 20 عامًا - أخبار النجوم",
+          "summary": "\"زوجة ابن العائلة الحديثة\" نوه هيون جونغ، عودة قناة KBS بعد 20 عامًا - مقالات اليوم - News.tn",
           "lang": "ar",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "ru": {
-          "title": "[Экстренные новости] «Невестка семьи Хёнде» Но Хён Чжон возвращается на родной KBS спустя 20 лет... Участие в программе «Окмун А» - Star News",
-          "summary": "[Экстренные новости] «Невестка семьи Хёнде» Но Хён Чжон возвращается на родной канал KBS спустя 20 лет... Участие в программе «Окмунъа» Станьюс",
+          "title": "Невестка из «Современной семьи» Но Хён Чжон возвращается на KBS спустя 20 лет – Star News",
+          "summary": "Невестка из «Современной семьи» Но Хён Чжон, возвращение на KBS спустя 20 лет Star News",
           "lang": "ru",
-          "provider": "mymemory",
+          "provider": "google_gtx",
           "status": "ok",
           "is_original": false
         },
         "ko": {
-          "title": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 - 스타뉴스",
-          "summary": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 스타뉴스",
+          "title": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스",
+          "summary": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 스타뉴스",
           "lang": "ko",
           "provider": "original",
           "status": "original",
@@ -9445,35 +9445,107 @@
           "is_original": true
         }
       }
+    },
+    "3efd11d4eca23afcf0657ad1035884f7bb50c526c696377bcd21d396fc802335": {
+      "source_url_hash": "3efd11d4eca23afcf0657ad1035884f7bb50c526c696377bcd21d396fc802335",
+      "source_url": "https://www.koreaboo.com/news/actress-latest-update-reignites-dating-rumors-bts-member/",
+      "text_sha256": "1d3a9a4dae45404c2267d77a903d88a19850009b81aea006ba29704eef9545dd",
+      "source_lang": "en",
+      "original_title": "Actress' Latest Update Reignites Dating Rumors With BTS Member",
+      "original_summary": "An actress is receiving unexpected attention for photos she posted on social media on New Year's Day. The sight of her holding hands with an unidentified person has sparked dating…",
+      "translated_at": "2027-01-02T14:36:50+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Actress' Latest Update Reignites Dating Rumors With BTS Member",
+          "summary": "An actress is receiving unexpected attention for photos she posted on social media on New Year's Day. The sight of her holding hands with an unidentified person has sparked dating…",
+          "lang": "en",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        },
+        "es": {
+          "title": "La última actualización de la actriz reaviva los rumores de citas con un miembro de BTS",
+          "summary": "Una actriz está recibiendo atención inesperada por las fotos que publicó en las redes sociales el día de Año Nuevo. Verla cogida de la mano de una persona no identificada ha provocado una relación...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "女演员的最新更新再次引发与 BTS 成员的约会谣言",
+          "summary": "一位女演员因元旦在社交媒体上发布的照片而受到意想不到的关注。看到她与身份不明的人牵手，引发了约会……",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "女優の最新アップデートでBTSメンバーとのデートの噂が再燃",
+          "summary": "ある女優が元旦にソーシャルメディアに投稿した写真が思わぬ注目を集めている。正体不明の人物と手を繋ぐ彼女の姿をきっかけに交際が勃発…。",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "آخر تحديث للممثلة يثير شائعات المواعدة مع عضو BTS",
+          "summary": "تحظى ممثلة باهتمام غير متوقع بسبب الصور التي نشرتها على مواقع التواصل الاجتماعي في يوم رأس السنة الجديدة. وأثار مشهدها وهي تمسك بيد شخص مجهول، المواعدة…",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Последнее сообщение актрисы вновь разжигает слухи о романе с участником BTS",
+          "summary": "Актриса неожиданно привлекла внимание к фотографиям, которые она разместила в социальных сетях в первый день Нового года. Вид того, как она держится за руки с неизвестным человеком, спровоцировал свидания…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "여배우의 최신 업데이트로 방탄소년단 멤버와의 데이트 루머가 다시 불거졌다.",
+          "summary": "한 여배우가 설날 SNS에 올린 사진으로 뜻밖의 주목을 받고 있다. 정체불명의 인물과 손을 잡고 있는 모습이 연애를 촉발하는데…",
+          "lang": "ko",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T13:40:11+09:00",
+    "ran_at": "2027-01-02T14:36:50+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 34,
     "items_examined": 34,
-    "items_translated": 8,
-    "items_reused_cached": 26,
+    "items_translated": 2,
+    "items_reused_cached": 32,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 29,
-    "cache_misses": 5,
-    "new_articles_attempted": 5,
-    "language_calls_ok": 48,
+    "cache_hits": 32,
+    "cache_misses": 2,
+    "new_articles_attempted": 2,
+    "language_calls_ok": 12,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 48,
-      "ok": 48,
+      "requests": 12,
+      "ok": 12,
       "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 48,
+          "ok": 12,
           "failed": 0,
           "disabled": false
         },

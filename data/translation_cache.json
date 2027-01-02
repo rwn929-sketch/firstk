@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T16:46:34+09:00",
+  "updated_at": "2027-01-02T17:37:19+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 139,
+  "entry_count": 143,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -7577,11 +7577,11 @@
     "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6": {
       "source_url_hash": "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6",
       "source_url": "https://sports.donga.com/ent/article/all/20270102/135304787/1",
-      "text_sha256": "b3c199090798f32b143afea0b2046a36b28eeff7d82f74db03d897b01a324afd",
+      "text_sha256": "f25d8cb9968e1203d036f07e423582775b4d133b157886e47ca167c36a388c1b",
       "source_lang": "ko",
-      "original_title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
-      "original_summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
-      "translated_at": "2027-01-02T08:02:10+09:00",
+      "original_title": "윈터, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+      "original_summary": "[스포츠동아 이정연 기자] 그룹 에스파의 윈터가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 윈터가 게스트로 출연했다.이날 익명의 제보자는 원터의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 윈터는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나. 저는 좀…",
+      "translated_at": "2027-01-02T17:37:19+09:00",
       "status": "translated",
       "providers": [
         "mymemory"
@@ -7589,56 +7589,56 @@
       "failed_languages": [],
       "translations": {
         "en": {
-          "title": "Karina always heads straight to the couch when she gets home before showering… Never the bed.",
-          "summary": "[Sports Donga, Reporter Lee Jeong-yeon] Karina from the group aespa confessed that when she returns home, she doesn't immediately shower but instead lies down on the sofa. She brought laughter with her candid remark that she only showers once a day. Karina appeared as a guest in the video titled \"[Nuisance Show] It's someone's birthday on January 1st, but I don't know who it is;\" which was released on Yoo Byung-jae's YouTube channel on the 1st. On that day, an anonymous informant revealed about Karina's usual lifestyle, saying, \"I don't think she's the type to shower right after coming home. She really likes to lie down,\" he revealed. In response, Karina said, \"It's not that I don't shower often, but there are people who shower as soon as they get home…",
+          "title": "Winter always heads to the couch before showering when she gets home… Never the bed.",
+          "summary": "[Sports Donga, Reporter Lee Jeong-yeon] Winter from the group aespa confessed that when she returns home, she doesn't immediately shower but instead lies down on the sofa. She drew laughter with her candid remark that she only showers once a day. Winter appeared as a guest in a video titled \"[Nuisance Show] It's someone's birthday on January 1st, but I don't know who it is;\" which was released on Yoo Byung-jae's YouTube channel on the 1st. On that day, an anonymous informant revealed about Winter's usual lifestyle, saying, \"I don't think she's the type to shower right after coming home. She really likes to lie down,\" he revealed. In response, Winter said, \"It's not that I don't shower often, but there are people who shower as soon as they get home. I'm a bit...",
           "lang": "en",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "es": {
-          "title": "Karina, al llegar a casa, siempre se va al sofá antes de ducharse... Nunca se va a la cama.",
-          "summary": "[Periodista Lee Jeong-yeon de Sports Donga] Karina, del grupo aespa, confesó que cuando llega a casa, no se ducha inmediatamente y se acuesta en el sofá. Su sincera afirmación de que solo se ducha una vez al día provocó risas. Karina apareció como invitada en el vídeo titulado «[Nuiso] Es mi cumpleaños el 1 de enero, pero no sé quién es», publicado el día 1 en el canal de YouTube de Yoo Byung-jae. Ese día, una fuente anónima reveló sobre los hábitos cotidianos de Karina: «No creo que sea de las que se ducha nada más llegar a casa. Le encanta tumbarse». Ante esto, Karina comentó: «No es que no me duche mucho, sino que hay gente que se ducha nada más llegar a casa...».",
+          "title": "Winter, al llegar a casa, siempre se va al sofá antes de ducharse... Nunca a la cama.",
+          "summary": "[Reportera Lee Jeong-yeon de Sports DongA] Winter, del grupo aespa, confesó que cuando llega a casa, no se ducha inmediatamente y se acuesta en el sofá. Su sincera confesión de que solo se ducha una vez al día provocó risas. Winter apareció como invitada en el vídeo titulado «[Nuiso] Es el 1 de enero, pero no sé quién cumple años», publicado el día 1 en el canal de YouTube de Yoo Byung-jae. Ese día, un informante anónimo reveló sobre los hábitos cotidianos de Winter: «No creo que se duche nada más llegar a casa. Le encanta tumbarse», reveló. A lo que Winter respondió: «No es que no me duche mucho, pero hay gente que se ducha en cuanto llega a casa. Yo soy un poco...».",
           "lang": "es",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "zh": {
-          "title": "Karina，回家后在洗漱前一定会先躺到沙发上……绝对不会躺到床上。",
-          "summary": "【体育东亚记者李贞妍】女子组合aespa的Karina坦言，她回到家后不会马上洗澡，而是会躺在沙发上。她坦率地表示自己一天只洗一次澡，引发了笑声。1月1日，通过刘炳宰的YouTube频道发布的名为“【Nuiso】1月1日是某人的生日，但不知道是谁；”的视频中，Karina作为嘉宾出镜。当天，一位匿名爆料人就Karina的日常习惯爆料称：“她好像不是一进家门就马上洗澡的那种人。她非常喜欢躺着。”对此，Karina表示：“不是说我不常洗澡，而是有些人一进家门就会马上洗澡……",
+          "title": "Winter，回家后在洗漱前一定会先躺到沙发上……绝对不能躺到床上。",
+          "summary": "【体育东亚记者李正妍】女子组合 aespa 的 Winter 坦言，她回到家后不会马上洗澡，而是会躺在沙发上。她坦率地表示自己一天只洗一次澡，引发了笑声。1月1日，通过刘炳宰的YouTube频道发布的名为“【NUI秀】1月1日是某人的生日，但不知道是谁；”的视频中，Winter作为嘉宾出镜。当天，一位匿名爆料人就Winter的日常习惯爆料称：“她好像不是一进家门就马上洗澡的那种人。她非常喜欢躺着。”对此，Winter表示：“不是说我不怎么洗澡，而是有些人一进家门就会马上洗澡。我有点……",
           "lang": "zh",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "ja": {
-          "title": "カリナ、帰宅したら洗う前に必ずソファへ…ベッドは絶対ダメ",
-          "summary": "[スポーツ東亜 イ・ジョンヨン記者] グループaespaのカリナが、家に帰ったらすぐにシャワーを浴びずにソファに横になることを告白した。シャワーは1日に1回しか浴びないという正直な発言で笑いを誘った。1日、ユ・ビョンジェのYouTubeチャンネルを通じて公開された「[ニュショー] 1月1日が誕生日なのに誰だかわからない；」というタイトルの動画に、カリナがゲストとして出演した。この日、匿名の情報提供者はカリナの普段の生活習慣について「家に帰ってすぐにシャワーを浴びるタイプではないようだ。横になるのがすごく好きなんです」と暴露した。これに対し、カリナは「あまりシャワーを浴びないんじゃなくて、家に帰ったらすぐにシャワーを浴びる人もいるじゃないですか……」と答えた。",
+          "title": "ウィンター、帰宅したら洗う前に必ずソファへ…ベッドは絶対ダメ",
+          "summary": "【スポーツ東亜 イ・ジョンヨン記者】グループaespaのウィンターが、家に帰ったらすぐに洗顔せず、ソファに横になることを告白した。シャワーは1日に1回しか浴びないという正直な発言で笑いを誘った。1日、ユ・ビョンジェのYouTubeチャンネルで公開された「[ニュショー] 1月1日が誕生日なのに誰だかわからない；」というタイトルの動画に、ウィンターがゲストとして出演した。この日、匿名の情報提供者はウィンターの普段の生活習慣について「家に帰ってすぐにシャワーを浴びるタイプではないようだ。横になるのがすごく好きなんです」と暴露した。これに対し、ウィンターは「あまり洗わないんじゃなくて、家に帰ったらすぐに洗う人もいるじゃないですか。私はちょっと…",
           "lang": "ja",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "ar": {
-          "title": "كارينا، عندما تعود إلى المنزل، تذهب إلى الأريكة دائمًا قبل الاستحمام... لا يجوز لها الذهاب إلى السرير أبدًا",
-          "summary": "[صحيفة سبورتس دونجا، مراسلة لي جونغ-يون] اعترفت كارينا من فرقة إسبا بأنها عندما تعود إلى المنزل، لا تستحم على الفور، بل تستلقي على الأريكة. أثارت ضحكًا بتصريحها الصريح بأنها تستحم مرة واحدة فقط في اليوم. ظهرت كارينا كضيفة في الفيديو بعنوان \"[نيشو] عيد ميلادي في 1 يناير، لكنني لا أعرف من هو؛\" الذي نُشر على قناة يو بيونغ جاي على اليوتيوب في الأول من الشهر. في ذلك اليوم، كشف مصدر مجهول عن عادات كارينا اليومية قائلاً: \"لا يبدو أنها تميل إلى الاستحمام فور عودتها إلى المنزل. وكشف قائلًا: \"إنها تحب الاستلقاء كثيرًا\". فردت كارينا قائلة: \"ليس الأمر أنها لا تستحم جيدًا، ولكن هناك أشخاص يستحمون فور دخولهم المنزل...",
+          "title": "وينتر، عندما تعود إلى المنزل، تذهب إلى الأريكة دائمًا قبل الاستحمام... لا تذهب إلى السرير أبدًا",
+          "summary": "[صحيفة سبورتس دونجا، الصحفية لي جونغ-يون] اعترفت وينتر من فرقة إسبا بأنها عندما تعود إلى المنزل، لا تستحم على الفور، بل تستلقي على الأريكة. أثارت ضحكًا بتصريحها الصريح بأنها تستحم مرة واحدة فقط في اليوم. ظهرت وينتر كضيفة في الفيديو بعنوان \"[نيشو] عيد ميلادي 1 يناير، لكنني لا أعرف من هو؛\" الذي نُشر عبر قناة يوب جاي على اليوتيوب في الأول من الشهر. في ذلك اليوم، كشف مصدر مجهول عن عادات وينتر اليومية قائلًا: \"لا يبدو أنها من النوع الذي يستحم فور عودته إلى المنزل. وكشف قائلاً: \"إنها تحب الاستلقاء كثيرًا\". فردت وينتر قائلة: \"ليس الأمر أنني لا أستحم جيدًا، ولكن هناك أشخاص يستحمون فور دخولهم المنزل. أما أنا...",
           "lang": "ar",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "ru": {
-          "title": "Карина, придя домой, обязательно ложится на диван, прежде чем принять душ... На кровать — ни в коем случае",
-          "summary": "[Репортер Ли Чжон Ён, Sports Donga] Карина из группы aespa призналась, что, когда она возвращается домой, она не сразу идет мыться, а ложится на диван. Она вызвала смех своим откровенным заявлением о том, что принимает душ только один раз в день. В видео под названием «[Nuis Show] У кого-то день рождения 1 января, но мы не знаем, у кого», опубликованном 1 января на YouTube-канале Ю Бён Чжэ, Карина выступила в качестве гостьи. В этот день анонимный информатор рассказал о привычках Карины: «Похоже, она не из тех, кто, придя домой, сразу идет в душ. Она очень любит лежать», — признался он. На это Карина ответила: «Дело не в том, что я не люблю мыться, просто есть люди, которые, приходя домой, сразу идут в душ...»",
+          "title": "Винтер, придя домой, обязательно ложится на диван, прежде чем принять душ... Но никогда не ложится на кровать.",
+          "summary": "[Репортер Ли Чжон Ён, Sports Donga] Уинтер из группы aespa призналась, что, когда она возвращается домой, она не сразу идет в душ, а ложится на диван. Она вызвала смех своим откровенным заявлением о том, что принимает душ только один раз в день. 1 января на YouTube-канале Ю Бён Чжэ было опубликовано видео под названием «[Nuiso] У кого-то день рождения 1 января, но мы не знаем, у кого;», в котором Винтер выступила в качестве гостьи. В этот день анонимный информатор рассказал о привычках Винтер: «Похоже, она не из тех, кто, придя домой, сразу идет в душ. Она очень любит лежать», — заявил он. На это Винтер ответила: «Дело не в том, что я плохо моюсь, просто есть люди, которые, придя домой, сразу идут в душ. Я же немного...",
           "lang": "ru",
           "provider": "mymemory",
           "status": "ok",
           "is_original": false
         },
         "ko": {
-          "title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
-          "summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
+          "title": "윈터, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
+          "summary": "[스포츠동아 이정연 기자] 그룹 에스파의 윈터가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 윈터가 게스트로 출연했다.이날 익명의 제보자는 원터의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 윈터는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나. 저는 좀…",
           "lang": "ko",
           "provider": "original",
           "status": "original",
@@ -10021,30 +10021,318 @@
           "is_original": true
         }
       }
+    },
+    "bdda26b785ead0659fb6e6565d7a1186eb90ae1e0018c32696b49b2fbf279dc4": {
+      "source_url_hash": "bdda26b785ead0659fb6e6565d7a1186eb90ae1e0018c32696b49b2fbf279dc4",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LSmdQUHBrZmdJZmoxNmsyOHpycjRUX2p6RmRtU01tX1VXNXJQMEh4Q1h1SlVQTnRzWDJtWnYyMkZlQjFySEJhWm5vdEZMY2M3UXZ6b3BjbWxlRFFPZzBmZG5nZ20?oc=5",
+      "text_sha256": "ffb9d09f92aa14b2ea8ae3c659c301068c7848415a568856576504d8a9e3ceb4",
+      "source_lang": "ko",
+      "original_title": "아이브 레이, 아이돌 집밥 향우회 - bnt뉴스",
+      "original_summary": "아이브 레이, 아이돌 집밥 향우회 bnt뉴스",
+      "translated_at": "2027-01-02T17:37:19+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "IVE's Rei, Idol Home-Cooked Meal Reunion - bntnews",
+          "summary": "IVE's Rei, Idol Home-Cooked Meal Reunion - bntnews",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Reunión de compatriotas de idols que comen comida casera: Leeseo de IVE - bntnews",
+          "summary": "Reunión de idols para hablar de la comida casera con Rei de IVE - bntnews",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "IVE的Rei，偶像家常菜同乡会 - bnt新闻",
+          "summary": "IVE的Rei，偶像家常菜同乡会 bnt新闻",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "IVEのレイ、アイドルによる「家ごはん同窓会」 - bntニュース",
+          "summary": "IVEのレイ、アイドルによる「家ごはん同窓会」bntニュース",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "ري من فرقة آيف، لقاء الأصدقاء من أجل الطعام المنزلي للأيدولز - موقع bnt الإخباري",
+          "summary": "ري من فرقة آيف، جمعية الأكلات المنزلية للأيدولز - أخبار بي إن تي",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Рэй из группы IVE, встреча земляков-айдолов за домашней едой — bntnews",
+          "summary": "Рэй из группы IVE, встреча земляков-айдолов за домашней едой bntnews",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "아이브 레이, 아이돌 집밥 향우회 - bnt뉴스",
+          "summary": "아이브 레이, 아이돌 집밥 향우회 bnt뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "0423667b9445b03be0c6b8883619f91bb12c24e0157cb0e7010cf6e03ad7bb07": {
+      "source_url_hash": "0423667b9445b03be0c6b8883619f91bb12c24e0157cb0e7010cf6e03ad7bb07",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kaEtwdmF4UkN0bDdKMzFadGk3OHJsRzlKSnlHRW5wbTVyMF92RzM5bExSNEw0V3RBak5aaWQ2VVY3UEJWU2hQdGhIUVZiTm0zUzR5ay03WWl4VFI1VlZNS1ZVZkdWVzBLRTB1ZnpqRTY?oc=5",
+      "text_sha256": "c1575e57643196ce19447fa516dab91c22412a6f6bc80cde92b5cc1648ebb12a",
+      "source_lang": "ko",
+      "original_title": "'컴백' 아이유 \"마지막 무대라 생각했다\"..건강 악화로 활동 멈췄던 진짜 이유 - SPOTV NEWS",
+      "original_summary": "'컴백' 아이유 \"마지막 무대라 생각했다\"..건강 악화로 활동 멈췄던 진짜 이유 SPOTV NEWS",
+      "translated_at": "2027-01-02T17:37:19+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "IU on her 'comeback': \"I thought it was my last performance\"... The real reason she stopped her activities due to declining health - SPOTV NEWS",
+          "summary": "IU on her 'comeback': \"I thought it was my last performance\".. The real reason she stopped her activities due to deteriorating health - SPOTV NEWS",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "IU, de regreso: «Pensé que sería mi última actuación»... La verdadera razón por la que dejó de actuar debido al deterioro de su salud - SPOTV NEWS",
+          "summary": "IU, «de regreso»: «Pensé que sería mi última actuación»... La verdadera razón por la que dejó de actuar debido al deterioro de su salud SPOTV NEWS",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "“回归”的IU：“我以为那是最后一次登台”……因健康状况恶化而暂停活动的真正原因 - SPOTV NEWS",
+          "summary": "“回归”的IU：“我以为那是最后一次登台”……因健康恶化而暂停活动的真正原因 SPOTV NEWS",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「カムバック」IU「最後のステージだと思っていた」・・健康状態の悪化で活動を休止した本当の理由 - SPOTV NEWS",
+          "summary": "「カムバック」IU「最後のステージだと思っていた」…健康状態の悪化で活動を休止した本当の理由 SPOTV NEWS",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "آيو \"اعتقدت أنها ستكون آخر حفلة لي\".. السبب الحقيقي لتوقفها عن النشاط بسبب تدهور حالتها الصحية - SPOTV NEWS",
+          "summary": "آيو \"العودة\": \"اعتقدت أنها ستكون آخر حفلة لي\".. السبب الحقيقي لتوقفها عن النشاط بسبب تدهور حالتها الصحية - SPOTV NEWS",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "«Возвращение» Айю: «Я думала, что это мое последнее выступление»... Настоящая причина, по которой она прекратила деятельность из-за ухудшения здоровья - SPOTV NEWS",
+          "summary": "«Возвращение» Айю: «Я думала, что это мое последнее выступление»... Настоящая причина прекращения деятельности из-за ухудшения здоровья SPOTV NEWS",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "'컴백' 아이유 \"마지막 무대라 생각했다\"..건강 악화로 활동 멈췄던 진짜 이유 - SPOTV NEWS",
+          "summary": "'컴백' 아이유 \"마지막 무대라 생각했다\"..건강 악화로 활동 멈췄던 진짜 이유 SPOTV NEWS",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "93473f74f722038da2acbbdc2b027a2fa814fed82039b3e8677e7b931be004c7": {
+      "source_url_hash": "93473f74f722038da2acbbdc2b027a2fa814fed82039b3e8677e7b931be004c7",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LMGhCSXhpMm5lMlFZdDRaQk9aeDZRNGM5b1E5bzRBVUZ1Ql9HbnNwTFlwREs3RXRWRnl0ZWRQTnlXdi1DWDlyUTBSTG5MSG9JVXMzVnltajNfNFB4SDRUQTZrb1hQQXdHbVBqOTlR0gFzQVVfeXFMUFB1Tms3MlBJT2Uta3BiY3FoOWhrdGZSSnBmclNfV05TMEJySW10Vlk3a1JISmdyRlFOakxQZWY4M1NwaW9YMjFrRWt0NWJtT3lHd2dXY19JZVNJdlZET0JxajM5MGF2TWlzekpKOTM4TWlZYw?oc=5",
+      "text_sha256": "a348621a3eef6aaaa8c00f660104ac58bb0ee39913037edaa3a0eadeefb888ff",
+      "source_lang": "ko",
+      "original_title": "아이유 \"마지막이라는 마음으로 공연\"… 건강 악화 딛고 컴백 소감 - 한국일보",
+      "original_summary": "아이유 \"마지막이라는 마음으로 공연\"… 건강 악화 딛고 컴백 소감 한국일보",
+      "translated_at": "2027-01-02T17:37:19+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "IU: \"I performed with the mindset that it was my last\"... Reflections on her comeback after overcoming health issues - The Korea Herald",
+          "summary": "IU, \"I performed with the mindset that it was my last\"... Reflections on her comeback after overcoming health issues - The Korea Herald",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "IU: «Actúo como si fuera la última vez»… Impresiones sobre su regreso tras superar problemas de salud - The Korea Herald",
+          "summary": "IU: «Actúo como si fuera la última vez»… Impresiones sobre su regreso tras un empeoramiento de su salud. The Korea Herald",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "IU：“以这是最后一场演出的心态来表演”……克服健康恶化问题，谈及回归感受 - 《韩国日报》",
+          "summary": "IU：“以这是最后一次的心态进行演出”……克服健康恶化，谈及回归感想——韩国日报",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "IU「これが最後だという気持ちで公演」…体調不良を乗り越えてのカムバックの感想 - 韓国日報",
+          "summary": "IU「これが最後だという気持ちで公演」…体調不良を乗り越えてのカムバックの感想 - 韓国日報",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "آيو \"أؤدي العرض وكأنها المرة الأخيرة\"... انطباعها عن عودتها بعد تدهور حالتها الصحية - صحيفة هانكوك إيلبو",
+          "summary": "آيو \"أؤدي العرض وكأنه الأخير\"... انطباعها عن عودتها بعد تدهور حالتها الصحية صحيفة هانكوك إيلبو",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Айю: «Выступаю с мыслью, что это последний раз»… Впечатления от возвращения после ухудшения состояния здоровья — Хангук Ильбо",
+          "summary": "Айю: «Выступаю с мыслью, что это мой последний концерт»… Впечатления от возвращения после ухудшения состояния здоровья. Хангук Ильбо",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "아이유 \"마지막이라는 마음으로 공연\"… 건강 악화 딛고 컴백 소감 - 한국일보",
+          "summary": "아이유 \"마지막이라는 마음으로 공연\"… 건강 악화 딛고 컴백 소감 한국일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "995a39c5255bf128ad28841bb9f37dd5a919c3af80d55a31e3e700f2a547cc85": {
+      "source_url_hash": "995a39c5255bf128ad28841bb9f37dd5a919c3af80d55a31e3e700f2a547cc85",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVdmwxU0hGMnBlaHBSRUZvbGhiazlNbGE1TWtSZkVFSGJ4Vm11SUJPWVlNWDR1VldVdl93?oc=5",
+      "text_sha256": "9350bd0481887ce72b628ab750ca0b657bdf60728cb970e3af350eead7c98015",
+      "source_lang": "ko",
+      "original_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌' 차지! 남⁠⁠⁠자 부문 12월 4주차 1위 달성 축하해요 🎉💜 - Howl.link",
+      "original_summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌' 차지! 남⁠⁠⁠자 부문 12월 4주차 1위 달성 축하해요 🎉💜 Howl.link",
+      "translated_at": "2027-01-02T17:37:19+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "BTS's Jin claims the 'throne' on Bestidol for two consecutive weeks! Congratulations on achieving 1st place in the Male category for the 4th week of December 🎉💜 - Howl.link",
+          "summary": "BTS's Jin claims the 'throne' on Bestidol for two consecutive weeks! Congratulations on achieving 1st place in the Male category for the 4th week of December 🎉💜 Howl.link",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "¡Jin de BTS ocupa el «trono» de BestIdol por segunda semana consecutiva! ¡Enhorabuena por alcanzar el primer puesto en la categoría masculina en la cuarta semana de diciembre! 🎉💜 - Howl.link",
+          "summary": "¡Jin de BTS ocupa el «trono» de Best Idol por segunda semana consecutiva! ¡Enhorabuena por haber alcanzado el primer puesto en la categoría masculina en la cuarta semana de diciembre! 🎉💜 Howl.link",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "防弹少年团的 JIN 连续两周在 Bestidol 蝉联“宝座”！恭喜您在12月第4周的男子组排名中夺得第1名 🎉💜 - Howl.link",
+          "summary": "防弹少年团的 Jin 连续两周在 Bestidol 蝉联“宝座”！恭喜他在12月第4周荣登男子组榜首 🎉💜 Howl.link",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BTSのジン、ベストアイドルで2週連続「王座」を獲得！男性部門で12月第4週の1位達成、おめでとうございます 🎉💜 - Howl.link",
+          "summary": "BTSのジン、ベストアイドルで2週連続「王座」を獲得！男性部門で12月第4週の1位達成、おめでとうございます 🎉💜 Howl.link",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "جين من فرقة BTS يحتل \"المركز الأول\" في تصنيف \"أفضل أيدول\" لأسبوعين متتاليين! تهانينا على حصوله على المركز الأول في فئة الذكور في الأسبوع الرابع من شهر ديسمبر 🎉💜 - Howl.link",
+          "summary": "جين من فرقة BTS يحتل \"العرش\" في تصنيف \"أفضل آيدول\" لأسبوعين متتاليين! تهانينا على حصوله على المركز الأول في فئة الذكور في الأسبوع الرابع من شهر ديسمبر 🎉💜 Howl.link",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Джин из BTS занимает «трон» в рейтинге BestIdol 2 недели подряд! Поздравляем с 1-м местом в категории «Мужчины» за 4-ю неделю декабря 🎉💜 - Howl.link",
+          "summary": "Джин из BTS занимает «трон» в рейтинге Best Idol 2 недели подряд! Поздравляем с 1-м местом в категории «Мужчины» за 4-ю неделю декабря 🎉💜 Howl.link",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌' 차지! 남⁠⁠⁠자 부문 12월 4주차 1위 달성 축하해요 🎉💜 - Howl.link",
+          "summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌' 차지! 남⁠⁠⁠자 부문 12월 4주차 1위 달성 축하해요 🎉💜 Howl.link",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T16:46:34+09:00",
+    "ran_at": "2027-01-02T17:37:19+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 34,
     "items_examined": 34,
-    "items_translated": 1,
-    "items_reused_cached": 33,
+    "items_translated": 5,
+    "items_reused_cached": 29,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 33,
-    "cache_misses": 1,
-    "new_articles_attempted": 1,
-    "language_calls_ok": 6,
+    "cache_hits": 29,
+    "cache_misses": 5,
+    "new_articles_attempted": 5,
+    "language_calls_ok": 30,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 9,
-      "ok": 6,
+      "requests": 33,
+      "ok": 30,
       "failed": 3,
       "by_provider": {
         "google_gtx": {
@@ -10055,7 +10343,7 @@
         },
         "mymemory": {
           "requests": 0,
-          "ok": 6,
+          "ok": 30,
           "failed": 0,
           "disabled": false
         }

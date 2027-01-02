@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T17:37:19+09:00",
+  "updated_at": "2027-01-02T18:30:24+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 143,
+  "entry_count": 145,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -10309,41 +10309,185 @@
           "is_original": true
         }
       }
+    },
+    "e6f7f9cb74c2a2df0a8f4b2a814b2046d5c8dc879cea80779041f01fcb935b58": {
+      "source_url_hash": "e6f7f9cb74c2a2df0a8f4b2a814b2046d5c8dc879cea80779041f01fcb935b58",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305418/1",
+      "text_sha256": "b5d055611d062d1d2d642061cac3435840a299f823a8307e9555ebc7f6258f0c",
+      "source_lang": "ko",
+      "original_title": "트와이스 쯔위도 JYP 떠나나…자필 편지 \"개인 활동 시작\" [종합]",
+      "original_summary": "[동아닷컴 정희연 기자]그룹 트와이스(TWICE) 멤버 쯔위가 새해를 맞아 새로운 행보를 예고했다.쯔위는 1일 새벽 자신의 SNS를 통해 한국어와 중국어로 작성한 자필 편지를 공개했다. 그는 \"지금까지 여러분이 보내 주신 사랑은 저에게 정말 큰 힘이 되었고 다양한 일에 도전할 수 있는 많은 용기를 주었어요\"라며 \"그동안 마음속에 담아 두었던 이야기가 있는데, 새해를 맞아 여러분께 직접 전해 드리고 싶어요\"라고 말문을 열었다.2012년 11월 한국에 와 2015년 트와이스로 데뷔한 쯔위는 지난 14년간의 여정을 돌아봤다. 그는 \"지…",
+      "translated_at": "2027-01-02T18:30:24+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Is Twice Tzuyu leaving JYP? Handwritten letter “Starting personal activities” [Comprehensive]",
+          "summary": "[Dong-A.com Reporter Jeong Hee-yeon] Tzuyu, a member of the group TWICE, announced a new move to welcome the new year. Tzuyu released a handwritten letter written in Korean and Chinese through her SNS in the early morning of the 1st. He began by saying, \"The love you have given me so far has been a great strength to me and given me a lot of courage to take on various challenges. There is a story I have kept in my heart, and I want to tell it to you in person as we welcome the new year.\" Tzuyu, who came to Korea in November 2012 and debuted as a member of Twice in 2015, looked back on her journey over the past 14 years. He said, “Ji…",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "¿Twice Tzuyu dejará JYP? Carta manuscrita “Inicio de actividades personales” [Integral]",
+          "summary": "[Reportero de Dong-A.com, Jeong Hee-yeon] Tzuyu, miembro del grupo TWICE, anunció un nuevo movimiento para dar la bienvenida al nuevo año. Tzuyu publicó una carta escrita a mano en coreano y chino a través de sus redes sociales en la madrugada del día 1. Comenzó diciendo: \"El amor que me han brindado hasta ahora ha sido una gran fortaleza para mí y me ha dado mucho coraje para afrontar diversos desafíos. Hay una historia que he guardado en mi corazón y quiero contársela en persona mientras damos la bienvenida al nuevo año\". Tzuyu, quien llegó a Corea en noviembre de 2012 y debutó como miembro de Twice en 2015, recordó su viaje de los últimos 14 años. Él dijo: “Ji…",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Twice子瑜要离开JYP了吗？手写信“开始个人活动”[综合]",
+          "summary": "[Dong-A.com 记者 郑熙妍] TWICE成员子瑜宣布了迎接新年的新举动。子瑜1日凌晨通过自己的SNS公开了一封用韩文和中文写的手写信。他首先说道：“你们迄今为止给予我的爱给了我很大的力量，给了我很大的勇气去接受各种挑战。有一个故事我一直藏在心里，我想在迎接新年的时候亲自告诉你们。” 2012年11月来到韩国，2015年以TWICE成员身份出道的子瑜回顾了过去14年的历程。他说：“吉……",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "TWICE ツウィもJYP出発…手書きの手紙「個人活動開始」【総合】",
+          "summary": "グループTWICE（TWICE）メンバーのツウィが新年を迎え、新しい歩みを予告した。彼は「今まで皆さんが送ってくださった愛は私に本当に大きな力になり、様々なことに挑戦できる多くの勇気を与えました」とし「これまで心の中に入れておいた話がありますが、新年を迎えて皆さんに直接お伝えしたいと思います」と語りました。2012年11月1日14年間の旅を振り返った。彼は「…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "هل تغادر توايس تزويو وكالة JYP؟ رسالة مكتوبة بخط اليد \"بدء الأنشطة الشخصية\" [شامل]",
+          "summary": "[مراسل Dong-A.com جيونج هي يون] أعلنت تزويو، عضوة فرقة TWICE، عن خطوة جديدة للترحيب بالعام الجديد. أصدرت Tzuyu رسالة مكتوبة بخط اليد مكتوبة باللغتين الكورية والصينية عبر موقع التواصل الاجتماعي الخاص بها في الصباح الباكر من اليوم الأول. بدأ بالقول: \"الحب الذي قدمتموه لي حتى الآن كان بمثابة قوة كبيرة بالنسبة لي ومنحني الكثير من الشجاعة لمواجهة التحديات المختلفة. هناك قصة احتفظت بها في قلبي، وأريد أن أرويها لكم شخصيًا ونحن نرحب بالعام الجديد\". تزويو، التي أتت إلى كوريا في نوفمبر 2012 وظهرت لأول مرة كعضوة في فرقة Twice في عام 2015، استعادت ذكريات رحلتها على مدار الـ 14 عامًا الماضية. وقال: \"جي...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Twice Цзыюй покидает JYP? Рукописное письмо «Начало личной деятельности» [Комплексное]",
+          "summary": "[Репортер Dong-A.com Чон Хи Ён] Цзыюй, участница группы TWICE, объявила о новом шаге в честь нового года. Ранним утром 1 числа Цзыюй опубликовала рукописное письмо на корейском и китайском языках через свою социальную сеть. Он начал со слов: «Любовь, которую вы мне до сих пор давали, придала мне огромную силу и придала мне много смелости для решения различных задач. Есть история, которую я храню в своем сердце, и я хочу рассказать ее вам лично, когда мы приветствуем новый год». Цзыюй, приехавшая в Корею в ноябре 2012 года и дебютировавшая в составе Twice в 2015 году, вспомнила свой путь за последние 14 лет. Он сказал: «Джи…",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "트와이스 쯔위도 JYP 떠나나…자필 편지 \"개인 활동 시작\" [종합]",
+          "summary": "[동아닷컴 정희연 기자]그룹 트와이스(TWICE) 멤버 쯔위가 새해를 맞아 새로운 행보를 예고했다.쯔위는 1일 새벽 자신의 SNS를 통해 한국어와 중국어로 작성한 자필 편지를 공개했다. 그는 \"지금까지 여러분이 보내 주신 사랑은 저에게 정말 큰 힘이 되었고 다양한 일에 도전할 수 있는 많은 용기를 주었어요\"라며 \"그동안 마음속에 담아 두었던 이야기가 있는데, 새해를 맞아 여러분께 직접 전해 드리고 싶어요\"라고 말문을 열었다.2012년 11월 한국에 와 2015년 트와이스로 데뷔한 쯔위는 지난 14년간의 여정을 돌아봤다. 그는 \"지…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "ff12988099c909ebb44a5cb043f0035562a8ce37420605ef57b751e7382cb5c0": {
+      "source_url_hash": "ff12988099c909ebb44a5cb043f0035562a8ce37420605ef57b751e7382cb5c0",
+      "source_url": "https://isplus.com/article/view/isp202701020039",
+      "text_sha256": "88795ea10c05924f1db0e848daffafcdb623ced42ff7132bdfe52ca0bc4839c8",
+      "source_lang": "ko",
+      "original_title": "젤리피쉬 신인 앤무아, 트레일러 1200만 뷰 돌파…14일 데뷔",
+      "original_summary": "젤리피쉬엔터테인먼트 신인 걸그룹 앤무아가 데뷔 전부터 1200만 뷰가 넘는 트레일러 조회수를 기록하며 눈길을 끈다.앤무아는 오는 14일 오후 6시 첫 번째 싱글 앨범 '캐비어'를 발매한다. 유온, 나탈리, 세린, 티야, 나라로 구성된 5인조로, 연습실 실루엣과 팝송 커버, 키치한 영상미의 트레일러 등을 순차 공개하며 기존 신인 프로모션과 결을 달리했다. 멤버별 개성도 앞세웠다. 유온은 몽환적 분위기, 나탈리는 도발적 표현력, 세린은 청순·시크, 티야는 자유분방한 카리스마, 나라는 발랄한 매력을 각각 드러냈다. 데뷔 앨범명과 연계한…",
+      "translated_at": "2027-01-02T18:30:24+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Jellyfish newcomer Annmua, trailer exceeds 12 million views... Debut on the 14th",
+          "summary": "Jellyfish Entertainment's new girl group Ann Mua is attracting attention, recording over 12 million trailer views even before her debut. Ann Mua will release her first single album 'Caviar' at 6 PM on the 14th. The five-member group, consisting of Yuon, Natalie, Serin, Tiya, and Nara, differed from existing rookie promotions by sequentially releasing practice room silhouettes, pop song covers, and kitschy visual trailers. Each member's individuality was also highlighted. Yuon showed a dreamy atmosphere, Natalie showed off her provocative expressiveness, Serin showed innocence and chicness, Tiya showed off her free-spirited charisma, and Nara showed off her youthful charm. In connection with the debut album name...",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "La recién llegada de Jellyfish, Annmua, el tráiler supera los 12 millones de visitas... Debuta el día 14",
+          "summary": "El nuevo grupo femenino de Jellyfish Entertainment, Ann Mua, está atrayendo la atención, registrando más de 12 millones de vistas de avances incluso antes de su debut. Ann Mua lanzará su primer álbum sencillo 'Caviar' a las 6 p.m. del día 14. El grupo de cinco miembros, formado por Yuon, Natalie, Serin, Tiya y Nara, se diferenciaba de las promociones de novatos existentes al lanzar secuencialmente siluetas de salas de práctica, versiones de canciones pop y avances visuales cursis. También se destacó la individualidad de cada miembro. Yuon mostró una atmósfera de ensueño, Natalie mostró su provocativa expresividad, Serin mostró inocencia y elegancia, Tiya mostró su carisma de espíritu libre y Nara mostró su encanto juvenil. En relación con el nombre del álbum debut...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "水母新人Annmua，预告片观看次数突破1200万……14日首秀",
+          "summary": "Jellyfish Entertainment 的新女团 Ann Mua 备受关注，出道前预告片观看次数就超过 1200 万次。 Ann Mua将于14日下午6点发行首张单曲专辑《Caviar》。由 Yuon、Natalie、Serin、Tiya 和 Nara 组成的五人组合与现有的新人促销活动不同，依次发布了练习室剪影、流行歌曲封面和俗气的视觉预告片。每个成员的个性也被凸显出来。 Yuon展现梦幻气息，Natalie展现挑衅表现力，Serin展现纯真潇洒，Tiya展现自由奔放的魅力，Nara展现青春魅力。与首张专辑的名称有关...",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "ゼリーフィッシュ新人アンムア、トレーラー1200万ビュー突破… 14日デビュー",
+          "summary": "ゼリーフィッシュエンターテイメント新人ガールズグループアンムアがデビュー前から1200万ビューを超えるトレーラーヒット数を記録して注目を集める。ユオン、ナタリー、セリン、ティヤ、国で構成された5人組で、練習室のシルエットとポップソングカバー、キッチした映像美のトレーラーなどを順次公開し、既存の新人プロモーションと結び違った。メンバー別の個性も前に立てた。ユオンは夢幻的雰囲気、ナタリーは挑発的表現力、セリンは清純・シック、ティヤは自由奔放なカリスマ、国は若々しい魅力をそれぞれ表わした。デビューアルバム名と連携した…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "الوافد الجديد Jellyfish Annmua، المقطع الدعائي يتجاوز 12 مليون مشاهدة... سيظهر لأول مرة في الرابع عشر من الشهر الجاري",
+          "summary": "تجذب فرقة الفتيات الجديدة Ann Mua التابعة لشركة Jellyfish Entertainment الانتباه، حيث سجلت أكثر من 12 مليون مشاهدة للفيديو الترويجي حتى قبل ظهورها لأول مرة. ستصدر Ann Mua ألبومها الفردي الأول \"Caviar\" في الساعة 6 مساءً يوم 14. اختلفت المجموعة المكونة من خمسة أعضاء، والتي تتألف من يوون وناتالي وسيرين وتيا ونارا، عن العروض الترويجية الحالية من خلال الإصدار التسلسلي للصور الظلية لغرفة التدريب وأغلفة أغاني البوب ​​والمقاطع الدعائية المرئية. كما تم تسليط الضوء على شخصية كل عضو. أظهرت يوون جوًا حالمًا، وأظهرت ناتالي تعبيرها الاستفزازي، وأظهرت سيرين البراءة والأناقة، وأظهرت تيا جاذبيتها المفعمة بالحيوية، وأظهرت نارا سحرها الشبابي. فيما يتعلق باسم الألبوم الأول ...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Медуза-новичок Annmua, трейлер превысил 12 миллионов просмотров... Дебют 14 числа",
+          "summary": "Новая женская группа Ann Mua от Jellyfish Entertainment привлекает внимание, записав более 12 миллионов просмотров трейлера еще до своего дебюта. Энн Муа выпустит свой первый сингл «Caviar» в 18:00 14 числа. Группа из пяти человек, состоящая из Юона, Натали, Серин, Тии и Нары, отличалась от существующих промоушенов-новичков тем, что последовательно выпускала силуэты тренировочных комнат, каверы на поп-песни и китчевые визуальные трейлеры. Также была подчеркнута индивидуальность каждого участника. Юон продемонстрировала мечтательную атмосферу, Натали продемонстрировала свою провокационную выразительность, Серин продемонстрировала невинность и шик, Тия продемонстрировала свою свободолюбивую харизму, а Нара продемонстрировала свое юношеское обаяние. В связи с названием дебютного альбома...",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "젤리피쉬 신인 앤무아, 트레일러 1200만 뷰 돌파…14일 데뷔",
+          "summary": "젤리피쉬엔터테인먼트 신인 걸그룹 앤무아가 데뷔 전부터 1200만 뷰가 넘는 트레일러 조회수를 기록하며 눈길을 끈다.앤무아는 오는 14일 오후 6시 첫 번째 싱글 앨범 '캐비어'를 발매한다. 유온, 나탈리, 세린, 티야, 나라로 구성된 5인조로, 연습실 실루엣과 팝송 커버, 키치한 영상미의 트레일러 등을 순차 공개하며 기존 신인 프로모션과 결을 달리했다. 멤버별 개성도 앞세웠다. 유온은 몽환적 분위기, 나탈리는 도발적 표현력, 세린은 청순·시크, 티야는 자유분방한 카리스마, 나라는 발랄한 매력을 각각 드러냈다. 데뷔 앨범명과 연계한…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T17:37:19+09:00",
+    "ran_at": "2027-01-02T18:30:24+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 34,
-    "items_examined": 34,
-    "items_translated": 5,
-    "items_reused_cached": 29,
+    "items_in_feed": 35,
+    "items_examined": 35,
+    "items_translated": 2,
+    "items_reused_cached": 33,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 29,
-    "cache_misses": 5,
-    "new_articles_attempted": 5,
-    "language_calls_ok": 30,
+    "cache_hits": 33,
+    "cache_misses": 2,
+    "new_articles_attempted": 2,
+    "language_calls_ok": 12,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 33,
-      "ok": 30,
-      "failed": 3,
+      "requests": 12,
+      "ok": 12,
+      "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 0,
-          "failed": 3,
-          "disabled": true
+          "ok": 12,
+          "failed": 0,
+          "disabled": false
         },
         "mymemory": {
           "requests": 0,
-          "ok": 30,
+          "ok": 0,
           "failed": 0,
           "disabled": false
         }

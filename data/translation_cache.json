@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T08:02:10+09:00",
+  "updated_at": "2027-01-02T08:59:42+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 108,
+  "entry_count": 112,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -7789,41 +7789,329 @@
           "is_original": true
         }
       }
+    },
+    "0222a36da163e701e6047ac3f067a1cf13a1479007e8c277f2fb0b4fe726b030": {
+      "source_url_hash": "0222a36da163e701e6047ac3f067a1cf13a1479007e8c277f2fb0b4fe726b030",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135304915/1",
+      "text_sha256": "cb383606cc13b222252d5c66fb644cbbd382680e6d1b9c093517019b46f9e903",
+      "source_lang": "ko",
+      "original_title": "리센느, 한 끼에 110만 원…대표가 개인카드 긁었다 (전참시)",
+      "original_summary": "[스포츠동아 이정연 기자] 그룹 리센느가 대만 가오슝에서 한 끼에 110만 원에 달하는 초호화 코스 요리를 대접받는다.2일 방송되는 MBC '전지적 참견 시점'에서는 글로벌 시상식 참석을 위해 가오슝을 찾은 리센느의 일상이 공개된다.리센느는 공항에서부터 현지 인기를 실감한다. 길거리에서도 멤버들을 알아본 팬들의 발길이 이어지면서 즉석 팬미팅이 펼쳐진다.지난 한 해 쉼 없이 달려온 멤버들을 위해 '꾸대표'는 레스토랑에서 통 크게 개인카드를 꺼내 든다. 한 끼 식사 비용만 무려 110만 원. 난생처음 접하는 초호화 코스 요리에 멤버들…",
+      "translated_at": "2027-01-02T08:59:42+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Resene, 1.1 million won per meal... The CEO swiped his personal card (in full attendance)",
+          "summary": "[Sports Donga Reporter Lee Jeong-yeon] Group Resene is treated to a luxurious course meal worth 1.1 million won per meal in Kaohsiung, Taiwan. In MBC's 'Point of Omniscient Interfere', which airs on the 2nd, Resene's daily life, which visited Kaohsiung to attend a global awards ceremony, is revealed. Resene feels local popularity right from the airport. An impromptu fan meeting takes place as fans who recognize the members even on the street continue to come. Representative Kku takes out a large personal card at the restaurant for the members who have been running tirelessly over the past year. One meal alone costs a whopping 1.1 million won. The members were treated to an ultra-luxurious course meal that they had never experienced before...",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Resene, 1,1 millones de wones por comida... El CEO pasó su tarjeta personal (en plena asistencia)",
+          "summary": "[Reportero de deportes Donga Lee Jeong-yeon] El grupo Resene disfruta de un lujoso plato de comida valorado en 1,1 millones de wones por comida en Kaohsiung, Taiwán. En 'Point of Omniscient Interfere' de MBC, que se transmite el día 2, se revela la vida diaria de Resene, que visitó Kaohsiung para asistir a una ceremonia de premios mundial. Resene siente la popularidad local desde el aeropuerto. Se lleva a cabo una reunión de fans improvisada mientras los fanáticos que reconocen a los miembros incluso en la calle continúan viniendo. El representante Kku saca una tarjeta personal grande en el restaurante para los miembros que han estado corriendo incansablemente durante el año pasado. Una sola comida cuesta la friolera de 1,1 millones de wones. Los miembros disfrutaron de un plato de comida ultralujosa que nunca antes habían experimentado...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Resene，每餐110万韩元...CEO刷个人卡（全勤）",
+          "summary": "[东亚体育记者 李正妍] Resene集团在台湾高雄享受了一顿价值110万韩元的豪华套餐。 2日播出的MBC《全知干涉点》中，揭露了雷塞内前往高雄参加全球颁奖典礼的日常生活。 Resene 从机场就感受到了当地的受欢迎程度。甚至在街上也能认出成员的粉丝不断涌来，临时举行的粉丝见面会开始了。 Kku代表在餐厅里为一年来孜孜不倦奔跑的会员们拿出了一张大的个人卡。仅一顿饭就花费了110万韩元。成员们享受了从未体验过的超豪华套餐……",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "リーセンヌ、一食に110万ウォン…代表が個人カード掻いた（前参時）",
+          "summary": "グループリセンヌが台湾の高雄で一食に110万ウォンに達する超豪華コース料理をおもてなしする。路上でもメンバーたちを調べたファンたちの足が続いて即座にファンミーティングが繰り広げられる。一食食事費用だけなんと110万ウォン。生まれ初めて接する超豪華コース料理にメンバーたち…",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "ريسيني، 1.1 مليون وون لكل وجبة... قام الرئيس التنفيذي بتمرير بطاقته الشخصية (بحضور كامل)",
+          "summary": "[مراسل دونجا الرياضي لي جيونج يون] مجموعة ريسين تحصل على وجبة فاخرة بقيمة 1.1 مليون وون لكل وجبة في كاوشيونغ، تايوان. في برنامج \"Point of Omniscient Interfere\" على قناة MBC، والذي يُبث في اليوم الثاني، تم الكشف عن حياة ريسيني اليومية، التي زارت كاوشيونغ لحضور حفل توزيع جوائز عالمي. يشعر ريسيني بالشعبية المحلية مباشرة من المطار. يتم عقد اجتماع مرتجل للمعجبين مع استمرار قدوم المعجبين الذين يتعرفون على الأعضاء حتى في الشارع. يقوم الممثل Kku بإخراج بطاقة شخصية كبيرة في المطعم للأعضاء الذين عملوا بلا كلل خلال العام الماضي. وجبة واحدة وحدها تكلف 1.1 مليون وون. لقد حصل الأعضاء على وجبة طعام فاخرة للغاية لم يسبق لهم تجربتها من قبل...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Резене, 1,1 млн вон за обед... Генеральный директор стащил личную карточку (при полной явке)",
+          "summary": "[Спортивный репортер Donga Ли Чон Ён] Группу Резене угощают роскошным обедом стоимостью 1,1 миллиона вон за обед в Гаосюне, Тайвань. В программе MBC «Точка всеведущего вмешательства», которая выйдет в эфир 2-го числа, раскрывается повседневная жизнь Резене, которая посетила Гаосюн для участия в церемонии вручения мировых наград. Резене чувствует местную популярность прямо из аэропорта. Происходит импровизированная фан-встреча, поскольку фанаты, которые узнают участников даже на улице, продолжают приходить. Представитель Кку достает в ресторане большую персональную карточку для участников, которые неустанно бегали в течение прошлого года. Один только прием пищи обходится в колоссальные 1,1 миллиона вон. Участников угостили ультра-роскошным обедом, которого они никогда раньше не пробовали...",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "리센느, 한 끼에 110만 원…대표가 개인카드 긁었다 (전참시)",
+          "summary": "[스포츠동아 이정연 기자] 그룹 리센느가 대만 가오슝에서 한 끼에 110만 원에 달하는 초호화 코스 요리를 대접받는다.2일 방송되는 MBC '전지적 참견 시점'에서는 글로벌 시상식 참석을 위해 가오슝을 찾은 리센느의 일상이 공개된다.리센느는 공항에서부터 현지 인기를 실감한다. 길거리에서도 멤버들을 알아본 팬들의 발길이 이어지면서 즉석 팬미팅이 펼쳐진다.지난 한 해 쉼 없이 달려온 멤버들을 위해 '꾸대표'는 레스토랑에서 통 크게 개인카드를 꺼내 든다. 한 끼 식사 비용만 무려 110만 원. 난생처음 접하는 초호화 코스 요리에 멤버들…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "b328918366a23e048f62f0b89eb0ffc7994ee200e41afecfdbd489dd804095c4": {
+      "source_url_hash": "b328918366a23e048f62f0b89eb0ffc7994ee200e41afecfdbd489dd804095c4",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GVGJkVkN5NkJJZEk2MDRxb0N5aDB3VDFfc25FdTMtSmZIY1FkTVdIYmx0bjB5ZFlXRHloNC1pM1BscFNPY2tIWEYzcw?oc=5",
+      "text_sha256": "5e65e1842d25b42d3571555cea27b77ece6be7e92728f9e77a5e14aac31a66ae",
+      "source_lang": "ko",
+      "original_title": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 - 재경일보",
+      "original_summary": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 재경일보",
+      "translated_at": "2027-01-02T08:59:42+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Fin.K.L. comeback after 22 years... Stars born in the year of the Sheep begin their New Year activities - Financial Times",
+          "summary": "Fin.K.L. comeback after 22 years... Sheep stars start new year activities Jaekyung Ilbo",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Fin.K.L. regreso después de 22 años... Las estrellas nacidas en el año de la Oveja inician sus actividades de Año Nuevo - Financial Times",
+          "summary": "Fin.K.L. regreso después de 22 años... Las estrellas de Sheep comienzan las actividades de año nuevo Jaekyung Ilbo",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "芬·K.L.时隔22年卷土重来……羊年明星开启新年活动 - 金融时报",
+          "summary": "芬·K.L. 22年后回归...羊明星开始新年活动 在京日报",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "ピンクル22年ぶりにカムバック…ヤンバンドスターの新年活動への突入 - ジェギョン日報",
+          "summary": "ピンクル22年ぶりにカムバック…ヤンバンドスター新年活動突入ジェギョンイルボ",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "فين.ك.ل. عودة بعد 22 عاماً.. النجوم الذين ولدوا في عام الخروف يبدأون نشاطهم في العام الجديد - فايننشال تايمز",
+          "summary": "فين.ك.ل. العودة بعد 22 عامًا... نجوم الأغنام يبدأون أنشطة العام الجديد Jaekyung Ilbo",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Фин.К.Л. возвращение через 22 года... Звезды, рожденные в год Овцы, начинают новогоднюю деятельность - Financial Times",
+          "summary": "Фин.К.Л. возвращение спустя 22 года... Звезды-овцы начинают новогодние мероприятия Джэкён Ильбо",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 - 재경일보",
+          "summary": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 재경일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "189692b67d8db10d5b7a5a72e02f2a1f54b29ed1bd695f7b28b925573b54067a": {
+      "source_url_hash": "189692b67d8db10d5b7a5a72e02f2a1f54b29ed1bd695f7b28b925573b54067a",
+      "source_url": "https://isplus.com/article/view/isp202701020001",
+      "text_sha256": "336ceb9912da8d6a726c3b59dfe7de8d1f83e9df99a219cebb56684dd5edcdda",
+      "source_lang": "ko",
+      "original_title": "2027년에도 이어지는 엄지성의 상승세…리그 8호 골·5G 연속 공격포인트",
+      "original_summary": "해가 바뀌어도 엄지성(24·스완지 시티)의 기세는 꺾이지 않았다. 새해 첫 경기부터 골망을 흔들며 팀에 승리를 안겼다.엄지성은 2일(한국시간) 영국 웨일스 스완지의 스완지닷컴 스타디움에서 열린 2026~27 잉글랜드 챔피언십(2부리그) 25라운드 찰턴 애슬레틱과의 홈 경기에서 쐐기 골을 터뜨리며 팀의 3-1 승리를 이끌었다.왼쪽 측면 공격수로 선발 출전한 엄지성은 팀이 2-1로 앞선 전반 추가시간 해결사로 나섰다. 필립 리사의 패스를 받은 엄지성은 페널티지역 왼쪽에서 개인기로 상대 수비수 타일러 빈던을 따돌린 뒤 오른발 감아차기로…",
+      "translated_at": "2027-01-02T08:59:42+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Uhm Ji-seong’s upward trend continues into 2027… League's 8th goal and 5G consecutive attack points",
+          "summary": "Even as the year changed, Uhm Seong (24, Swansea City)’s momentum did not break. From the first game of the new year, he shook the net and gave the team victory. Ji-seong Um led the team to a 3-1 victory by scoring a key goal in the home game against Charlton Athletic in the 25th round of the 2026-27 English Championship (Second Division) held at Swansea.com Stadium in Swansea, Wales, England on the 2nd (Korean time). Uhm Ji-seong, who started as a left wing attacker, was the solution in extra time in the first half with the team leading 2-1. I went out. After receiving Philip Lisa's pass, Uhm Seong beat opposing defender Tyler Bindon with a personal move from the left side of the penalty area and then kicked with his right foot...",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "La tendencia ascendente de Uhm Ji-seong continúa en 2027... El octavo gol de la liga y los puntos de ataque 5G consecutivos",
+          "summary": "Incluso cuando el año cambió, el impulso de Uhm Seong (24 años, Swansea City) no se rompió. Desde el primer partido del nuevo año sacudió la red y le dio la victoria al equipo. Ji-seong Um llevó al equipo a una victoria por 3-1 al anotar un gol clave en el partido en casa contra el Charlton Athletic en la ronda 25 del Campeonato de Inglaterra 2026-27 (Segunda División) celebrado en el estadio Swansea.com en Swansea, Gales, Inglaterra, el día 2 (hora coreana). Uhm Ji-seong, que empezó como atacante por la banda izquierda, fue la solución en la prórroga de la primera parte con el equipo ganando 2-1. Salí. Después de recibir el pase de Philip Lisa, Uhm Seong venció al defensa contrario Tyler Bindon con un movimiento personal desde el lado izquierdo del área penal y luego pateó con el pie derecho...",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "严志成的上升趋势持续到2027年……联赛第8个进球和5G连续攻击点",
+          "summary": "即使岁月更迭，严成（24岁，斯旺西城）的势头也没有中断。从新年第一场比赛开始，他就震动网，送给球队胜利。韩国时间2日（韩国时间）在英格兰威尔士斯旺西的Swansea.com体育场举行的2026-27赛季英格兰锦标赛（乙级）第25轮比赛中，严智成在主场对阵查尔顿竞技的比赛中攻入关键进球，带领球队以3比1获胜。首发左翼攻击手严志成在上半场加时赛中攻入一球，球队2-1领先。我出去了。接到菲利普·丽莎的传球后，严成在禁区左侧以个人动作击败了对方后卫泰勒·宾顿，然后用右脚踢了……",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "2027年にも続く親指性の上昇傾向…リーグ8号ゴール・5G連続攻撃ポイント",
+          "summary": "年が変わっても親指城（２４・スウォンジーシティ）の勢いは崩れなかった。新年の最初の試合からゴールネットを振ってチームに勝利を与えた。 3-1の勝利を率いた。フィリップ・リサのパスを受けた親指城はペナルティエリア左から個人機で相手ディフェンダータイラー・ビンドンを撤回した後、右足巻き蹴りで…。",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "يستمر الاتجاه التصاعدي لأوم جي سيونغ حتى عام 2027... الهدف الثامن في الدوري ونقاط الهجوم 5G المتتالية",
+          "summary": "حتى مع تغير العام، لم ينكسر زخم أوم سيونج (24 عامًا، سوانزي سيتي). ومن أول مباراة في العام الجديد هز الشباك ومنح الفريق الفوز. قاد جي سيونغ أوم الفريق للفوز بنتيجة 3-1 بتسجيله هدفًا رئيسيًا في مباراة الذهاب ضد تشارلتون أثليتيك في الجولة 25 من البطولة الإنجليزية 2026-27 (القسم الثاني) التي أقيمت على ملعب Swansea.com في سوانزي، ويلز، إنجلترا في اليوم الثاني (بالتوقيت الكوري). أوم جي سيونغ، الذي بدأ كمهاجم أيسر، كان هو الحل في الوقت الإضافي في الشوط الأول حيث تقدم الفريق 2-1. خرجت. بعد حصوله على تمريرة فيليب ليزا، تغلب أوم سيونج على مدافع الخصم تايلر بيندون بتحرك شخصي من الجانب الأيسر لمنطقة الجزاء ثم ركل بقدمه اليمنى...",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Тенденция к росту Ом Джисона продолжится и в 2027 году… 8-й гол в лиге и последовательные очки атаки 5G.",
+          "summary": "Несмотря на то, что год изменился, импульс Ом Сона (24 года, Суонси Сити) не сломился. С первой игры в новом году он раскачал сетку и подарил команде победу. Джи Сон Ум привел команду к победе со счетом 3:1, забив ключевой гол в домашней игре против «Чарльтон Атлетик» в 25-м туре чемпионата Англии 2026–27 (Второй дивизион), проходившего на стадионе Swansea.com в Суонси, Уэльс, Англия, 2-го числа (по корейскому времени). Ом Джи Сон, начавший игру на позиции левого нападающего, стал решением проблемы в дополнительное время в первом тайме, когда команда вела 2–1. Я вышел. Получив передачу Филипа Лизы, Ом Сон личным ходом с левого края штрафной обыграл защитника соперника Тайлера Биндона, а затем ударил правой ногой...",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "2027년에도 이어지는 엄지성의 상승세…리그 8호 골·5G 연속 공격포인트",
+          "summary": "해가 바뀌어도 엄지성(24·스완지 시티)의 기세는 꺾이지 않았다. 새해 첫 경기부터 골망을 흔들며 팀에 승리를 안겼다.엄지성은 2일(한국시간) 영국 웨일스 스완지의 스완지닷컴 스타디움에서 열린 2026~27 잉글랜드 챔피언십(2부리그) 25라운드 찰턴 애슬레틱과의 홈 경기에서 쐐기 골을 터뜨리며 팀의 3-1 승리를 이끌었다.왼쪽 측면 공격수로 선발 출전한 엄지성은 팀이 2-1로 앞선 전반 추가시간 해결사로 나섰다. 필립 리사의 패스를 받은 엄지성은 페널티지역 왼쪽에서 개인기로 상대 수비수 타일러 빈던을 따돌린 뒤 오른발 감아차기로…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "6ea83e663dde421d945022addbac3f917a3fd3afa3e4758707e9d909a77693af": {
+      "source_url_hash": "6ea83e663dde421d945022addbac3f917a3fd3afa3e4758707e9d909a77693af",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92UDYyWGw0SkJlZE9yOGQ4WWVHTVZDeVcteTdTMHZYWDNQcTIzdFlXVkY4b3htMVJFbWFGSGRsT0doMG9EVUtFTXhTMzJpbDJwOU9qYVVlTTNHcDN4VGVXVk1WSUE?oc=5",
+      "text_sha256": "4ea2156b0114bfd34e0a462e47c1d0f416033c5f1bc37b37344791f102711872",
+      "source_lang": "ko",
+      "original_title": "에이엔, 13일 한일 동시 컴백 - bnt뉴스",
+      "original_summary": "에이엔, 13일 한일 동시 컴백 bnt뉴스",
+      "translated_at": "2027-01-02T08:59:42+09:00",
+      "status": "translated",
+      "providers": [
+        "google_gtx"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "AN, simultaneous comeback in Korea and Japan on the 13th - bnt news",
+          "summary": "AN, simultaneous comeback in Korea and Japan on the 13th bnt news",
+          "lang": "en",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "AN, regreso simultáneo en Corea y Japón el día 13 - bnt news",
+          "summary": "AN, regreso simultáneo en Corea y Japón el día 13 bnt news",
+          "lang": "es",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "AN 13日韩日同步回归 - BNT新闻",
+          "summary": "AN、13日韩日同步复出 BNT新闻",
+          "lang": "zh",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "Ayen、13日の日韓同時カムバック - bntニュース",
+          "summary": "Ayen、13日の日韓同時カムバックbntニュース",
+          "lang": "ja",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "AN، عودة متزامنة في كوريا واليابان في الثالث عشر - أخبار bnt",
+          "summary": "AN، عودة متزامنة في كوريا واليابان في أخبار 13th bnt",
+          "lang": "ar",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "AN, одновременное возвращение в Корею и Японию 13 числа - новости bnt",
+          "summary": "AN, одновременное возвращение в Корею и Японию в новостях 13-го числа.",
+          "lang": "ru",
+          "provider": "google_gtx",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "에이엔, 13일 한일 동시 컴백 - bnt뉴스",
+          "summary": "에이엔, 13일 한일 동시 컴백 bnt뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T08:02:10+09:00",
+    "ran_at": "2027-01-02T08:59:42+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 44,
-    "items_examined": 44,
-    "items_translated": 6,
-    "items_reused_cached": 38,
+    "items_in_feed": 43,
+    "items_examined": 43,
+    "items_translated": 4,
+    "items_reused_cached": 39,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 38,
-    "cache_misses": 6,
-    "new_articles_attempted": 6,
-    "language_calls_ok": 36,
+    "cache_hits": 39,
+    "cache_misses": 4,
+    "new_articles_attempted": 4,
+    "language_calls_ok": 24,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 39,
-      "ok": 36,
-      "failed": 3,
+      "requests": 24,
+      "ok": 24,
+      "failed": 0,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 0,
-          "failed": 3,
-          "disabled": true
+          "ok": 24,
+          "failed": 0,
+          "disabled": false
         },
         "mymemory": {
           "requests": 0,
-          "ok": 36,
+          "ok": 0,
           "failed": 0,
           "disabled": false
         }

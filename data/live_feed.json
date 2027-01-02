@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "collector": "firstk-rss-collector",
   "collector_version": "1.0.0",
-  "generated_at": "2027-01-02T14:36:39+09:00",
+  "generated_at": "2027-01-02T15:42:33+09:00",
   "run_date_kst": "2027-01-02",
   "window": {
     "max_age_hours": 24.0,
-    "cutoff_kst": "2027-01-01T14:36:39+09:00",
+    "cutoff_kst": "2027-01-01T15:42:33+09:00",
     "max_items": 50,
     "per_source_cap": 10
   },
@@ -14,30 +14,30 @@
     "feeds_configured": 7,
     "feeds_ok": 7,
     "items_parsed": 469,
-    "items_keyword_matched": 159,
+    "items_keyword_matched": 160,
     "duplicates_removed_by_url_hash": 0,
     "duplicates_removed_by_title": 0,
-    "items_output": 34,
-    "unconfirmed_flagged": 1,
+    "items_output": 35,
+    "unconfirmed_flagged": 2,
     "by_source": {
-      "Koreaboo": 2,
-      "Google News (K-pop 검색)": 10,
-      "동아일보 연예": 6,
-      "연합뉴스 연예": 2,
+      "동아일보 연예": 7,
       "일간스포츠": 10,
+      "Google News (K-pop 검색)": 10,
+      "Koreaboo": 2,
+      "연합뉴스 연예": 2,
       "Soompi": 3,
       "SBS 연예": 1
     },
     "by_category": {
-      "other": 13,
-      "comeback": 12,
-      "live": 7,
+      "other": 12,
+      "live": 8,
+      "comeback": 13,
       "broadcast": 1,
       "schedule": 1
     },
     "by_gate_category": {
       "kr_first": 22,
-      "comeback": 12
+      "comeback": 13
     }
   },
   "feed_status": [
@@ -48,7 +48,7 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 100643,
-      "duration_sec": 1.86,
+      "duration_sec": 2.56,
       "ok": true,
       "items_in_feed": 120,
       "items_matched": 35,
@@ -62,14 +62,14 @@
       "url": "https://isplus.com/rss",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 318640,
-      "duration_sec": 1.82,
+      "bytes": 317047,
+      "duration_sec": 1.42,
       "ok": true,
       "items_in_feed": 100,
-      "items_matched": 23,
-      "items_kept": 12,
+      "items_matched": 26,
+      "items_kept": 13,
       "error": null,
-      "response_sha256": "350714ba0d7464614ecf8391b199f22186527a1d22ff190b41c3a00556c31b26"
+      "response_sha256": "2d8459c391ca48bfff4af2666a57500a299596b03133eabf12733ea515c2104d"
     },
     {
       "key": "donga_entertainment",
@@ -77,14 +77,14 @@
       "url": "https://rss.donga.com/entertainment.xml",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 90235,
-      "duration_sec": 1.52,
+      "bytes": 90273,
+      "duration_sec": 1.47,
       "ok": true,
       "items_in_feed": 50,
       "items_matched": 9,
-      "items_kept": 6,
+      "items_kept": 7,
       "error": null,
-      "response_sha256": "47f10891c4774d93599f4f6a524b9b8956c7ba782ee717c040b4c587a7f70f29"
+      "response_sha256": "9e4f865115b7ca9269cd83dd6b40ad00100defab986618666d6be994d2e07f8c"
     },
     {
       "key": "sbs_entertainment",
@@ -93,13 +93,13 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 254708,
-      "duration_sec": 0.95,
+      "duration_sec": 0.68,
       "ok": true,
       "items_in_feed": 29,
       "items_matched": 13,
       "items_kept": 1,
       "error": null,
-      "response_sha256": "1662a0c2b9fc49341880193620fe412b28dad940941610eba4f0b91f47ad034e"
+      "response_sha256": "4a9a905ac116cbf23011f6e8b088af8379b40b2222cb9184e3b534c0666aab05"
     },
     {
       "key": "soompi",
@@ -107,14 +107,14 @@
       "url": "https://www.soompi.com/feed",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 151718,
-      "duration_sec": 0.31,
+      "bytes": 151355,
+      "duration_sec": 0.27,
       "ok": true,
       "items_in_feed": 60,
       "items_matched": 14,
       "items_kept": 3,
       "error": null,
-      "response_sha256": "3c7c5f60e6e0e2453bb7664561c0bc3e91221a4001f147e11193b8e6884ac41b"
+      "response_sha256": "15d6c2e78a49d08104d280ca983349ea8e15e7a932f8d2ab12b6ea2b89e406be"
     },
     {
       "key": "koreaboo",
@@ -123,7 +123,7 @@
       "http_status": 200,
       "attempts": 1,
       "bytes": 12980,
-      "duration_sec": 0.08,
+      "duration_sec": 0.05,
       "ok": true,
       "items_in_feed": 10,
       "items_matched": 2,
@@ -137,17 +137,657 @@
       "url": "https://news.google.com/rss/search?q=K-pop+OR+%EC%BB%B4%EB%B0%B1+OR+%EC%95%84%EC%9D%B4%EB%8F%8C&hl=ko&gl=KR&ceid=KR%3Ako",
       "http_status": 200,
       "attempts": 1,
-      "bytes": 114618,
-      "duration_sec": 0.47,
+      "bytes": 114993,
+      "duration_sec": 0.49,
       "ok": true,
       "items_in_feed": 100,
-      "items_matched": 63,
-      "items_kept": 15,
+      "items_matched": 61,
+      "items_kept": 17,
       "error": null,
-      "response_sha256": "5d8cc4d77f41f614df615b4a836ada8b28d414281a1ec6f6e73a8216f90bb971"
+      "response_sha256": "59b26f12a4d3472a02404b837a6fb29d9702eadce458aac87dd63a7d807b9341"
     }
   ],
   "items": [
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "동아일보 연예",
+      "source_lang": "ko",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305290/1",
+      "source_url_hash": "bcebee9e0082d12de3052339a2b040979da71236c06174b8c00deadc4885bd3d",
+      "source_posted_at": "2027-01-02T15:29:10+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 15:29:10 +0900",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만",
+      "raw_summary": "[동아닷컴 정희연 기자]그룹 아이브 장원영이 다채로운 일상을 공개하며 2026년을 추억했다.장원영은 최근 자신의 SNS에 \"A happy goodbye, 2026\"이라는 글과 함께 지난 한 해의 추억이 담긴 사진 여러 장을 게재했다.공개된 사진 중에는 사우나를 즐기며 촬영한 셀카가 눈길을 끈다. 머리를 자연스럽게 올려 묶은 장원영은 욕조 가장자리에 팔을 걸친 채 카메라를 응시하고 있다. 화려한 무대 메이크업과는 또 다른 수수한 분위기 속 뽀얀 피부와 또렷한 이목구비가 돋보인다.핫핑크 초미니 드레스를 입은 모습에서는 인형 같은 비주…",
+      "category": "kr_first",
+      "topic_category": "other",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "아이브",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "아이브"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:bcebee9e0082d12d",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://sports.donga.com/ent/article/all/20270102/135305290/1",
+        "source_url_hash": "bcebee9e0082d12de3052339a2b040979da71236c06174b8c00deadc4885bd3d",
+        "raw_kr": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만\n\n[동아닷컴 정희연 기자]그룹 아이브 장원영이 다채로운 일상을 공개하며 2026년을 추억했다.장원영은 최근 자신의 SNS에 \"A happy goodbye, 2026\"이라는 글과 함께 지난 한 해의 추억이 담긴 사진 여러 장을 게재했다.공개된 사진 중에는 사우나를 즐기며 촬영한 셀카가 눈길을 끈다. 머리를 자연스럽게 올려 묶은 장원영은 욕조 가장자리에 팔을 걸친 채 카메라를 응시하고 있다. 화려한 무대 메이크업과는 또 다른 수수한 분위기 속 뽀얀 피부와 또렷한 이목구비가 돋보인다.핫핑크 초미니 드레스를 입은 모습에서는 인형 같은 비주얼을 자랑했다. 광택감이 돋보이는 밀착 드레스에 화려한 벨트를 매치한 장원영은 잘록한 허리와 길게 뻗은 각선미로 비현실적인 비율을 뽐냈다. 긴 생머리를 손으로 살짝 들어 올리며 윙크하는 모습은 사랑스러운 매력을 더했다.이 밖에도 장원영은 안성재 셰프의 레스토랑 '모수'에서 즐긴 파인다이닝부터 스카이다이빙에 도전한 순간까지 공개하며 다채로웠던 한 해를",
+        "raw_kr_sha256": "15c2701c78a096eda82febfbaf8643f68095dc0bb863e5b6878f80f047d41a3c",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T15:29:10+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T15:29:10+09:00",
+        "utc_epoch": 1798871350,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T06:29:10+00:00",
+        "est": "2027-01-02T01:29:10-05:00",
+        "pst": "2027-01-01T22:29:10-08:00",
+        "jst": "2027-01-02T15:29:10+09:00",
+        "wib": "2027-01-02T13:29:10+07:00"
+      },
+      "guid": null,
+      "raw_item_sha256": "83ea56fb4b1d77877d82d6a46e2e5bdcb4459e5233fefb2d18ae1557a1204e45",
+      "original_title": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "Jang Won-young, a fair-skinned sauna selfie… Nothing but admiration for her incredible proportions",
+          "summary": "[Donga.com Reporter Jeong Hee-yeon] Jang Won-young of the group IVE shared glimpses of her vibrant daily life and reminisced about 2023. Recently, Jang Won-young posted several photos capturing memories from the past year on her social media, accompanied by the caption \"A happy goodbye, 2023.\" Among the photos shared, a selfie taken while enjoying a sauna particularly caught attention. Jang Won-young, with her hair naturally tied up, is looking at the camera with her arms resting on the edge of the bathtub. In contrast to her glamorous stage makeup, her fair skin and defined facial features stand out in a more understated look. In the photo where she is wearing a hot pink micro-mini dress, her doll-like appearance…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Jang Won-young, un selfie pálido en la sauna... Admirable hasta por su increíble figura",
+          "summary": "[Donga.com, periodista Jeong Hee-yeon] Jang Won-young, del grupo IVE, compartió su variada vida cotidiana y recordó el año 2026. Recientemente, Jang Won-young publicó en sus redes sociales varias fotos que recogen recuerdos del año pasado, junto con el texto «A happy goodbye, 2026». Entre las fotos publicadas, destaca un selfie que se hizo mientras disfrutaba de una sauna. Jang Won-young, con el pelo recogido de forma natural, mira a la cámara con los brazos apoyados en el borde de la bañera. A diferencia del llamativo maquillaje escénico, su piel clara y sus rasgos faciales definidos destacan en un ambiente más sencillo. Con un minivestido rosa intenso, su aspecto es como el de una muñeca...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "张元英，白皙的桑拿自拍……令人惊叹的身材比例让人不禁赞叹",
+          "summary": "[东亚日报记者郑熙妍]IVE组合的张元英分享了丰富多彩的日常生活，并回顾了2023年。张元英最近在自己的社交媒体上发布了多张记录过去一年回忆的照片，并配文“A happy goodbye, 2023”。在发布的照片中，一张在桑拿中拍摄的自拍照尤为引人注目。张元英将头发自然地束起，胳膊搭在浴缸边缘，看着镜头。与华丽的舞台妆容不同，在素雅的氛围中，白皙的肌肤和分明的五官显得格外突出。身穿热粉色超迷你连衣裙的她，宛如……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "チャン・ウォニョン、真っ白なサウナでの自撮り…驚くべきスタイルに感嘆の声",
+          "summary": "【東亜ドットコム チョン・ヒヨン記者】グループIVEのチャン・ウォニョンが多彩な日常を公開し、2026年を振り返った。チャン・ウォニョンは最近、自身のSNSに「A happy goodbye, 2026」というコメントと共に、昨年1年の思い出が詰まった写真を何枚か投稿した。公開された写真の中には、サウナを楽しんでいるときに撮影した自撮り写真が注目を集めている。髪を自然にアップにしてまとめたチャン・ウォニョンは、バスタブの縁に腕をかけてカメラを見つめている。華やかなステージメイクとはまた違う、控えめな雰囲気の中で白い肌とくっきりとした顔立ちが際立っている。ホットピンクの超ミニドレスを着た姿では、人形のようなビジュアルが…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "جانغ وون-يونغ، سيلفي في الساونا ذات الإضاءة البيضاء... إعجاب تام حتى بجمال قوامها المذهل",
+          "summary": "[صحفية دونغ آه دوت كوم، جونغ هي يون] كشفت جانغ وون يونغ، عضوة فرقة آيف، عن حياتها اليومية المتنوعة واسترجعت ذكريات عام 2026. نشرت جانغ وون يونغ مؤخرًا على حسابها على وسائل التواصل الاجتماعي عدة صور تحمل ذكريات العام الماضي مع تعليق يقول: \"وداعًا سعيدًا، 2026\". من بين الصور التي نشرتها، لفتت صورة سيلفي التقطتها وهي تستمتع بالساونا الأنظار. تنظر جانغ وون-يونغ، التي ربطت شعرها لأعلى بشكل طبيعي، إلى الكاميرا وذراعاها معلقتان على حافة حوض الاستحمام. تتميز ببشرتها البيضاء وملامح وجهها الواضحة في أجواء بسيطة تختلف عن مكياجها المسرحي الفخم. وفي الصورة التي ترتدي فيها فستانًا قصيرًا جدًا باللون الوردي الفاقع، تظهر وكأنها دمية...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Чан Вон Ён, селфи в сауне с белоснежной кожей… Поразительные пропорции вызывают лишь восхищение",
+          "summary": "[Журналист Чон Хи Ён, Donga.com] Чан Вон Ён из группы IVE поделилась своим разнообразным распорядком дня и вспомнила 2026 год. Недавно Чан Вон Ён опубликовала в своих социальных сетях несколько фотографий, запечатлевших воспоминания о прошедшем годе, с подписью «Счастливого прощания, 2026». Среди опубликованных фотографий внимание привлекает селфи, сделанное во время посещения сауны. Чан Вон Ён с естественно собранными вверх волосами, положив руки на край ванны, смотрит в камеру. В отличие от яркого сценического макияжа, в более сдержанной обстановке выделяются ее светлая кожа и четкие черты лица. На фото, где она одета в ярко-розовое мини-платье, она выглядит как кукла...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만",
+          "summary": "[동아닷컴 정희연 기자]그룹 아이브 장원영이 다채로운 일상을 공개하며 2026년을 추억했다.장원영은 최근 자신의 SNS에 \"A happy goodbye, 2026\"이라는 글과 함께 지난 한 해의 추억이 담긴 사진 여러 장을 게재했다.공개된 사진 중에는 사우나를 즐기며 촬영한 셀카가 눈길을 끈다. 머리를 자연스럽게 올려 묶은 장원영은 욕조 가장자리에 팔을 걸친 채 카메라를 응시하고 있다. 화려한 무대 메이크업과는 또 다른 수수한 분위기 속 뽀얀 피부와 또렷한 이목구비가 돋보인다.핫핑크 초미니 드레스를 입은 모습에서는 인형 같은 비주…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701020029",
+      "source_url_hash": "c195439a6aee6f455dd66791a91fcb863c4f3789764808c2a41260f18d347e6b",
+      "source_posted_at": "2027-01-02T15:25:51+09:00",
+      "source_posted_at_raw": "2027-01-02 15:25:51",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)",
+      "raw_summary": "배우 한효주와 공명이 에이전트와 선수로 본격적인 동행을 시작하며 뜻밖의 난관에 부딪힌다.2일 오후 9시 50분 방송되는 MBC 금토드라마 '너의 그라운드' 4회에서는 정식 계약을 맺은 서희승(한효주)과 강해환(공명)의 구단 복귀기가 그려진다. 앞서 서희승의 쇼케이스로 미라클즈 복귀를 확정한 강해환이 13년 만에 재회한 첫사랑 서희승을 전담 에이전트로 인정하면서 두 사람의 관계는 새 국면을 맞았다.공개된 스틸컷에는 미라클즈 구단주와 마주한 두 사람의 대비되는 표정이 담겼다. 여유로운 서희승과 달리 굳은 표정의 강해환이 긴장감을 자아…",
+      "category": "kr_first",
+      "topic_category": "live",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "쇼케이스"
+      ],
+      "matched_strong_keywords": [
+        "쇼케이스"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:c195439a6aee6f45",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701020029",
+        "source_url_hash": "c195439a6aee6f455dd66791a91fcb863c4f3789764808c2a41260f18d347e6b",
+        "raw_kr": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)\n\n배우 한효주와 공명이 에이전트와 선수로 본격적인 동행을 시작하며 뜻밖의 난관에 부딪힌다.2일 오후 9시 50분 방송되는 MBC 금토드라마 '너의 그라운드' 4회에서는 정식 계약을 맺은 서희승(한효주)과 강해환(공명)의 구단 복귀기가 그려진다. 앞서 서희승의 쇼케이스로 미라클즈 복귀를 확정한 강해환이 13년 만에 재회한 첫사랑 서희승을 전담 에이전트로 인정하면서 두 사람의 관계는 새 국면을 맞았다.공개된 스틸컷에는 미라클즈 구단주와 마주한 두 사람의 대비되는 표정이 담겼다. 여유로운 서희승과 달리 굳은 표정의 강해환이 긴장감을 자아내는 가운데, 계약서에 이례적인 특별 조항이 담긴 것으로 예고돼 호기심을 자극한다.복귀 직후 시련도 이어진다. 강해환이 포수들의 '집단 보이콧' 사태에 직면하자 서희승이 갈등 봉합에 직접 나서며 첫 시험대에 오른다. 여기에 팀 내 또 다른 에이스 윤이석(성준)과의 라이벌 구도까지 재점화되며 미묘한 기류가 흐를 전망이다.그런가 하면 손을 맞잡은 스틸컷은 비즈니스 파트너를 넘어선 애틋한 분위기를 풍기며 로맨스 전개에도 기대감을 높였다. '너의 그라운드'는 3일 밤 9시 10분부터 1~4회 몰아보기를 편성한다.유지희 기자 yjhh@edaily.co.kr",
+        "raw_kr_sha256": "1e5a116d845c75142d050c4223a80f343bad466d06024312853f2f33b67c8ac4",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T15:25:51+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "kr_first",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T15:25:51+09:00",
+        "utc_epoch": 1798871151,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T06:25:51+00:00",
+        "est": "2027-01-02T01:25:51-05:00",
+        "pst": "2027-01-01T22:25:51-08:00",
+        "jst": "2027-01-02T15:25:51+09:00",
+        "wib": "2027-01-02T13:25:51+07:00"
+      },
+      "guid": "isp202701020029",
+      "raw_item_sha256": "85385d014b87b2bb9bd703336a2c527fcb6da92c755df30fdb2236c870a9d961",
+      "original_title": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "Gong Myung faces a \"group boycott\" ordeal immediately after his return... A tender atmosphere with Han Hyo-joo (\"Dominant Species\")",
+          "summary": "Actors Han Hyo-joo and Gong Myung, who have begun their full-fledged partnership as an agent and a player, encounter an unexpected challenge. In episode 4 of MBC's Friday-Saturday drama \"Your Ground,\" which airs at 9:50 p.m. on the 2nd, the story of Seo Hee-seung (Han Hyo-joo) and Kang Hae-hwan (Gong Myung), who have signed a formal contract, returning to the team will be depicted. Earlier, Kang Hae-hwan, who confirmed his return to the Miracles through Seo Hee-seung's showcase, recognized his first love, Seo Hee-seung, whom he reunited with after 13 years, as his dedicated agent, and their relationship entered a new phase. The released still cuts show the contrasting expressions of the two as they face the owner of the Miracles. Unlike the relaxed Seo Hee-seung, Kang Hae-hwan's stern expression creates a sense of tension…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Gong Myung, prueba de «boicot colectivo» justo después de su regreso... Una atmósfera de cariño con Han Hyo Joo («Tu terreno»)",
+          "summary": "Los actores Han Hyo-joo y Gong Myung, que comienzan su colaboración como agente y jugador, se enfrentan a un obstáculo inesperado. En el cuarto episodio del drama de MBC «Tu terreno», que se emitirá el día 2 a las 21:50 h, se muestra el regreso al club de Seo Hui-seung (Han Hyo-joo) y Kang Hae-hwan (Gong Myung), que han firmado un contrato oficial. Anteriormente, Kang Hae-hwan, que había confirmado su regreso a los Miracles gracias a la presentación de Seo Hee-seung, reconoció a su primer amor, Seo Hee-seung, con quien se había reencontrado 13 años después, como su agente exclusiva, lo que supuso una nueva etapa en su relación. Las imágenes publicadas muestran las expresiones contrastantes de los dos personajes frente al propietario de los Miracles. A diferencia de la relajada Seo Hee-seung, la expresión rígida de Kang Hae-hwan crea una sensación de tensión...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "孔明，回归后即面临“集体抵制”的考验……与韩孝周之间微妙的氛围（《你的球场》）",
+          "summary": "演员韩孝周和孔明以经纪人和运动员的身份正式开始合作，却意外地遇到了困难。将于 2 日晚 9 点 50 分播出的 MBC 周五周六剧《你的球场》第 4 集将讲述正式签约的徐熙胜（韩孝周饰）和姜海焕（孔明饰）重返俱乐部的故事。此前，姜海焕通过徐熙胜的展示赛确定了回归奇迹队，并承认13年后重逢的初恋徐熙胜为自己的专属经纪人，两人的关系由此进入了新的阶段。公开的剧照中，两人面对奇迹队老板时表情截然不同。与神情轻松的徐熙胜不同，姜海焕面色严肃，营造出紧张的氛围……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "コンミョン、復帰直後に「集団ボイコット」の試練...ハン・ヒョジュとのほろ苦い雰囲気（君のグラウンド）",
+          "summary": "俳優のハン・ヒョジュとコンミョンが、エージェントと選手として本格的な同行を始め、予期せぬ困難に直面する。2日午後9時50分に放送されるMBCの金土ドラマ「君のグラウンド」第4話では、正式に契約を結んだソ・ヒスン（ハン・ヒョジュ）とカン・ヘファン（コンミョン）の球団復帰が描かれる。これに先立ち、ソ・ヒスンのショーケースでミラクルズ復帰を確定したカン・ヘファンが、13年ぶりに再会した初恋のソ・ヒスンを専属エージェントとして認めたことで、2人の関係は新たな局面を迎えた。公開されたスチールカットには、ミラクルズの球団オーナーと対面した2人の対照的な表情が捉えられている。余裕のあるソ・ヒスンとは対照的に、硬い表情のカン・ヘファンが緊張感を醸し出す……",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "غونغ ميونغ، يواجه محنة \"المقاطعة الجماعية\" مباشرة بعد عودته... وأجواء حنونة مع هان هيو جو (ملعبك)",
+          "summary": "تبدأ الممثلة هان هيو جو والممثل غونغ ميونغ رحلتهما معًا بشكل رسمي كوكيلة ولاعب، ويواجهان عقبات غير متوقعة. في الحلقة الرابعة من مسلسل MBC \"ملعبك\"، الذي يُعرض يوم الجمعة والسبت الساعة 9:50 مساءً، يتم تصوير عودة سيو هي سونغ (هان هيو جو) وكانغ هاي هوان (غونغ ميونغ)، اللذين أبرما عقدًا رسميًا، إلى النادي. في السابق، دخلت علاقة الشخصيتين مرحلة جديدة عندما وافق كانغ هاي هوان، الذي أكد عودته إلى فريق ميراكلز من خلال عرض سيو هي سونغ، على تعيين حبه الأول سيو هي سونغ، التي لم يرها منذ 13 عامًا، كوكيلة حصرية له. وتُظهر الصور الثابتة التي تم نشرها تعابير وجه متناقضة للشخصيتين وهما تقفان أمام مالك فريق ميراكلز. على عكس سيوهي سونغ الهادئة، فإن كانغ هاي هوان ذو الوجه المتجهم يثير شعورًا بالتوتر...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Кон Мён, сразу после возвращения сталкивается с испытанием в виде «коллективного бойкота»... Нежная атмосфера с Хан Хё Чжу («Твое поле»)",
+          "summary": "Актеры Хан Хё Чжу и Кон Мён, начав полноценное сотрудничество в качестве агента и игрока, сталкиваются с неожиданными трудностями. В 4-й серии драмы MBC «Твоё поле», которая выходит в эфир 2-го числа в 21:50, показан процесс возвращения в команду Со Хи Сын (Хан Хё Чжу) и Кан Хэ Хвана (Кон Мён), заключивших официальный контракт. Ранее Кан Хэ-хван, который подтвердил свое возвращение в «Мираклз» благодаря шоукейсу Со Хи-сын, признал свою первую любовь Со Хи-сын, с которой он воссоединился спустя 13 лет, в качестве своего личного агента, и отношения между ними вступили в новую фазу. На опубликованных кадрах запечатлены контрастные выражения лиц двух персонажей, стоящих перед владельцем «Мираклз». В отличие от спокойной Со Хи Сын, напряженное выражение лица Кан Хэ Хвана создает атмосферу нервозности...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)",
+          "summary": "배우 한효주와 공명이 에이전트와 선수로 본격적인 동행을 시작하며 뜻밖의 난관에 부딪힌다.2일 오후 9시 50분 방송되는 MBC 금토드라마 '너의 그라운드' 4회에서는 정식 계약을 맺은 서희승(한효주)과 강해환(공명)의 구단 복귀기가 그려진다. 앞서 서희승의 쇼케이스로 미라클즈 복귀를 확정한 강해환이 13년 만에 재회한 첫사랑 서희승을 전담 에이전트로 인정하면서 두 사람의 관계는 새 국면을 맞았다.공개된 스틸컷에는 미라클즈 구단주와 마주한 두 사람의 대비되는 표정이 담겼다. 여유로운 서희승과 달리 굳은 표정의 강해환이 긴장감을 자아…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701020028",
+      "source_url_hash": "72c45f6d6547d8bf0528adb013436fe6fe2cec73848af574e9a281a3ef973331",
+      "source_posted_at": "2027-01-02T15:17:31+09:00",
+      "source_posted_at_raw": "2027-01-02 15:17:31",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'",
+      "raw_summary": "가수 겸 배우 비(정지훈)가 국내외의 거센 반대 속에 미얀마 새해맞이 공연을 강행한 가운데, 소속사의 뒤늦은 해명에도 비판 여론이 좀처럼 가라앉지 않고 있다.2일 SNS, 온라인 커뮤니티 등에 누리꾼 사이에서 \"본인만 욕 먹는 일에 그치는 것이 아니라 대한민국을 부끄럽게 만들고 있다\", \"국제사회에서 창피스러움은 국민의 몫이네\", \"저것도 해명이라니. 주변 사람들을 개돼지로 착각하나\", \"팬으로서 부끄럽다\" 등 반응이 잇따랐다.비는 지난해 12월 31일(현지시간) 미얀마 양곤 이스턴 양곤 이벤트 파크에서 열린 '2027 뉴 이어…",
+      "category": "kr_first",
+      "topic_category": "live",
+      "status": "unconfirmed",
+      "gate_status": "unconfirmed",
+      "is_rumor": true,
+      "rumor_hits": [
+        "추정"
+      ],
+      "matched_keywords": [
+        "엑소",
+        "공연",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "엑소"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:72c45f6d6547d8bf",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701020028",
+        "source_url_hash": "72c45f6d6547d8bf0528adb013436fe6fe2cec73848af574e9a281a3ef973331",
+        "raw_kr": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'\n\n가수 겸 배우 비(정지훈)가 국내외의 거센 반대 속에 미얀마 새해맞이 공연을 강행한 가운데, 소속사의 뒤늦은 해명에도 비판 여론이 좀처럼 가라앉지 않고 있다.2일 SNS, 온라인 커뮤니티 등에 누리꾼 사이에서 \"본인만 욕 먹는 일에 그치는 것이 아니라 대한민국을 부끄럽게 만들고 있다\", \"국제사회에서 창피스러움은 국민의 몫이네\", \"저것도 해명이라니. 주변 사람들을 개돼지로 착각하나\", \"팬으로서 부끄럽다\" 등 반응이 잇따랐다.비는 지난해 12월 31일(현지시간) 미얀마 양곤 이스턴 양곤 이벤트 파크에서 열린 '2027 뉴 이어 카운트다운 쇼' 무대에 올랐다. 현지 보도에 따르면 1만 명 이상의 관객 앞에서 '라 송', '태양을 피하는 방법', '레이니즘' 등 6곡을 선보였으나, 출연을 둘러싼 논란에 대해서는 별다른 언급을 하지 않았다.앞서 해당 공연의 주최사가 2021년 군부 쿠데타를 주도한 민 아웅 흘라잉의 가족과 연관돼 있다는 의혹이 불거지며 국내외 시민사회단체와 아웅산 수치 전 국가고문의 아들 킴 에어리스 등이 출연 철회를 촉구했다. 같은 행사에 출연할 예정이던 그룹 엑소 멤버 수호는 결국 출연이 취소됐다.공연 이후 비판은 더욱 거세졌다.이양희 전 유엔 미얀마 인권 특별보고관은 1일 SNS에 \"그 많은 국민을 학살한 미얀마 군부의 초청에 춤추며 노래 부른 한국 가수라는 것이 너무 창피하다\"고 공개 질타했다.켈리 큐리 현직 유엔 특별보고관 역시 이번 출연료를 '피 묻은 돈'이라 규정하며 피해자들을 위한 기부를 촉구했다. 현지 언론이 추정한 비의 출연료는 약 1억~2억 원 규모다.논란이 확산되자 소속사 레인컴퍼니는 공연 후 공식 입장을 내고 진화에 나섰다.소속사는 주최 측 공식 서한을 공개하며 \"우려가 제기된 직후부터 주최 측에 사실관계를 거듭 확인한 결과, 미얀마 투자기업관리국 법인 등기부상 군부 관계자의 지분 보유나 임원 등재 사실이 없으며 미국 등 국제사회의 제재 명단에도 포함되어 있지 않다는 공식 서한과 확인 문서를 전달받았다\"고 말했다. 이어 \"미얀마에서 열렸다는 이유만으로 특정 국가나 정치 세력과 연관 짓는 해석은 사실과 다르다\"고 강조했다.유지희 기자 yjhh@edaily.co.kr",
+        "raw_kr_sha256": "f860327f5745ba7e61b714b017f7c674b40bb9735e52fc2151f5b41412e0d50f",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T15:17:31+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "kr_first",
+        "status": "unconfirmed",
+        "is_rumor": true
+      },
+      "times_converted": {
+        "kst": "2027-01-02T15:17:31+09:00",
+        "utc_epoch": 1798870651,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T06:17:31+00:00",
+        "est": "2027-01-02T01:17:31-05:00",
+        "pst": "2027-01-01T22:17:31-08:00",
+        "jst": "2027-01-02T15:17:31+09:00",
+        "wib": "2027-01-02T13:17:31+07:00"
+      },
+      "guid": "isp202701020028",
+      "raw_item_sha256": "801efcc9397fb3ce47789d69d51ed4efd13bf0f274c8dc21a4ce85b260395c7e",
+      "original_title": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "[WhatIS] \"Blood Money\"... Rain's belated explanation is 'insufficient' in the aftermath of his insistence on performing in Myanmar",
+          "summary": "Despite strong opposition from both domestic and international audiences, singer and actor Rain (Jung Ji-hoon) went ahead with his New Year's performance in Myanmar. Even after his agency's belated explanation, public criticism has not subsided. On the 2nd, netizens on social media and online communities expressed opinions such as, \"It's not just him getting criticized; he's also embarrassing South Korea,\" \"The embarrassment in the international community falls on the shoulders of the people,\" and \"That's supposed to be an explanation? \"Does he think the people around him are stupid?\" and \"As a fan, I feel ashamed,\" were among the reactions that followed. On December 31 last year (local time), Rain performed at the '2027 New Year...' event held at the Eastern Yangon Event Park in Yangon, Myanmar.",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "[WhatIS] «Dinero manchado de sangre»… La tardía explicación de Rain tras la polémica por su actuación en Birmania «no es suficiente»",
+          "summary": "A pesar de la fuerte oposición tanto nacional como internacional, el cantante y actor Rain (Jung Ji-hoon) siguió adelante con su actuación de Año Nuevo en Birmania. Incluso tras la tardía explicación de su agencia, la opinión pública crítica no ha disminuido. El día 2, en las redes sociales y en las comunidades en línea, los internautas expresaron opiniones como: «No solo se está atrayendo críticas hacia sí mismo, sino que también está avergonzando a Corea del Sur», «La vergüenza ante la comunidad internacional recae sobre el pueblo», «¿Y a eso lo llaman explicación? «¿Cree que la gente de su alrededor son perros y cerdos?», «Como fan, me da vergüenza», fueron algunas de las reacciones. El 31 de diciembre del año pasado (hora local), Rain actuó en el «2027 New Year...» celebrado en el Eastern Yangon Event Park de Yangon, Birmania.",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "[WHAT IS]“沾满鲜血的钱”……Rain，在缅甸强行演出引发轩然大波后，姗姗来迟的解释也“于事无补”",
+          "summary": "尽管歌手兼演员 Rain（郑智薰）顶着国内外强烈的反对声浪，坚持在缅甸举行新年演出，但即使其所属公司事后出面解释，批评的声音仍未平息。2日，在社交媒体和网络社区等平台上，网友们纷纷表示：“这不仅让他自己受到指责，还让大韩民国蒙羞”，“在国际社会上丢脸，这笔账要算在国民头上”，“那也算解释吗？他是不是把周围的人都当成猪狗了？”、“作为粉丝感到很羞耻”等反应接踵而来。去年 12 月 31 日（当地时间），Rain 在缅甸仰光的仰光东部活动公园举办了“2027 新年……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "[WHAT IS]「血のついた金」…Rain、ミャンマー公演強行の余波に遅すぎる釈明も「力不足」",
+          "summary": "歌手兼俳優のRain（チョン・ジフン）が、国内外の激しい反対の中、ミャンマーの新年を迎える公演を強行した中、所属事務所の遅い釈明にもかかわらず、批判的な世論がなかなか収まらない。2日、SNSやオンラインコミュニティなどでネットユーザーの間では「彼自身が非難されるだけでなく、韓国を恥ずかしい思いをさせている」、「国際社会での恥ずかしさは国民の責任だ」、「あれも釈明なのか。周りの人を豚や犬と勘違いしているのか」、「ファンとして恥ずかしい」などの反応が相次いだ。Rainは昨年12月31日（現地時間）、ミャンマーのヤンゴン・イースタン・ヤンゴン・イベントパークで開催された「2027ニューイヤー…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "[وات آيز] \"أموال ملطخة بالدماء\"... حتى التوضيح المتأخر من راين بعد العاصفة التي أعقبت إصراره على إقامة الحفل في ميانمار \"لم يكن كافيًا\"",
+          "summary": "أصر المغني والممثل \"راين\" (جونغ جي هون) على إقامة حفل رأس السنة في ميانمار وسط معارضة شديدة من الداخل والخارج، ومع ذلك، فإن الانتقادات لا تهدأ على الرغم من التوضيح المتأخر من وكالته. في 2 يناير، انتشرت ردود فعل عديدة بين مستخدمي الإنترنت على مواقع التواصل الاجتماعي والمنتديات الإلكترونية، مثل \"إنه لا يكتفي بإثارة الانتقادات لنفسه فحسب، بل يجعل جمهورية كوريا تشعر بالخجل\"، \"العار في المجتمع الدولي يقع على عاتق الشعب\"، \"هل هذا يُعد توضيحًا؟ هل يعتقد أن الناس من حوله أغبياء؟\"، \"أشعر بالخجل كمعجب به\" وغيرها من ردود الفعل المتتالية. أقام رين حفلًا في 31 ديسمبر من العام الماضي (بالتوقيت المحلي) في حديقة فعاليات يانغون الشرقية في يانغون، ميانمار، بعنوان \"رأس السنة 2027\"...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "[WhatIS] «Кровавые деньги»… Даже запоздалое объяснение Рэйна не помогло справиться с последствиями его упорного проведения концерта в Мьянме",
+          "summary": "Несмотря на позднее объяснение со стороны агентства, критика в адрес певца и актера Рэйна (Чон Чжи Хуна), который, несмотря на сильное сопротивление в стране и за рубежом, все же провел новогоднее шоу в Мьянме, никак не утихает. 2 января в социальных сетях, онлайн-сообществах и других местах пользователи сети оставляли такие комментарии, как «Он не только сам подвергается критике, но и позорит Республику Корея», «Позор на международной арене — это вина народа», «И это называется объяснением? Он думает, что окружающие его люди — это свиньи и собаки», «Мне стыдно как фанату» и другие подобные комментарии последовали один за другим. 31 декабря прошлого года (по местному времени) Рэйн выступил на мероприятии «2027 New Year…», которое проходило в Восточном Янгонском парке мероприятий в Янгоне, Мьянма.",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'",
+          "summary": "가수 겸 배우 비(정지훈)가 국내외의 거센 반대 속에 미얀마 새해맞이 공연을 강행한 가운데, 소속사의 뒤늦은 해명에도 비판 여론이 좀처럼 가라앉지 않고 있다.2일 SNS, 온라인 커뮤니티 등에 누리꾼 사이에서 \"본인만 욕 먹는 일에 그치는 것이 아니라 대한민국을 부끄럽게 만들고 있다\", \"국제사회에서 창피스러움은 국민의 몫이네\", \"저것도 해명이라니. 주변 사람들을 개돼지로 착각하나\", \"팬으로서 부끄럽다\" 등 반응이 잇따랐다.비는 지난해 12월 31일(현지시간) 미얀마 양곤 이스턴 양곤 이벤트 파크에서 열린 '2027 뉴 이어…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fc3gxRmIyMVc4OFp2OWlCb1dVeEN4ZS1ieVNKcWU3a1ltaElOU1RZRy1vWnM0NHh5TGQ4a0U3el84LXJ2UmxGWHdqdXh5WngxcU5hbUh3R0hCbDlKaFRocWlzdXhndw?oc=5",
+      "source_url_hash": "0616d560b0eac64ca4ad2864871fb64929915a12174ca5220e2ef8acda4499f7",
+      "source_posted_at": "2027-01-02T15:17:28+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 06:17:28 GMT",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔",
+      "raw_summary": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) 뉴스엔",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "아이유",
+        "무대"
+      ],
+      "matched_strong_keywords": [
+        "컴백",
+        "아이유"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:0616d560b0eac64c",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fc3gxRmIyMVc4OFp2OWlCb1dVeEN4ZS1ieVNKcWU3a1ltaElOU1RZRy1vWnM0NHh5TGQ4a0U3el84LXJ2UmxGWHdqdXh5WngxcU5hbUh3R0hCbDlKaFRocWlzdXhndw?oc=5",
+        "source_url_hash": "0616d560b0eac64ca4ad2864871fb64929915a12174ca5220e2ef8acda4499f7",
+        "raw_kr": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔\n\n아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) 뉴스엔",
+        "raw_kr_sha256": "4466b0d21e73382d967c1133f14f08b89b4d637f2e6237383af320768e061059",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T15:17:28+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T15:17:28+09:00",
+        "utc_epoch": 1798870648,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T06:17:28+00:00",
+        "est": "2027-01-02T01:17:28-05:00",
+        "pst": "2027-01-01T22:17:28-08:00",
+        "jst": "2027-01-02T15:17:28+09:00",
+        "wib": "2027-01-02T13:17:28+07:00"
+      },
+      "guid": "CBMiZkFVX3lxTE9fc3gxRmIyMVc4OFp2OWlCb1dVeEN4ZS1ieVNKcWU3a1ltaElOU1RZRy1vWnM0NHh5TGQ4a0U3el84LXJ2UmxGWHdqdXh5WngxcU5hbUh3R0hCbDlKaFRocWlzdXhndw",
+      "raw_item_sha256": "ef1f0bed6ff2e38594f15ffb7a6f09e0afd9f4009045c64fe8a89cd1b7307eef",
+      "original_title": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "IU makes a comeback after overcoming patulous Eustachian tube: \"Five years ago, I thought it might be difficult to sing on stage…\" (You Quiz) - Newsen",
+          "summary": "IU makes a comeback after overcoming patulous Eustachian tube \"Five years ago, I thought it might be difficult to sing on stage…\" (You Quiz) Newsen",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "IU vuelve tras superar la patología de la permeabilidad tubárica: «Hace cinco años, pensé que podría ser difícil cantar en el escenario...» (You Quiz) - Newsen",
+          "summary": "IU vuelve tras superar la patología de Eustaquio: «Hace cinco años, pensé que podría ser difícil cantar en el escenario...» (You Quiz) Newsen",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "IU克服耳咽管开放症强势回归：“5年前，我曾想过在舞台上唱歌可能会很困难……”（《刘QUIZ》）- Newsen",
+          "summary": "IU 克服耳咽管开放症强势回归：“5 年前，我曾想过在舞台上唱歌可能会很困难……”（《刘QUIZ》）Newsen",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "IU、耳管開放症を乗り越えてカムバック「5年前、ステージで歌うのが難しくなるかもしれないって…」（ユークイズ） - ニューセン",
+          "summary": "IU、耳管開放症を乗り越えてカムバック「5年前、ステージで歌うのが難しくなるかもしれないって…」（ユークイズ）ニュースエン",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "آيو تعود بعد تجاوز متلازمة فتح القناة السمعية \"قبل 5 سنوات، كنت أظن أنه قد يكون من الصعب الغناء على المسرح...\" (برنامج \"يو كويز\") - نيوز إن",
+          "summary": "آيو تعود بعد تجاوزها لمرض فتح القناة السمعية \"قبل 5 سنوات، كنت أظن أنه قد يكون من الصعب عليّ الغناء على المسرح...\" (برنامج \"يو كويز\") - نيوز إن",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Айю вернулась после лечения перфоративного среднего отита: «5 лет назад я думала, что мне будет трудно петь на сцене…» (You Quiz) - Newsen",
+          "summary": "Айю вернулась после перенесенной операции по поводу перфоративной евстахиальной трубки: «5 лет назад я думала, что мне будет трудно петь на сцене…» (You Quiz) Newsen",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔",
+          "summary": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) 뉴스엔",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
+    {
+      "source_platform": "rss",
+      "source_feed_type": "news_rss",
+      "source_name": "일간스포츠",
+      "source_lang": "ko",
+      "source_url": "https://isplus.com/article/view/isp202701020025",
+      "source_url_hash": "c0857d3575d11b2983581beb32f34d1ab8ad908b816d64df59d12475ea0988de",
+      "source_posted_at": "2027-01-02T14:35:24+09:00",
+      "source_posted_at_raw": "2027-01-02 14:35:24",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다",
+      "raw_summary": "그룹 더보이즈 에릭이 첫 솔로 앨범 두 번째 콘셉트 포토에서 나른한 섹시미를 드러냈다.에릭은 2일 0시 공식 SNS에 미니 1집 '디 에너지 파트 원' 콘셉트 포토 3종을 공개했다. 에릭은 흰색 민소매와 데님 팬츠에 회색 티셔츠를 어깨에 걸친 차림으로 자유분방한 분위기를 냈고, 금발과 탄탄한 팔 근육으로 매력을 더했다.첫 번째 콘셉트 포토의 야구 선수 변신과는 다른 꾸밈없는 모습으로, 오는 6일 마지막 콘셉트 포토가 베일을 벗는다. 타이틀곡 '디스 피치'가 담긴 '디 에너지 파트 원'은 오는 21일 오후 6시 발매되며, 하루 앞선…",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "앨범",
+        "타이틀곡",
+        "콘셉트 포토",
+        "더보이즈",
+        "발매"
+      ],
+      "matched_strong_keywords": [
+        "앨범",
+        "타이틀곡",
+        "콘셉트 포토",
+        "더보이즈"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:c0857d3575d11b29",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://isplus.com/article/view/isp202701020025",
+        "source_url_hash": "c0857d3575d11b2983581beb32f34d1ab8ad908b816d64df59d12475ea0988de",
+        "raw_kr": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다\n\n그룹 더보이즈 에릭이 첫 솔로 앨범 두 번째 콘셉트 포토에서 나른한 섹시미를 드러냈다.에릭은 2일 0시 공식 SNS에 미니 1집 '디 에너지 파트 원' 콘셉트 포토 3종을 공개했다. 에릭은 흰색 민소매와 데님 팬츠에 회색 티셔츠를 어깨에 걸친 차림으로 자유분방한 분위기를 냈고, 금발과 탄탄한 팔 근육으로 매력을 더했다.첫 번째 콘셉트 포토의 야구 선수 변신과는 다른 꾸밈없는 모습으로, 오는 6일 마지막 콘셉트 포토가 베일을 벗는다. 타이틀곡 '디스 피치'가 담긴 '디 에너지 파트 원'은 오는 21일 오후 6시 발매되며, 하루 앞선 20일 오후 8시 리스닝 파티를 연다.유지희 기자 yjhh@edaily.co.kr",
+        "raw_kr_sha256": "01a36e4871626d1259c621438283b3f2abc7ec5a47a940802b68ad12ec5e1cc7",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T14:35:24+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T14:35:24+09:00",
+        "utc_epoch": 1798868124,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T05:35:24+00:00",
+        "est": "2027-01-02T00:35:24-05:00",
+        "pst": "2027-01-01T21:35:24-08:00",
+        "jst": "2027-01-02T14:35:24+09:00",
+        "wib": "2027-01-02T12:35:24+07:00"
+      },
+      "guid": "isp202701020025",
+      "raw_item_sha256": "1067360389c86052fc3f548bebe9bd3b1553dcaccb1ea147163445657fa97293",
+      "original_title": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "The Boyz's Eric, exuding a languid sexiness... His debut solo album \"The Energy Part 1\" has been unveiled.",
+          "summary": "Eric from the group The Boyz showcased his laid-back sex appeal in the second concept photo for his debut solo album. On November 2 at midnight, Eric unveiled three concept photos for his first mini-album, \"The Energy Part 1,\" on his official social media accounts. Eric exuded a carefree vibe in a white sleeveless top, denim pants, and a gray T-shirt draped over his shoulders, while his blond hair and well-defined arm muscles added to his appeal. Unlike his transformation into a baseball player in the first concept photo, he presents a more unadorned look. The final concept photo will be unveiled on the 6th. \"The Energy Part One,\" which includes the title track \"This Peach,\" will be released on the 21st at 6 p.m., and the day before…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Eric de The Boyz, con una sensualidad relajada... Su primer álbum en solitario «The Energy Part.1» ha sido desvelado.",
+          "summary": "Eric, del grupo The Boyz, mostró su sensualidad relajada en la segunda foto conceptual de su primer álbum en solitario. El 2 de noviembre, a las 0:00 horas, Eric publicó en sus redes sociales oficiales tres fotos conceptuales de su primer minialbum «The Energy Part 1». Eric lució un atuendo desenfadado con una camiseta sin mangas blanca, pantalones vaqueros y una camiseta gris sobre los hombros, y su atractivo se vio reforzado por su cabello rubio y sus brazos musculosos y tonificados. A diferencia de su transformación en jugador de béisbol en la primera foto conceptual, esta vez se mostró tal cual. La última foto conceptual se revelará el próximo día 6. «The Energy Part.1», que incluye el tema principal «This Peach», se lanzará el día 21 a las 18:00 h, y un día antes...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "THE BOYZ 成员 Eric 散发慵懒性感魅力……首张个人专辑《The Energy Part.1》揭开神秘面纱",
+          "summary": "THE BOYZ组合的成员ERIC在首张个人专辑的第二组概念照中展现出慵懒的性感魅力。ERIC于2日0点在官方SNS上公开了首张迷你专辑《THE ENERGY Part.1》的3张概念照。艾瑞克身穿白色无袖上衣和牛仔裤，将灰色T恤搭在肩膀上，营造出一种自由奔放的氛围，金色的头发和结实的臂膀肌肉更添魅力。与第一张概念照中变身为棒球运动员的造型不同，这张照片展现了他朴素的一面。最后一张概念照将于6日揭晓。收录主打歌《This Peach》的《The Energy Part.1》将于21日下午6点发行，前一天……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "THE BOYZのエリック、ゆるやかな色気...初のソロ「THE ENERGY Part.1」のベールが明かされた",
+          "summary": "グループTHE BOYZのエリックが、初のソロアルバムの2枚目のコンセプトフォトで、ゆるやかな色気を醸し出している。エリックは2日午前0時、公式SNSでミニ1stアルバム「THE ENERGY Part.1」のコンセプトフォト3種を公開した。エリックは、白いノースリーブとデニムパンツにグレーのTシャツを肩に掛けた格好で、自由奔放な雰囲気を醸し出し、金髪と引き締まった腕の筋肉で魅力をプラスした。最初のコンセプトフォトの野球選手に変身した姿とは異なる、飾らない姿で、6日に最後のコンセプトフォトが公開される。タイトル曲「DIS DASH」が収録された「The Energy Part.1」は、来る21日午後6時にリリースされ、その1日前には…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "إريك من فرقة ذا بويز، جاذبية كسولة... تم الكشف عن أول ألبوم منفرد له \"ذا إنيرجي بارت ون\"",
+          "summary": "كشف إريك من فرقة ذا بويز عن جاذبيته المثيرة والكسولة في الصورة الثانية لمفهوم ألبومه المنفرد الأول. نشر إريك 3 صور لمفهوم الألبوم المصغر الأول \"ذا إنيرجي بارت وان\" على حساباته الرسمية على مواقع التواصل الاجتماعي في الساعة 12 صباحًا يوم 2 نوفمبر. ظهر إريك بقميص أبيض بدون أكمام وبنطال جينز وقميص رمادي ملفوف حول كتفيه، مما أضفى عليه أجواءً من الحرية، كما زاد شعره الأشقر وعضلات ذراعيه المتينة من جاذبيته. على عكس صورته كلاعب بيسبول في الصورة الأولى للمفهوم، ظهر هنا بمظهر طبيعي وبسيط، وستُكشف النقاب عن الصورة الأخيرة للمفهوم في السادس من الشهر الجاري. سيتم إصدار ألبوم \"ذا إنيرجي - الجزء الأول\"، الذي يتضمن الأغنية الرئيسية \"ذيس بيتش\"، في 21 من الشهر الجاري الساعة 6 مساءً، وقبل ذلك بيوم...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Эрик из The Boyz, томная сексуальность... Первый сольный альбом «The Energy Part 1» представлен публике",
+          "summary": "Эрик из группы The Boyz продемонстрировал свою расслабленную сексуальность на втором концептуальном фото к своему первому сольному альбому. 2-го числа в полночь Эрик опубликовал в официальных социальных сетях три концептуальных фото к своему первому мини-альбому «The Energy Part.1». Эрик был одет в белую майку без рукавов, джинсовые брюки и серую футболку, накинутую на плечи, создавая непринужденный образ, а его светлые волосы и рельефные мышцы рук добавляли ему привлекательности. В отличие от первого концептуального фото, где он предстал в образе бейсболиста, на этом фото он выглядит более естественно. Последнее концептуальное фото будет представлено 6 числа. Мини-альбом «The Energy Part.1», в который вошла заглавная песня «This Peach», будет выпущен 21 числа в 18:00, а днем ранее…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다",
+          "summary": "그룹 더보이즈 에릭이 첫 솔로 앨범 두 번째 콘셉트 포토에서 나른한 섹시미를 드러냈다.에릭은 2일 0시 공식 SNS에 미니 1집 '디 에너지 파트 원' 콘셉트 포토 3종을 공개했다. 에릭은 흰색 민소매와 데님 팬츠에 회색 티셔츠를 어깨에 걸친 차림으로 자유분방한 분위기를 냈고, 금발과 탄탄한 팔 근육으로 매력을 더했다.첫 번째 콘셉트 포토의 야구 선수 변신과는 다른 꾸밈없는 모습으로, 오는 6일 마지막 콘셉트 포토가 베일을 벗는다. 타이틀곡 '디스 피치'가 담긴 '디 에너지 파트 원'은 오는 21일 오후 6시 발매되며, 하루 앞선…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
@@ -157,7 +797,7 @@
       "source_url_hash": "3efd11d4eca23afcf0657ad1035884f7bb50c526c696377bcd21d396fc802335",
       "source_posted_at": "2027-01-02T14:30:50+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 05:30:50 +0000",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "Actress' Latest Update Reignites Dating Rumors With BTS Member",
       "raw_summary": "An actress is receiving unexpected attention for photos she posted on social media on New Year's Day. The sight of her holding hands with an unidentified person has sparked dating…",
       "category": "kr_first",
@@ -270,7 +910,7 @@
       "source_url_hash": "5ec89c5addc048b97fd0e13a1605349bb2978b044de31dba5d45902d6a33f3a0",
       "source_posted_at": "2027-01-02T13:17:45+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 04:17:45 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 - 뉴스엔",
       "raw_summary": "AEN 에이엔, 새해 첫 신호 쏘아 올렸다! 첫 싱글 컴백 카운트다운 뉴스엔",
       "category": "comeback",
@@ -296,7 +936,7 @@
         "raw_kr_sha256": "b21b66c654dc94bfa306f81f1d8dfc931e0d0826ed8eb682d038fa0f214f858a",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T13:17:45+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -395,7 +1035,7 @@
       "source_url_hash": "fb9e2c6d5a2928cfe0a0dcd5c7ea921704147a4984e8bd94b1c63c0d3da7189c",
       "source_posted_at": "2027-01-02T13:00:27+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 04:00:27 +0000",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "OG K-Pop Idol Confesses To Have Been Seriously Ill Following Divorce",
       "raw_summary": "An OG K-Pop idol spoke about how she was seriously ill after her divorce. Recently, a YouTube channel uploaded a video titled \"Between harsh truths and comfort. Single mom's advice…",
       "category": "kr_first",
@@ -507,7 +1147,7 @@
       "source_url_hash": "d024a79a0a472b020b0e68e146cf798b7fc225293f337b23f888f9488f191fa0",
       "source_posted_at": "2027-01-02T12:27:13+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 03:27:13 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 - 중앙이코노미뉴스",
       "raw_summary": "진원의 인기 질주, 스타트렌드 K-POP 남자 투표 1위 중앙이코노미뉴스",
       "category": "kr_first",
@@ -533,7 +1173,7 @@
         "raw_kr_sha256": "c59d9a73364819267d408c049963386cdb95d1ad7c8252734326feea620564f6",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T12:27:13+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -632,7 +1272,7 @@
       "source_url_hash": "94bc89d5b51ae1af08dc987223c48da46feb6084c307dac25c2a141da139ce7c",
       "source_posted_at": "2027-01-02T12:01:34+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 12:01:34 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "장윤주, 런던 이주 4개월…영어 공부하다 나이 고민까지",
       "raw_summary": "[스포츠동아 이정연 기자] 모델 겸 배우 장윤주가 영국 런던에서 영어 공부에 매진하며 나이에 대한 고민을 털어놓았다.장윤주는 2일 자신의 유튜브 채널 '윤쥬르 장윤주'를 통해 영어 공부에 한창인 런던 생활을 공개했다.영상 촬영 당시 런던으로 이주한 지 약 4개월이 됐다는 장윤주는 개인 영어 수업을 받고 숙제를 하는 등 학구열을 불태웠다. 집에서도 남편과 딸 리사에게 영어로 대화해 달라고 부탁하는가 하면 자막 없이 애니메이션을 시청하며 영어에 익숙해지려 노력했다.하지만 마음처럼 실력이 늘지 않는 데 대한 답답함도 드러냈다. 완벽하게…",
       "category": "kr_first",
@@ -658,7 +1298,7 @@
         "raw_kr_sha256": "3a3ea5c76ae820dd29ff90a15f9f9b4298a626167da4cda36869d9dff9bd277a",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T12:01:34+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -757,7 +1397,7 @@
       "source_url_hash": "1016c0fdeb697dd15d87bf275c2907baf61c6ddeef171d9b5ff1acb085e3c0e1",
       "source_posted_at": "2027-01-02T11:41:42+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 11:41:42 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "카즈하·레이, 둘만 절친인 줄 알았는데…엄마들까지 친구 됐다",
       "raw_summary": "[스포츠동아 이정연 기자] 르세라핌 카즈하와 아이브 레이의 우정이 두 사람의 어머니에게까지 이어졌다. 딸들이 친구가 된 것을 계기로 \"어머니들도 서로 연락을 주고받으며 친분을 쌓고 있다\"고 밝혔다.2일 유튜브 채널 '스튜디오 모닥'을 통해 공개된 '아이돌 집밥 향우회'에서는 일본 출신 동갑내기 카즈하와 레이가 함께 요리하며 학창 시절부터 아이돌 활동까지 다양한 이야기를 나눴다.카즈하는 어린 시절 어머니에게 자주 만들어 달라고 했던 일본식 쌀 그라탱인 도리아를 준비했다. 최근 오사카를 방문했을 때 어머니와 함께 요리를 연습하고 조리…",
       "category": "kr_first",
@@ -785,7 +1425,7 @@
         "raw_kr_sha256": "ee2968803926f09aa725613608fa36c6dae9680d16dc9c8d2cba1a63601dfc40",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T11:41:42+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -884,7 +1524,7 @@
       "source_url_hash": "737e4117d332af8f82fdfe880c4388a5099bf7350457428b9c9360456e4e19f8",
       "source_posted_at": "2027-01-02T11:31:12+09:00",
       "source_posted_at_raw": "Sat, 2 Jan 2027 11:31:12 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
       "raw_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
       "category": "kr_first",
@@ -914,7 +1554,7 @@
         "raw_kr_sha256": "80c86fee049e14cd228f302370ee68e20c902a29418744eaa643f8b72cb58a4a",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T11:31:12+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1013,7 +1653,7 @@
       "source_url_hash": "d1395cddf603f5c1ebf54e4d25c9bf64b6b798d752a10b42c0686ee0e9fe3732",
       "source_posted_at": "2027-01-02T11:31:03+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 02:31:03 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
       "raw_summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
       "category": "kr_first",
@@ -1039,7 +1679,7 @@
         "raw_kr_sha256": "a50a0676934d29a679e639714047334f1264dfcf18c245eb4542f6ee4adfc1d4",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T11:31:03+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1138,7 +1778,7 @@
       "source_url_hash": "b133b755bf371f81279650ac6409f35a989eaa71f36ec8147cb7c75e5695225e",
       "source_posted_at": "2027-01-02T11:20:37+09:00",
       "source_posted_at_raw": "2027-01-02 11:20:37",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
       "raw_summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
       "category": "comeback",
@@ -1169,7 +1809,7 @@
         "raw_kr_sha256": "06bf06ab44882d1b81b9644d8156ac58aa35fb2cb240df56cd49aa7252f2e0d1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T11:20:37+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1268,7 +1908,7 @@
       "source_url_hash": "c959d28a1edf100df28a3852172b154f0f54a29aa0448216fdfbbd24efdd4efe",
       "source_posted_at": "2027-01-02T10:23:03+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 01:23:03 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 - CBC뉴스",
       "raw_summary": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 CBC뉴스",
       "category": "kr_first",
@@ -1296,7 +1936,7 @@
         "raw_kr_sha256": "9243572b0772a8f1eb6cb484bb3ef2140e5f2c4a8effcb639e6edc068eead8c2",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T10:23:03+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1388,6 +2028,136 @@
     },
     {
       "source_platform": "rss",
+      "source_feed_type": "google_news",
+      "source_name": "Google News (K-pop 검색)",
+      "source_lang": "ko",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9md1NQamhlY3lVQ1N5R3FvY0YtTGx5VGQ1Q0xKQXVCLUtpTEJEdDUwbTFuemZhTk0ydjhVRUxEYmtSd3BEQ3IxUmw1UQ?oc=5",
+      "source_url_hash": "ef0b4eea1afbe56054b9e7abb26e705e72ba902dbfa8617778c3d6711b08000b",
+      "source_posted_at": "2027-01-02T09:55:00+09:00",
+      "source_posted_at_raw": "Sat, 02 Jan 2027 00:55:00 GMT",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
+      "raw_title": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보",
+      "raw_summary": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 재경일보",
+      "category": "comeback",
+      "topic_category": "comeback",
+      "status": "needs_translation",
+      "gate_status": "draft",
+      "is_rumor": false,
+      "rumor_hits": [],
+      "matched_keywords": [
+        "컴백",
+        "컴백쇼",
+        "아이브",
+        "공연"
+      ],
+      "matched_strong_keywords": [
+        "컴백",
+        "컴백쇼",
+        "아이브"
+      ],
+      "gate_bundle_eligible": true,
+      "gate_source_item": {
+        "id": "rss:ef0b4eea1afbe560",
+        "source_platform": "rss",
+        "source_account": null,
+        "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9md1NQamhlY3lVQ1N5R3FvY0YtTGx5VGQ1Q0xKQXVCLUtpTEJEdDUwbTFuemZhTk0ydjhVRUxEYmtSd3BEQ3IxUmw1UQ?oc=5",
+        "source_url_hash": "ef0b4eea1afbe56054b9e7abb26e705e72ba902dbfa8617778c3d6711b08000b",
+        "raw_kr": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보\n\n핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 재경일보",
+        "raw_kr_sha256": "714dfbe1dd4bd9b413cb0160a0888ce5cf07bbc4c7b14ab9804566150752db75",
+        "raw_lang": "ko-KR",
+        "source_posted_at": "2027-01-02T09:55:00+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
+        "category": "comeback",
+        "status": "draft",
+        "is_rumor": false
+      },
+      "times_converted": {
+        "kst": "2027-01-02T09:55:00+09:00",
+        "utc_epoch": 1798851300,
+        "offsets": {
+          "utc": "+00:00",
+          "est": "-05:00",
+          "pst": "-08:00",
+          "jst": "+09:00",
+          "wib": "+07:00"
+        },
+        "dst": {
+          "est": false,
+          "pst": false
+        },
+        "utc": "2027-01-02T00:55:00+00:00",
+        "est": "2027-01-01T19:55:00-05:00",
+        "pst": "2027-01-01T16:55:00-08:00",
+        "jst": "2027-01-02T09:55:00+09:00",
+        "wib": "2027-01-02T07:55:00+07:00"
+      },
+      "guid": "CBMiS0FVX3lxTE9md1NQamhlY3lVQ1N5R3FvY0YtTGx5VGQ1Q0xKQXVCLUtpTEJEdDUwbTFuemZhTk0ydjhVRUxEYmtSd3BEQ3IxUmw1UQ",
+      "raw_item_sha256": "58cd6ec92a7f65715b38173c90363df6fa40d11572936d3985fc02799333e52b",
+      "original_title": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보",
+      "original_lang": "ko",
+      "translations": {
+        "en": {
+          "title": "From Fin.K.L's comeback show to IVE's concert in Japan… The entertainment industry's New Year schedule - Jaekyung Ilbo",
+          "summary": "From Fin.K.L's comeback show to IVE's concert in Japan… The entertainment industry's New Year schedule - Jaekyung Ilbo",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Desde el programa de regreso de Fin.K.L. hasta el concierto de IVE en Japón… La agenda del mundo del espectáculo para el nuevo año - Jaekyung Ilbo",
+          "summary": "Desde el programa de regreso de Fin.K.L. hasta el concierto de IVE en Japón… Agenda del mundo del espectáculo para el nuevo año - Jaekyung Ilbo",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从핑클回归秀到IVE日本演唱会……娱乐圈新年日程 - 财京日报",
+          "summary": "从핑클回归秀到IVE日本演唱会……娱乐圈新年日程表《财经日报》",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "FIN.K.LのカムバックショーからIVEの日本公演まで…芸能界の新年スケジュール - 財京日報",
+          "summary": "FIN.K.LのカムバックショーからIVEの日本公演まで…芸能界の新年スケジュール 財京日報",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من حفل عودة فرقة \"فينكل\" إلى حفل فرقة \"آيف\" في اليابان... جدول فعاليات الوسط الفني في العام الجديد - صحيفة جايكييونغ الإخبارية",
+          "summary": "من حفل عودة فرقة \"فينكل\" إلى حفل فرقة \"آيف\" في اليابان... جدول فعاليات العام الجديد في عالم الفن - صحيفة جايكيغ إيلبو",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От шоу возвращения группы Fin.K.L до концерта группы IVE в Японии… График мероприятий в сфере шоу-бизнеса на Новый год — «Чхэген Ильбо»",
+          "summary": "От шоу возвращения группы Fin.K.L до концерта группы IVE в Японии… График мероприятий в сфере шоу-бизнеса на Новый год. «Чхэген Ильбо»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보",
+          "summary": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 재경일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      },
+      "translation_status": "translated",
+      "translated_at": "2027-01-02T15:42:44+09:00"
+    },
+    {
+      "source_platform": "rss",
       "source_feed_type": "news_rss",
       "source_name": "일간스포츠",
       "source_lang": "ko",
@@ -1395,7 +2165,7 @@
       "source_url_hash": "d800a899daf7428575d06791d9c52a2e1077480e3909933731da142d687ac084",
       "source_posted_at": "2027-01-02T09:39:57+09:00",
       "source_posted_at_raw": "2027-01-02 09:39:57",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "민희진, 뉴진스 향한 변함없는 애정…\"폼이 미쳤다, 활동했으면\"",
       "raw_summary": "민희진 전 어도어 대표(현 오케이레코즈 대표)가 새해 첫날 유튜브 방송에서 그룹 뉴진스에 대한 각별한 애정과 활동 바람을 드러냈다.민희진 대표는 지난 1일 공개된 유튜브 채널 '도시여자대피소' 신년회 특집에서 '2026년의 멋진 여자'로 진행자 김민경과 뉴진스를 꼽았다. 그는 \"긴 활동 공백에도 대중의 긍정적 관심이 높았다\"며 \"'어텐션' 6억 스트리밍 등 전곡이 억대 스트리밍을 이어가는 것은 '폼이 미쳤다'\"고 극찬했다.이어 \"영향력 있는 프로그램에 나온 만큼 꼭 언급하고 싶었다. 멤버들이 활동했으면 좋겠다\"며 \"뉴진스 덕분에…",
       "category": "comeback",
@@ -1425,7 +2195,7 @@
         "raw_kr_sha256": "1791202d37de95f084ad6afe38f37b12e5a7d178a545c99a6a33fa627cf55f61",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:39:57+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1524,7 +2294,7 @@
       "source_url_hash": "39a30edad7cdaea2767b6f6621656dc9090dc85c5b5fddc2aaca099a6a23071c",
       "source_posted_at": "2027-01-02T09:26:59+09:00",
       "source_posted_at_raw": "2027-01-02 09:26:59",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "에프엑스 출신 빅토리아, 파격 쇼트커트 변신…중국 새해 무대 화제",
       "raw_summary": "그룹 에프엑스 출신 빅토리아가 확 달라진 쇼트커트 스타일로 중국 새해맞이 특집 무대에 올라 화제를 모으고 있다.빅토리아는 지난해 12월 31일 중국 후난위성티브이 '2026~2027 과년연창회'에서 저우커위, 라이웨이밍과 '배드 보이'·'배드 가이' 합동 리믹스 무대를 선보였다. 짧은 머리에 검은 가죽 미니 원피스, 붉은 벨트와 가죽 장갑, 짙은 입술 화장을 더해 강렬한 카리스마를 발산했다.파격 변신을 두고 국내외 반응은 엇갈렸다. \"다른 사람인 줄 알았다\"며 낯설어하는 의견과 새 콘셉트와 무대 장악력을 호평하는 목소리가 공존했다…",
       "category": "comeback",
@@ -1557,7 +2327,7 @@
         "raw_kr_sha256": "379343f8380cf0ad921404940b761c0b6db736570405f765a6a2269e6a753954",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:26:59+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1656,7 +2426,7 @@
       "source_url_hash": "e04a30216ac3b859876e46896c3d6b5e45c401f02f719f4570b1cef70a3a18b7",
       "source_posted_at": "2027-01-02T09:22:32+09:00",
       "source_posted_at_raw": "2027-01-02 09:22:32",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "양띠 스타들의 해가 밝았다, '2003년생 황금세대' 두산 이병헌도 다시 날아오를까",
       "raw_summary": "2027년은 정미년(丁未年), 양의 해다. KBO리그에는 유독 야구 잘하는 양띠 선수들이 많다. 김도영(KIA 타이거즈), 문동주, 허인서(이상 한화 이글스), 이재현, 김영웅(이상 삼성 라이온즈), 박영현, 안현민(이상 KT 위즈) 등 리그를 대표하는 젊은 선수들이 2003년생 동갑내기다. 이들이 '황금세대'로 불리는 이유다.이들과 같은 해에 태어난 두산 베어스 좌완 투수 이병헌(24)도 한때 동갑내기 선수들 못지않게 주목받았다.서울고 시절 이병헌은 고교야구 최상위권 투수로 평가받으며 서울권 1차 지명 1순위 후보로 꼽혔다. 고…",
       "category": "kr_first",
@@ -1682,7 +2452,7 @@
         "raw_kr_sha256": "5a1f600e76f826d5ea0f22eac3264593d60330790ce70d67fbed122cb3b966d7",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:22:32+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -1781,7 +2551,7 @@
       "source_url_hash": "8d5f4525bd81a0d19eca1ce638024fc7bd2eb8f70a75febe350d32151758931b",
       "source_posted_at": "2027-01-02T09:22:10+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 00:22:10 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 - 내외일보",
       "raw_summary": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 내외일보",
       "category": "comeback",
@@ -1807,7 +2577,7 @@
         "raw_kr_sha256": "d72cd0f81c410b9c32d65d715d414892d0228ed77508e02c9302e4b39965bc95",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:22:10+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -1906,7 +2676,7 @@
       "source_url_hash": "2867f4aaaf8b35151458e9cd7f5f131ce171eaac221a3cd0e22fb50012d82b04",
       "source_posted_at": "2027-01-02T09:06:15+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 00:06:15 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "이효리 핑클 컴백…21년 만에 완전체 활동 - 재경일보",
       "raw_summary": "이효리 핑클 컴백…21년 만에 완전체 활동 재경일보",
       "category": "comeback",
@@ -1932,7 +2702,7 @@
         "raw_kr_sha256": "43738694916e795dba1fcc18cc3f5343c8ffbc218fb4bb6ddd2155d24225259f",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:06:15+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2031,7 +2801,7 @@
       "source_url_hash": "71ad0507ab8e082f02c6d653cf49738c16bed3940669e52ac5450089848cbd49",
       "source_posted_at": "2027-01-02T09:00:04+09:00",
       "source_posted_at_raw": "Sat, 2 Jan 2027 09:00:04 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
       "raw_summary": "(서울=연합뉴스) 김빛나 기자 = 드라마 '나의 아저씨' 오리지널사운드트랙(OST) 수록곡 '어른'을 작곡한 박성일 씨가 다른 드라마 OST 작...",
       "category": "comeback",
@@ -2059,7 +2829,7 @@
         "raw_kr_sha256": "a5f7ca801e63b0e2365950a49edf0297213c9306d267f5eff16d24b989b0c71b",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T09:00:04+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2158,7 +2928,7 @@
       "source_url_hash": "da1e70a813da12a24a2f5067f29d82855a58e29c4bd020af57ade9035f855372",
       "source_posted_at": "2027-01-02T08:49:20+09:00",
       "source_posted_at_raw": "2027-01-02 08:49:20",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "\"슈팅 그 이상의 능력을 갖췄다\" 美 매체도 주목한 이현중, NBA 입성 기회 찾아올까",
       "raw_summary": "꿈의 무대를 향해 달려가는 이현중(26·립시티 리믹스)에게 기회의 시간이 다가오고 있다. 미국프로농구(NBA) 구단들의 계약 허용 시점을 앞두고 미국 현지에서도 이현중의 경쟁력에 주목했다.미국 스포츠 계약 및 연봉 전문 매체 스포트랙은 NBA 구단과 계약을 맺을 만한 G리그 선수들을 소개했다. 지난달 19일부터 22일까지 미국 올랜도에서 열린 G리그 쇼케이스를 계기로 경기 영상 분석과 NBA 구단 프런트 관계자, 스카우트, 선수 에이전트 등과의 대화를 토대로 후보를 추렸다.득점원, 윙, 빅맨, 플레이메이커 등 네 부문에서 총 20…",
       "category": "kr_first",
@@ -2185,7 +2955,7 @@
         "raw_kr_sha256": "833dd8c988402cd5d2e02047267491db7d4a689750f980778d277eabeb69a007",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T08:49:20+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2284,7 +3054,7 @@
       "source_url_hash": "0222a36da163e701e6047ac3f067a1cf13a1479007e8c277f2fb0b4fe726b030",
       "source_posted_at": "2027-01-02T08:40:57+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 08:40:57 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "리센느, 한 끼에 110만 원…대표가 개인카드 긁었다 (전참시)",
       "raw_summary": "[스포츠동아 이정연 기자] 그룹 리센느가 대만 가오슝에서 한 끼에 110만 원에 달하는 초호화 코스 요리를 대접받는다.2일 방송되는 MBC '전지적 참견 시점'에서는 글로벌 시상식 참석을 위해 가오슝을 찾은 리센느의 일상이 공개된다.리센느는 공항에서부터 현지 인기를 실감한다. 길거리에서도 멤버들을 알아본 팬들의 발길이 이어지면서 즉석 팬미팅이 펼쳐진다.지난 한 해 쉼 없이 달려온 멤버들을 위해 '꾸대표'는 레스토랑에서 통 크게 개인카드를 꺼내 든다. 한 끼 식사 비용만 무려 110만 원. 난생처음 접하는 초호화 코스 요리에 멤버들…",
       "category": "kr_first",
@@ -2310,7 +3080,7 @@
         "raw_kr_sha256": "62f2a0b662d9422baab4f94c9839960c1ec28c57cc9e9fb3588a6bd95116d130",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T08:40:57+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2409,7 +3179,7 @@
       "source_url_hash": "b328918366a23e048f62f0b89eb0ffc7994ee200e41afecfdbd489dd804095c4",
       "source_posted_at": "2027-01-02T08:40:00+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 23:40:00 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 - 재경일보",
       "raw_summary": "핑클 22년 만에 컴백…양띠 스타들 새해 활동 돌입 재경일보",
       "category": "comeback",
@@ -2435,7 +3205,7 @@
         "raw_kr_sha256": "970a5660c469feaafff164f863b49151f6eadcc71bae5af0f123b51603fa2e10",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T08:40:00+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2534,7 +3304,7 @@
       "source_url_hash": "189692b67d8db10d5b7a5a72e02f2a1f54b29ed1bd695f7b28b925573b54067a",
       "source_posted_at": "2027-01-02T08:23:36+09:00",
       "source_posted_at_raw": "2027-01-02 08:23:36",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "2027년에도 이어지는 엄지성의 상승세…리그 8호 골·5G 연속 공격포인트",
       "raw_summary": "해가 바뀌어도 엄지성(24·스완지 시티)의 기세는 꺾이지 않았다. 새해 첫 경기부터 골망을 흔들며 팀에 승리를 안겼다.엄지성은 2일(한국시간) 영국 웨일스 스완지의 스완지닷컴 스타디움에서 열린 2026~27 잉글랜드 챔피언십(2부리그) 25라운드 찰턴 애슬레틱과의 홈 경기에서 쐐기 골을 터뜨리며 팀의 3-1 승리를 이끌었다.왼쪽 측면 공격수로 선발 출전한 엄지성은 팀이 2-1로 앞선 전반 추가시간 해결사로 나섰다. 필립 리사의 패스를 받은 엄지성은 페널티지역 왼쪽에서 개인기로 상대 수비수 타일러 빈던을 따돌린 뒤 오른발 감아차기로…",
       "category": "kr_first",
@@ -2560,7 +3330,7 @@
         "raw_kr_sha256": "94da9ef9e0c5d4dbd1af2567de72412f9b913925545e709821a46b0f559a908f",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T08:23:36+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -2659,7 +3429,7 @@
       "source_url_hash": "6ea83e663dde421d945022addbac3f917a3fd3afa3e4758707e9d909a77693af",
       "source_posted_at": "2027-01-02T08:11:45+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 23:11:45 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "에이엔, 13일 한일 동시 컴백 - bnt뉴스",
       "raw_summary": "에이엔, 13일 한일 동시 컴백 bnt뉴스",
       "category": "comeback",
@@ -2685,7 +3455,7 @@
         "raw_kr_sha256": "7fa3b14467febafa0b05d30b82ce4cf84a534efc23a5b7d22aef11131386fcf1",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T08:11:45+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "comeback",
         "status": "draft",
         "is_rumor": false
@@ -2777,256 +3547,6 @@
     },
     {
       "source_platform": "rss",
-      "source_feed_type": "google_news",
-      "source_name": "Google News (K-pop 검색)",
-      "source_lang": "ko",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNF82SW9EQXJ3ejA5aUpzU3h4WWFNcXVLUWZHa3Awck5nUTdLVDN4b3ZhQ20tX3pFMmQ3OGVrZWFwRnpjcE5nTUhmRU5HRi03ZXBXS0paMHg5Qy1rNl9jX3J4YjdOS1RtaVB4VVBNbXZMQVJ6NEdqMVdRX3ozNUEyWA?oc=5",
-      "source_url_hash": "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef",
-      "source_posted_at": "2027-01-02T08:10:57+09:00",
-      "source_posted_at_raw": "Fri, 01 Jan 2027 23:10:57 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
-      "raw_title": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스",
-      "raw_summary": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 스타뉴스",
-      "category": "comeback",
-      "topic_category": "comeback",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "컴백"
-      ],
-      "matched_strong_keywords": [
-        "컴백"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:7c220c5beeb20c2b",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNF82SW9EQXJ3ejA5aUpzU3h4WWFNcXVLUWZHa3Awck5nUTdLVDN4b3ZhQ20tX3pFMmQ3OGVrZWFwRnpjcE5nTUhmRU5HRi03ZXBXS0paMHg5Qy1rNl9jX3J4YjdOS1RtaVB4VVBNbXZMQVJ6NEdqMVdRX3ozNUEyWA?oc=5",
-        "source_url_hash": "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef",
-        "raw_kr": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스\n\n'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 스타뉴스",
-        "raw_kr_sha256": "508ff8420eea968b536c9945d3547d77bc0db809c4ad3df13ee734732ab4a930",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-02T08:10:57+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
-        "category": "comeback",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-02T08:10:57+09:00",
-        "utc_epoch": 1798845057,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T23:10:57+00:00",
-        "est": "2027-01-01T18:10:57-05:00",
-        "pst": "2027-01-01T15:10:57-08:00",
-        "jst": "2027-01-02T08:10:57+09:00",
-        "wib": "2027-01-02T06:10:57+07:00"
-      },
-      "guid": "CBMigAFBVV95cUxPNF82SW9EQXJ3ejA5aUpzU3h4WWFNcXVLUWZHa3Awck5nUTdLVDN4b3ZhQ20tX3pFMmQ3OGVrZWFwRnpjcE5nTUhmRU5HRi03ZXBXS0paMHg5Qy1rNl9jX3J4YjdOS1RtaVB4VVBNbXZMQVJ6NEdqMVdRX3ozNUEyWA",
-      "raw_item_sha256": "9cbabdaefe1741c84a7f50b837ab7e2f5886aa66affe024733455be7c5894c71",
-      "original_title": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "'Modern Family Daughter-in-Law' Noh Hyun-Jeong, Comeback to KBS After 20 Years - Star News",
-          "summary": "'Modern Family Daughter-in-Law' Noh Hyun-jung, KBS comeback after 20 years Star News",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "'La nuera de Modern Family' Noh Hyun-Jeong, regresa a KBS después de 20 años - Star News",
-          "summary": "'Modern Family Daughter-in-Law' Noh Hyun-jung, regreso de KBS después de 20 años Star News",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "《摩登家庭儿媳妇》卢贤正时隔20年重返KBS - 明星新闻",
-          "summary": "《摩登家庭儿媳妇》卢贤静时隔20年回归KBS 明星新闻",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "「現代家の嫁」ノ・ヒョンジョン、20年ぶりの親情KBSカムバック - スターニュース",
-          "summary": "「現代家の嫁」ノ・ヒョンジョン、20年ぶりの親情KBSカムバックスターニュース",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "زوجة ابن \"العائلة الحديثة\" نوه هيون جيونغ تعود إلى قناة KBS بعد 20 عامًا - أخبار النجوم",
-          "summary": "\"زوجة ابن العائلة الحديثة\" نوه هيون جونغ، عودة قناة KBS بعد 20 عامًا - مقالات اليوم - News.tn",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "Невестка из «Современной семьи» Но Хён Чжон возвращается на KBS спустя 20 лет – Star News",
-          "summary": "Невестка из «Современной семьи» Но Хён Чжон, возвращение на KBS спустя 20 лет Star News",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 - 스타뉴스",
-          "summary": "'현대家 며느리' 노현정, 20년만 친정 KBS 컴백 스타뉴스",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-02T14:36:50+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "google_news",
-      "source_name": "Google News (K-pop 검색)",
-      "source_lang": "ko",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16?oc=5",
-      "source_url_hash": "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d",
-      "source_posted_at": "2027-01-02T07:48:08+09:00",
-      "source_posted_at_raw": "Fri, 01 Jan 2027 22:48:08 GMT",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
-      "raw_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
-      "raw_summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "방탄소년단"
-      ],
-      "matched_strong_keywords": [
-        "방탄소년단"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:cd37ee4d8b9ae680",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16?oc=5",
-        "source_url_hash": "cd37ee4d8b9ae6807110070caec655a1515df25909d108b11638d858ee32e24d",
-        "raw_kr": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스\n\n방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
-        "raw_kr_sha256": "43fb4279e1326c42e319f01cdafe7a43ad353d269762baedc041a46e6ace10df",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-02T07:48:08+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-02T07:48:08+09:00",
-        "utc_epoch": 1798843688,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T22:48:08+00:00",
-        "est": "2027-01-01T17:48:08-05:00",
-        "pst": "2027-01-01T14:48:08-08:00",
-        "jst": "2027-01-02T07:48:08+09:00",
-        "wib": "2027-01-02T05:48:08+07:00"
-      },
-      "guid": "CBMidEFVX3lxTE9IRlhZUzVzTHVYUkhTc2piVnZBd1g1RS1LWHdYVmZqWjRxQkcxYzRmaThqRlJaVzBVRmxmU0FmZjRLN0h1WDNxa3BrZkxQdVdmSkNNaVpNajF6MS1qWjVzeHhUSmNEYUlvZUd1enJ3d2EzQS16",
-      "raw_item_sha256": "4cdff23d5b42d4c3f48ecc8a5dfd4e631d389fa90a0c5fec9babf3619bc5738c",
-      "original_title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "BTS' Jin Claims 'Throne' as Best Idol for 2 Consecutive Weeks.. No. 1 in the Male Category for the 4th Week of December - Star News",
-          "summary": "BTS's Jin holds the 'throne' of Best Idol for two consecutive weeks... No. 1 in the male category for the fourth week of December - Star News",
-          "lang": "en",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre - Star News",
-          "summary": "Jin de BTS, «rey» de Bestidol por segunda semana consecutiva... Número 1 en la categoría masculina en la cuarta semana de diciembre StarNews",
-          "lang": "es",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "防弹少年团的 JIN 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
-          "summary": "防弹少年团 Jin 连续两周蝉联“最佳偶像”宝座……12 月第 4 周男子组排名第一 - StarNews",
-          "lang": "zh",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "BTSのジン、ベストアイドルで2週連続「王座」…男性部門で12月第4週1位 - STARNEWS",
-          "summary": "BTSのジン、ベストアイドルで2週連続「王座」..男性部門12月第4週1位 スターニュース",
-          "lang": "ja",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "جين من فرقة BTS يحتل \"العرش\" في تصنيف \"أفضل أيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الرجال للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
-          "summary": "جين من فرقة BTS، \"على العرش\" في تصنيف \"بست آيدول\" لأسبوعين متتاليين.. المرتبة الأولى في فئة الذكور للأسبوع الرابع من شهر ديسمبر - ستار نيوز",
-          "lang": "ar",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "Джин из BTS две недели подряд занимает «трон» в рейтинге Best Idol... 1-е место в мужской категории на 4-й неделе декабря - Star News",
-          "summary": "Джин из BTS занимает «трон» в рейтинге «Лучший айдол» 2 недели подряд... 1-е место в мужской категории за 4-ю неделю декабря. Star News",
-          "lang": "ru",
-          "provider": "mymemory",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 - 스타뉴스",
-          "summary": "방탄소년단 진, 베스트아이돌 2주 연속 '왕좌'..남자 부문 12월 4주차 1위 스타뉴스",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-02T08:02:10+09:00"
-    },
-    {
-      "source_platform": "rss",
       "source_feed_type": "news_rss",
       "source_name": "동아일보 연예",
       "source_lang": "ko",
@@ -3034,7 +3554,7 @@
       "source_url_hash": "5a34a07fcceb8f212e538607f96fed17844402e74794fab7f116f2b2365014e0",
       "source_posted_at": "2027-01-02T07:46:47+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 07:46:47 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "카즈하, 새해엔 '거슬리는 여자' 되고 싶다…\"드디어 내 시대?\" (빈집대성)",
       "raw_summary": "[스포츠동아 이정연 기자] 그룹 르세라핌의 카즈하가 새해 얻고 싶은 수식어로 '거슬리는 여자'를 꼽아 웃음을 안겼다.2003년생 양띠인 카즈하는 1일 유튜브 채널 '집대성'의 '빈집대성'에 출연해 에이핑크 박초롱, 멜로망스 김민석, 투어스 신유 등 양띠 스타들과 새해를 맞았다.카즈하는 \"나이를 먹을수록 점점 더 아름다워진다고 하더라. 어른의 향기가 날 것 같아 기대된다\"며 새해를 맞는 소감을 밝혔다.섭외 연락을 받았을 당시에는 \"드디어 내 시대가 오는 건가?\"라는 생각이 들었다고 말하는가 하면 올해 얻고 싶은 수식어로는 '거슬리는…",
       "category": "kr_first",
@@ -3065,7 +3585,7 @@
         "raw_kr_sha256": "79becd65a01288b7b1378ae1ec850980b9b8ce37366ae365c455c1740a40ea8c",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T07:46:47+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3164,7 +3684,7 @@
       "source_url_hash": "0762a883216a6a352e91ea33bb36ab1cf6171f77e4de3ca23245cfeeb28560e6",
       "source_posted_at": "2027-01-02T07:28:35+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 07:28:35 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "카리나, 귀가하면 씻기 전 무조건 소파행…침대는 절대 안 돼",
       "raw_summary": "[스포츠동아 이정연 기자] 그룹 에스파의 카리나가 집에 돌아오면 바로 씻지 않고 소파에 눕는다고 고백했다. 샤워는 하루에 한 번만 한다는 솔직한 발언으로 웃음을 안겼다.1일 유병재의 유튜브 채널을 통해 공개된 '[뉘쇼] 1월 1일이 생일인데 누군지 모름;'이라는 제목의 영상에는 카리나가 게스트로 출연했다.이날 익명의 제보자는 카리나의 평소 생활 습관에 대해 \"집에 들어가서 바로 씻는 편은 아닌 것 같다. 누워 있는 걸 굉장히 좋아한다\"고 폭로했다.이에 카리나는 \"잘 안 씻는 게 아니라 집에 들어가면 바로 씻는 분들이 있지 않나.…",
       "category": "kr_first",
@@ -3190,7 +3710,7 @@
         "raw_kr_sha256": "cd4ce47ae67d71dd3393c9289de6b9bff5d05f5237317837be5b3fe915d4bd15",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T07:28:35+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3289,7 +3809,7 @@
       "source_url_hash": "131020f800ac3ee721b77e3db2544ab51d68e6de490c7a1cf7815da8f953822a",
       "source_posted_at": "2027-01-02T07:19:32+09:00",
       "source_posted_at_raw": "Sat, 02 Jan 2027 07:19:32 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지",
       "raw_summary": "[스포츠동아 이정연 기자] 그룹 베스티의 다혜가 재결합 이후 살이 빠진 모습을 걱정하는 팬들에게 5kg 증량을 약속했다.1일 다혜의 유튜브 채널 '다혜가다했다'에는 '베스티 첫 팬미팅ㅣ꿈이라면 깨고 싶지 않은 소중한 순간들'이라는 제목의 영상이 공개됐다.영상에는 마카오 팬미팅부터 MBC '가요대제전'까지 연말 일정을 소화하는 다혜의 모습이 담겼다.마카오 출국 당일 새벽 5시 52분 카메라를 켠 다혜는 \"한숨도 못 잔 상황이다. 가요대제전 무대 연습과 팬미팅 연습을 하고 집에 갔는데 잠이 너무 안 오더라\"고 털어놓았다.마카오에서 베…",
       "category": "kr_first",
@@ -3318,7 +3838,7 @@
         "raw_kr_sha256": "e0e91242a029ac92620cd0e9234273607ad510fd827b2e979276f7e0044e9044",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T07:19:32+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3417,7 +3937,7 @@
       "source_url_hash": "7078a4bcc3091b3bca4552df6337effd8b0dd939637121c1561d99d6b52c6d96",
       "source_posted_at": "2027-01-02T06:20:03+09:00",
       "source_posted_at_raw": "2027-01-02 06:20:03",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "매크로는 안 되고 AI 비서는 된다?…공연 예매의 새로운 변수 [이수진의 1열 리포트]",
       "raw_summary": "인공지능(AI)이 식당 예약과 상품 구매를 넘어 공연 티켓 예매 시장까지 파고들고 있다. 이용자를 대신해 각종 업무를 수행하는 AI 에이전트 서비스, 이른바 'AI 비서'가 빠르게 대중화되면서다. 공연 예매의 편의성을 높일 수 있다는 기대가 나오는 한편, 기존 부정 예매 수단인 매크로와의 경계가 모호해지면서 예매 공정성을 둘러싼 새로운 논쟁도 일고 있다. 최근 국내외 주요 플랫폼들은 잇따라 AI 비서 서비스를 선보이고 있다. 앱 분석 서비스 와이즈랩·리테일에 따르면 해당 시장에서 선두를 달리고 있는 '피클'의 지난해 12월 21~…",
       "category": "kr_first",
@@ -3447,7 +3967,7 @@
         "raw_kr_sha256": "d935182f00a22382ace1fba1450c49f6f9c3cecc9497f6a99e150b0d7b66fd86",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-02T06:20:03+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -3540,152 +4060,13 @@
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
-      "source_name": "일간스포츠",
-      "source_lang": "ko",
-      "source_url": "https://isplus.com/article/view/isp202612310040",
-      "source_url_hash": "6049dee82dfeb77af137b316311f0f2b4d46d1fe44b7d52c9951b8ff5f57b271",
-      "source_posted_at": "2027-01-02T06:00:04+09:00",
-      "source_posted_at_raw": "2027-01-02 06:00:04",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
-      "raw_title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
-      "raw_summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이…",
-      "category": "comeback",
-      "topic_category": "comeback",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "미니앨범",
-        "앨범",
-        "타이틀곡",
-        "걸그룹",
-        "보이그룹",
-        "안무",
-        "하이브",
-        "SM엔터"
-      ],
-      "matched_strong_keywords": [
-        "미니앨범",
-        "앨범",
-        "타이틀곡",
-        "걸그룹",
-        "보이그룹",
-        "안무",
-        "하이브",
-        "SM엔터"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:6049dee82dfeb77a",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://isplus.com/article/view/isp202612310040",
-        "source_url_hash": "6049dee82dfeb77af137b316311f0f2b4d46d1fe44b7d52c9951b8ff5f57b271",
-        "raw_kr": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]\n\n2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이 흐름은 12월 개최를 앞둔 K팝 축제 '패노메논'으로 이어질 전망이지만, 행사를 둘러싼 업계 안팎의 기대와 우려가 교차하고 있어 향후 행보에 시선이 쏠린다. ◆'포스트 5세대' 선점전… 대형·중소 기획사 신인 대전2027년 가요계 포문을 여는 것은 차세대 시장을 겨냥한 신인 그룹 경쟁이다. 가장 먼저 테이프를 끊는 곳은 JYP엔터테인먼트(이하 JYP)와 SM엔터테인먼트(이하 SM)다. 두 대형 기획사는 공교롭게도 오는 1월 11일 나란히 신인 보이그룹을 출격시키며 정면승부를 예고했다.JYP가 킥플립 이후 2년 만에 선보이는 첫 보이그룹 오브더블루는 걸그룹 엔믹스를 배출한 아티스트 본부 스쿼드가 제작한 첫 보이그룹이기도 하다. 4명으로 구성된 이들은 데뷔 당일 첫 미니앨범 '아웃 오브 더 블루'를 발매하고 타이틀곡 '100번 바이'로 활동에 나선다.같은 날 데뷔하는 SM의 9인조 보이그룹 익스틴스는 NCT 위시 이후 약 3년 만에 선보이는 보이그룹이다. 에너지와 결의, 꿈·우정·호기심·모험을 소중히 여기는 마음, 하나의 정신을 결합한 팀명처럼 다인원 특유의 시너지와 퍼포먼스를 앞세울 예정이다. YG엔터테인먼트(이하 YG) 역시 신인 보이그룹과 걸그룹을 동시에 띄우는 승부수를 던진다. 2020년 트레저 이후 7년 만의 보이그룹이자 2024년 베이비몬스터 이후 3년 만의 걸그룹으로, 양현석 총괄 프로듀서가 사내 60여 명의 전문 프로듀서와 긴밀히 소통하며 선곡부터 녹음, 안무까지 제작 전반을 직접 챙기고 있다. YG는 연말 데모곡 녹음을 마치고 타이틀이 확정되는 대로 구체적인 데뷔 일정을 공개할 예정이다.대형 기획사 외에도 각양각색의 색깔을 지닌 신예들이 출격을 대기 중이다. 드라마 '킹덤', '이상한 변호사 우영우' 제작사 에이스토리는 2월 첫 음악 아티스트로 5인조 보이그룹 보이드태그를 론칭한다. 프리데뷔 싱글 '로스트 인 서울 시티'를 통해 첫발을 뗀 이들은 영상 제작 노하우를 살려 음악과 스토리텔링을 결합한 차별화된 세계관을 선보일 계획이다.키스오브라이프의 소속사 S2엔터테인먼트도 2027년 3월 7인조 보이그룹을 론칭하며 4년 만에 신예 라인업을 확장한다.이 밖에도 젤리피쉬엔터테인먼트의 신인 그룹 앤무아가 1월 데뷔를 앞두고 있으며, 오마이걸 출신 아린이 소속된 기획사의 첫 걸그룹 핍도 이색적인 프로모션으로 데뷔 전부터 팬들의 호기심을 자극하고 있다. ◆세대 초월한 향수의 귀환…레전드 그룹 주년 릴레이신인들의 패기에 맞서 가요계의 뿌리를 닦은 '전설'들도 2027년 대거 소환된다. 1·2세대 대표 그룹들이 나란히 데뷔 30주년과 20주년이라는 기념비적인 해를 맞이하며 연중 내내 반가운 소식이 이어진다.상반기부터 열기는 뜨겁다. 2~3월에는 2000년대 후반 가요계를 휩쓸며 걸그룹 전성시대를 열었던 원더걸스와 카라가 데뷔 20주년을 맞이한다. 이어 4월에는 1세대 대표 아이돌 젝스키스가 데뷔 30주년이라는 대기록을 세운다. 하반기에도 레전드들의 행보는 계속된다. 8월에는 '국민 걸그룹' 소녀시대가 데뷔 20주년을 맞고, 11월에는 1세대 원조 요정 S.E.S.가 데뷔 30주년의 금자탑을 쌓는다. 앞서 멤버 바다는 지난 11월 데뷔 29주년을 맞아 유진, 슈와 함께한 모습을 공개하며 30주년 기념 콘서트 개최를 두고 고민이 많다고 밝혀 완전체 무대에 대한 기대감을 높였다.가장 구체적인 행보를 알린 팀은 핑클이다. 1998년 '블루 레인'으로 데뷔해 수많은 히트곡을 남긴 핑클은 21년 만에 완전체로 돌아온다. 최근 재결합을 공식화한 이들은 2019년 예능 '캠핑클럽' 당시의 단발성 이벤트와 달리, 새 앨범 발매와 오프라인 공연이라는 '정공법'으로 2027년 가요계에 새로운 도전을 던진다. ◆기대와 우려 교차하는 12월…시험대 오른 K팝 축제 '패노메논'연초 신인들의 등장과 연중 이어진 레전드들의 귀환으로 달아오른 2027년 가요계는 12월 열리는 초대형 K팝 축제 패노메논에서 정점을 겸한 변곡점을 맞는다.'팬들이 일으키는 현상'을 뜻하는 패노메논은 박진영 JYP CCO가 이끄는 대중문화교류위원회와 하이브·SM·JYP·YG 등 4대 기획사가 합작법인을 설립해 공동 추진하는 프로젝트다. 2027년 12월 2일부터 12일까지 11일간 창동 서울아레나와 고양 킨텍스 제2전시장 일대에서 열리며, 국내외 페스티벌과 팬덤 시상식, 글로벌 거점 K컬처 센터 건립 등 3대 사업을 축으로 삼는다. 특히 킨텍스에는 식품·뷰티·패션·게임·웹툰 등 전시·체험관을 꾸려 K팝의 인기를 연관 산업 소비로 확장하겠다는 구상이다. 주최 측은 해외 방문객 20만 명을 포함한 총 52만 명 운집과 1조 원 이상의 경제효과를 점치고 있으며, 2028년 5월 미국 로스앤젤레스를 시작으로 해외 투어에 나서 '한국판 코첼라'의 기틀을 다진다는 청사진을 내놨다.그러나 야심 찬 청사진 이면에는 민간 성격의 대형 행사에 대한 정부 재정 투입의 적절성과 '경제효과 1조 원' 추산치의 검증 필요성을 둘러싼 정치권과 업계의 물음표가 따라붙는다. 여기에 '팬덤 시상식'의 객관적 평가 기준 마련과 공정성 확보에 대한 현장 우려까지 겹치는 가운데, 결국 4대 기획사가 손을 맞잡은 '패노메논'이 '특정 기획사만의 리그'라는 의구심을 걷어내고 중소 기획사와 다양한 장르의 아티스트까지 아우르는 동반 성장의 장으로 자리 잡을 수 있느냐가 성패를 가를 전망이다.유지희 기자 yjhh@edaily.co.kr",
-        "raw_kr_sha256": "3a24a4f5da763cf13794e184e3fd9ee93716e09006fdbfb46af45360b00836c0",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-02T06:00:04+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
-        "category": "comeback",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-02T06:00:04+09:00",
-        "utc_epoch": 1798837204,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T21:00:04+00:00",
-        "est": "2027-01-01T16:00:04-05:00",
-        "pst": "2027-01-01T13:00:04-08:00",
-        "jst": "2027-01-02T06:00:04+09:00",
-        "wib": "2027-01-02T04:00:04+07:00"
-      },
-      "guid": "isp202612310040",
-      "raw_item_sha256": "5ec54f53b16ae6ae13a1b79f462f2a0e0eb5d807cd6cb0205232076bb11a3f46",
-      "original_title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "From JYP·SM·YG rookie competition to the return of Fin.K.L. and Panomenon... K-pop's three major keywords [2027 New Year Lineup-Kpop]",
-          "summary": "The year 2027 has dawned. Like a warmth that does not cool down easily, this year's popular culture is moving towards strengthening its own color and depth rather than rapid expansion. We looked at the topography of popular culture in 2027, which will be created by OTT, pop music, movies, and broadcasting in different trends. <Editor's note> In 2027, K-pop's clock turns inexorably, encompassing the future, past, and present. If the battle for leadership in the 'post 5th generation' between large entertainment companies, which begins at the beginning of the year, proves the industry's growth engine, the relay anniversary event of 1st and 2nd generation legends revives the deep history and nostalgia that K-pop has built up. this…",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "De la competencia de novatos de JYP·SM·YG al regreso de Fin.K.L. y Panomenon... Las tres palabras clave principales del K-pop [Alineación de Año Nuevo 2027-Kpop]",
-          "summary": "Ha amanecido el año 2027. Como una calidez que no se enfría fácilmente, la cultura popular de este año avanza hacia el fortalecimiento de su propio color y profundidad en lugar de una rápida expansión. Analizamos la topografía de la cultura popular en 2027, que será creada por OTT, música pop, películas y transmisiones en diferentes tendencias. <Nota del editor> En 2027, el reloj del K-pop gira inexorablemente, abarcando el futuro, el pasado y el presente. Si la batalla por el liderazgo en la 'pos quinta generación' entre las grandes compañías de entretenimiento, que comienza a principios de año, demuestra ser el motor de crecimiento de la industria, el evento de aniversario de relevo de las leyendas de la primera y segunda generación revive la profunda historia y la nostalgia que el K-pop ha acumulado. este…",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "从JYP·SM·YG新人大赛到Fin.K.L的回归还有Panomenon...K-pop的三大关键词【2027新年阵容-Kpop】",
-          "summary": "2027年已经到来。就像一股不易冷却的温暖，今年的流行文化正在走向强化自身的色彩和深度，而不是快速扩张。我们观察了2027年流行文化的版图，这将由OTT、流行音乐、电影和广播等不同趋势共同创造。 <编者注> 2027 年，韩国流行音乐的时钟无情地转动，涵盖未来、过去和现在。如果说从今年年初开始的大型娱乐公司之间的“后第五代”领导权之争证明了该行业的增长引擎，那么第一代和第二代传奇人物的接力周年纪念活动则重振了韩国流行音乐所建立的深厚历史和怀旧情怀。这…",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "JYP・SM・YG新人大戦からピンクル帰還・パノメノンまで…Kポップ3大キーワード [2027新年ラインナップ-歌謡]",
-          "summary": "2027年、丁未年が明るかった。簡単に冷えないぬくもりのように、今年の大衆文化は、急速な拡張よりも毎年の色と深さを固める方向に進む。 OTT、歌謡、映画、放送がそれぞれ異なる流れの中で作っていく2027年の大衆文化の地形を見てみた。 ＜編集者週＞ 2027年Kポップの時計は未来と過去、そして現在をすべて合わせて慌てずに帰る。年初から幕をあげる大型企画会社らの「ポスト5世代」主導権争いが産業の成長動力を証明すれば、1・2世代レジェンドたちのリレー周年行事はKポップが築いてきた深い歴史と香水を蘇る。この…",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "من منافسة المبتدئين JYP·SM·YG إلى عودة Fin.K.L. و Panomenon... الكلمات الرئيسية الثلاث للكيبوب [تشكيلة العام الجديد 2027-Kpop]",
-          "summary": "لقد بزغ فجر عام 2027. مثل الدفء الذي لا يبرد بسهولة، تتجه الثقافة الشعبية هذا العام نحو تعزيز لونها وعمقها بدلاً من التوسع السريع. لقد نظرنا إلى تضاريس الثقافة الشعبية في عام 2027، والتي سيتم إنشاؤها بواسطة OTT وموسيقى البوب ​​والأفلام والبث في اتجاهات مختلفة. <ملاحظة المحرر> في عام 2027، تدور ساعة موسيقى البوب ​​الكورية بلا هوادة، لتشمل المستقبل والماضي والحاضر. إذا كانت المعركة على القيادة في \"الجيل ما بعد الخامس\" بين شركات الترفيه الكبرى، والتي تبدأ في بداية العام، تثبت محرك نمو الصناعة، فإن حدث الذكرى السنوية لأساطير الجيل الأول والثاني يعيد إحياء التاريخ العميق والحنين الذي بنته موسيقى البوب ​​الكورية. هذا…",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "От соревнований новичков JYP·SM·YG до возвращения Fin.K.L. и Panomenon... Три основных ключевых слова K-pop [Новогодний состав 2027 года-Kpop]",
-          "summary": "Наступил 2027 год. Подобно теплу, которое нелегко остыть, популярная культура в этом году движется в направлении усиления своего цвета и глубины, а не быстрого расширения. Мы рассмотрели топографию популярной культуры 2027 года, которую будут создавать ОТТ, поп-музыка, кино и радиовещание в разных направлениях. <Примечание редактора> В 2027 году часы K-pop неумолимо поворачиваются, охватывая будущее, прошлое и настоящее. Если битва за лидерство в «пост-пятом поколении» между крупными развлекательными компаниями, которая начинается в начале года, доказывает, что это двигатель роста индустрии, то юбилейное эстафетное мероприятие легенд 1-го и 2-го поколения возрождает глубокую историю и ностальгию, которую накопил K-pop. этот…",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [2027 신년라인업-가요]",
-          "summary": "2027년 정미년(丁未年)이 밝았다. 쉽게 식지 않는 온기처럼, 올해 대중문화는 빠른 확장보다 저마다의 색과 깊이를 다지는 방향으로 나아간다. OTT, 가요, 영화, 방송이 각기 다른 흐름 속에서 만들어갈 2027년 대중문화의 지형을 짚어봤다. <편집자 주>2027년 K팝의 시계는 미래와 과거, 그리고 현재를 모두 아우르며 거침없이 돌아간다. 연초부터 막을 올리는 대형 기획사들의 '포스트 5세대' 주도권 다툼이 산업의 성장 동력을 증명한다면, 1·2세대 레전드들의 릴레이 주년 행사는 K팝이 쌓아온 깊은 역사와 향수를 되살린다. 이…",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-02T06:29:00+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
       "source_name": "Soompi",
       "source_lang": "en",
       "source_url": "https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser",
       "source_url_hash": "8b924091a502491a805aba2c768fd84242bb9327174b30ff891369fe6f7dd5d7",
       "source_posted_at": "2027-01-01T21:26:06+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 12:26:06 +0000",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "Watch: Kim Moo Yul's Secret Agent Past Is Filled With Classified Codes In \"Mr. Barcode\" Teaser",
       "raw_summary": "SBS's upcoming drama \"Mr. Barcode\" has released its first teaser! During the 2026 SBS Drama Awards, SBS aired a sneak peek of its upcoming drama \"Mr. Barcode.\" \"Mr. Barcode\" is a refreshing hero story about Yoon Jung Kook (Kim Moo Yul), a former top-secret intelligence assassin who is forced into r…",
       "category": "comeback",
@@ -3797,7 +4178,7 @@
       "source_url_hash": "28a8dc2be24f759036ac753121df8903a98f14877e6a60948bcff525ff9f51fb",
       "source_posted_at": "2027-01-01T20:33:15+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 11:33:15 +0000",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "ILLIT Takes 9th Win For \"You're Under Arrest\" On \"Music Bank\"",
       "raw_summary": "ILLIT has snagged a 9th music show trophy for \"You're Under Arrest\"! KBS 2TV's \"Music Bank\" did not air a new episode on January 1, but the music show still announced this week's winner on its official website. ILLIT claimed first place with \"You're Under Arrest,\" earning a total of 5,551 points on…",
       "category": "kr_first",
@@ -3910,7 +4291,7 @@
       "source_url_hash": "e73e1de1d0f9e452bea9c30068f94dae34ba7530b6845bac857c6e9f275240e5",
       "source_posted_at": "2027-01-01T19:50:44+09:00",
       "source_posted_at_raw": "Fri, 01 Jan 2027 10:50:44 +0000",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "Watch: Performances From 2026 MBC Music Festival",
       "raw_summary": "Following annual tradition, the MBC Music Festival has once again rung in the new year! Hosted by SHINee's Minho, aespa's Karina, and TWS's Dohoon, the 2026 MBC Music Festival was held on December 31 with various artists' performances of their own songs as well as cover stages and collaborations. W…",
       "category": "kr_first",
@@ -4018,265 +4399,13 @@
     {
       "source_platform": "rss",
       "source_feed_type": "news_rss",
-      "source_name": "일간스포츠",
-      "source_lang": "ko",
-      "source_url": "https://isplus.com/article/view/isp202701010050",
-      "source_url_hash": "41c59e1b50873b73038bd592a07598ba9f1fe28d94b123172e5751e374875688",
-      "source_posted_at": "2027-01-01T17:47:39+09:00",
-      "source_posted_at_raw": "2027-01-01 17:47:39",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
-      "raw_title": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"",
-      "raw_summary": "방송인 남창희가 오는 13일 아버지가 된다. 당초 알려진 것보다 한 달여 빠른 시점이다. 1일 유튜브 채널 '뜬뜬'에는 '새해 덕담은 핑계고'라는 제목의 영상이 게재됐다. 영상에는 드라마 '은퇴요원+관리팀'의 배우 차승원과 김도훈이 출연해 유재석, 남창희와 이야기를 나눴다.영상에서 남창희는 유재석과 맞절로 새해 인사를 나눈 뒤 \"얼마 안 남았다\"며 아내의 출산 예정일이 오는 13일이라고 밝혔다.제작진 중 출산을 앞둔 스태프가 아들을 기다린다고 말하자 남창희는 \"같이 키우자. 애들은 같이 크는 것\"이라고 너스레를 떨었다.남창희와 윤…",
-      "category": "kr_first",
-      "topic_category": "other",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "아이유",
-        "데뷔"
-      ],
-      "matched_strong_keywords": [
-        "아이유"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:41c59e1b50873b73",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://isplus.com/article/view/isp202701010050",
-        "source_url_hash": "41c59e1b50873b73038bd592a07598ba9f1fe28d94b123172e5751e374875688",
-        "raw_kr": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"\n\n방송인 남창희가 오는 13일 아버지가 된다. 당초 알려진 것보다 한 달여 빠른 시점이다. 1일 유튜브 채널 '뜬뜬'에는 '새해 덕담은 핑계고'라는 제목의 영상이 게재됐다. 영상에는 드라마 '은퇴요원+관리팀'의 배우 차승원과 김도훈이 출연해 유재석, 남창희와 이야기를 나눴다.영상에서 남창희는 유재석과 맞절로 새해 인사를 나눈 뒤 \"얼마 안 남았다\"며 아내의 출산 예정일이 오는 13일이라고 밝혔다.제작진 중 출산을 앞둔 스태프가 아들을 기다린다고 말하자 남창희는 \"같이 키우자. 애들은 같이 크는 것\"이라고 너스레를 떨었다.남창희와 윤영경은 지난 2월 서울 중구 신라호텔에서 결혼식을 올렸다. 두 사람은 9살 차이의 연상연하 부부다.부부는 지난해 10월 임신 23주차라고 밝히며 당초 2월 출산 예정이라고 밝혔다. 하지만 그보다 한 달 앞당겨 아이를 품에 안게 됐다. 2세 성별은 아들로 알려졌다.한편 남창희의 아내 윤영경은 2014년 방영된 '무한도전'에서 '한강 아이유'라는 별명을 얻었으며, 영화 '국제시장'을 통해 배우로 데뷔해 드라마 '화정' '욱씨남정기' 등에도 출연했다. 남창희와 결혼 당시에는 공무원으로 근무했으나, 임신과 함께 약 6년 간 이어온 공무원 생활을 마무리했다.이주인 기자 juin27@edaily.co.kr",
-        "raw_kr_sha256": "c071bb79c40a7dee40f245f9cfb4c20a3840946b3cc81a28c7faa196fd799123",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-01T17:47:39+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-01T17:47:39+09:00",
-        "utc_epoch": 1798793259,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T08:47:39+00:00",
-        "est": "2027-01-01T03:47:39-05:00",
-        "pst": "2027-01-01T00:47:39-08:00",
-        "jst": "2027-01-01T17:47:39+09:00",
-        "wib": "2027-01-01T15:47:39+07:00"
-      },
-      "guid": "isp202701010050",
-      "raw_item_sha256": "43ae7e4d69d5bb9e06cb138560299316fb02b5cc630930fcf6b780bbd4ddf6d3",
-      "original_title": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"",
-          "summary": "방송인 남창희가 오는 13일 아버지가 된다. 당초 알려진 것보다 한 달여 빠른 시점이다. On the 1st, a video titled ‘New Year’s blessings are just an excuse’ was posted on the YouTube channel ‘Tteuntteun’. In the video, actors Cha Seung-won and Kim Do-hoon from the drama 'Retired Agent + Management Team' appeared and talked with Yoo Jae-seok and Nam Chang-hee. In the video, Nam Chang-hee exchanged New Year's greetings with Yoo Jae-seok and then said, \"It's not long\" and said that his wife's due date is the 13th. When a member of the production team who was about to give birth said that he was waiting for a son, Nam Chang-hee joked, \"Let's raise them together. Children grow together.\" I was shaking. Nam Chang-hee and Yoon…",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "'Hangang IU♥' Nam Chang-hee se convierte en padre un mes antes, \"Da a luz el día 13\"",
-          "summary": "El locutor Nam Chang-hee se convertirá en padre el día 13. Esto es aproximadamente un mes antes de lo anunciado inicialmente. El día 1, se publicó un vídeo titulado “Las bendiciones de Año Nuevo son solo una excusa” en el canal de YouTube “Tteuntteun”. En el video, los actores Cha Seung-won y Kim Do-hoon del drama 'Retired Agent + Management Team' aparecieron y hablaron con Yoo Jae-seok y Nam Chang-hee. En el video, Nam Chang-hee intercambió saludos de Año Nuevo con Yoo Jae-seok y luego dijo: \"No falta mucho\" y dijo que la fecha prevista de nacimiento de su esposa es el día 13. Cuando un miembro del equipo de producción que estaba a punto de dar a luz dijo que estaba esperando un hijo, Nam Chang-hee bromeó: \"Criarémoslos juntos. Los niños crecen juntos\". Estaba temblando. Nam Chang-hee y Yoon...",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "《汉江IU♥》南昌熙提前一个月当爸爸“13号生”",
-          "summary": "广播员南昌熙将于13日成为父亲。这比最初宣布的时间早了大约一个月。 1日，YouTube频道“Tteuntteun”上发布了一段题为“新年祝福只是借口”的视频。视频中，电视剧《退休经纪人+经纪组》演员车胜元、金道勋登场，与刘在石、南昶熙进行了交谈。视频中，南昶熙与刘在石互致新年祝福后表示“时间不长”，并表示妻子的预产期是13号。当即将生产的剧组成员表示自己在等儿子时，南昌熙开玩笑说：“我们一起抚养吧，孩子们一起成长。”我浑身发抖。南昌熙和尹...",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "「漢江アイユ♥」ナム・チャンヒ、1ヶ月早めにパパになる「13日出産」",
-          "summary": "放送人ナム・チャンヒが来る13日、父親になる。当初知られたものより1ヶ月以上早い時点だ。 1日、YouTubeのチャンネル「뜬뜬」には「明けましておめでとうございます」というタイトルの映像が掲載された。映像にはドラマ「引退要員+管理チーム」の俳優チャ・スンウォンとキム・ドフンが出演してユ・ジェソク、ナム・チャンヒと話を交わした。待つと言うと、ナム・チャンヒは「同じように育てよう。",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "'Hangang IU♥' Nam Chang-hee يصبح أبًا قبل شهر من موعد الولادة، \"أنجب في اليوم الثالث عشر\"",
-          "summary": "سيصبح المذيع Nam Chang-hee أبًا في اليوم الثالث عشر. وهذا قبل حوالي شهر من الإعلان عنه في البداية. في اليوم الأول، تم نشر فيديو بعنوان \"بركات رأس السنة مجرد عذر\" على قناة \"Tteuntteun\" على اليوتيوب. في الفيديو، ظهر الممثلان Cha Seung-Won و Kim Do-hoon من دراما \"Retired Agent + Management Team\" وتحدثا مع Yoo Jae-seok و Nam Chang-hee. في الفيديو، تبادل نام تشانغ هي التهاني بالعام الجديد مع يو جاي سيوك ثم قال: \"لم يمض وقت طويل\" وقال إن موعد ولادة زوجته هو الثالث عشر. عندما قال أحد أعضاء فريق الإنتاج الذي كان على وشك الولادة إنه ينتظر ولدًا، قال نام تشانغ هي مازحًا: \"دعونا نربيهم معًا. الأطفال ينمون معًا\". كنت أرتجف. نام تشانغ هي ويون…",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "Нам Чан Хи из «Ханган IU♥» станет отцом на месяц раньше: «Рожать 13-го числа»",
-          "summary": "Телеведущий Нам Чан Хи станет отцом 13-го числа. Это примерно на месяц раньше, чем было объявлено изначально. 1 числа на YouTube-канале «Tteuntteun» было опубликовано видео под названием «Новогодние благословения — это всего лишь повод». В видео актеры Ча Сын Вон и Ким До Хун из дорамы «Агент на пенсии + управленческая команда» появились и поговорили с Ю Джэ Соком и Нам Чан Хи. В видео Нам Чан Хи обменялся новогодними поздравлениями с Ю Джэ Соком, а затем сказал: «Прошло совсем немного времени» и сообщил, что у его жены срок родов — 13-е число. Когда член съемочной группы, который собирался рожать, сказал, что ждет сына, Нам Чан Хи пошутил: «Давайте воспитывать их вместе. Дети растут вместе». Меня трясло. Нам Чан Хи и Юн…",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "'한강 아이유♥' 남창희, 1달 앞당겨 아빠 된다 \"13일 출산\"",
-          "summary": "방송인 남창희가 오는 13일 아버지가 된다. 당초 알려진 것보다 한 달여 빠른 시점이다. 1일 유튜브 채널 '뜬뜬'에는 '새해 덕담은 핑계고'라는 제목의 영상이 게재됐다. 영상에는 드라마 '은퇴요원+관리팀'의 배우 차승원과 김도훈이 출연해 유재석, 남창희와 이야기를 나눴다.영상에서 남창희는 유재석과 맞절로 새해 인사를 나눈 뒤 \"얼마 안 남았다\"며 아내의 출산 예정일이 오는 13일이라고 밝혔다.제작진 중 출산을 앞둔 스태프가 아들을 기다린다고 말하자 남창희는 \"같이 키우자. 애들은 같이 크는 것\"이라고 너스레를 떨었다.남창희와 윤…",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-01T20:35:45+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
-      "source_name": "일간스포츠",
-      "source_lang": "ko",
-      "source_url": "https://isplus.com/article/view/isp202701010045",
-      "source_url_hash": "1b528b62b49a8873d072ea42ef5bd21af779bd64a4aa94250efe1aeec28a4f16",
-      "source_posted_at": "2027-01-01T16:54:17+09:00",
-      "source_posted_at_raw": "2027-01-01 16:54:17",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
-      "raw_title": "'여제' 안세영, 상금으로만 9억6800만원...2026 남녀 단식 선수 기준 1위",
-      "raw_summary": "'셔틀콕 여제' 안세영(삼성생명)이 2026시즌도 상금 랭킹 1위를 지켰다. 배드민턴 통계사이트 '배드민턴랭크스'는 1일(한국시간) 소셜미디어(SNS)를 통해 각 종목별 상금 규모와 순위를 게재했다. 안세영은 순수 상금으로만 72만6650달러를 벌었다. 한화로 9억6862만원이다. 2위 왕즈이(중국)는 63만3025달러, 3위 야마구치 아카네(일본)는 54만5725달러다. 단식 기준으로는 남자를 포함해도 안세영이 1위다. 남자 단식 1위 안드레스 안톤센은 48만8175달러를 받았다. 안세영은 올 시즌 총 11번 우승 트로피를 들었…",
-      "category": "kr_first",
-      "topic_category": "live",
-      "status": "needs_translation",
-      "gate_status": "draft",
-      "is_rumor": false,
-      "rumor_hits": [],
-      "matched_keywords": [
-        "월드투어",
-        "투어"
-      ],
-      "matched_strong_keywords": [
-        "월드투어"
-      ],
-      "gate_bundle_eligible": true,
-      "gate_source_item": {
-        "id": "rss:1b528b62b49a8873",
-        "source_platform": "rss",
-        "source_account": null,
-        "source_url": "https://isplus.com/article/view/isp202701010045",
-        "source_url_hash": "1b528b62b49a8873d072ea42ef5bd21af779bd64a4aa94250efe1aeec28a4f16",
-        "raw_kr": "'여제' 안세영, 상금으로만 9억6800만원...2026 남녀 단식 선수 기준 1위\n\n'셔틀콕 여제' 안세영(삼성생명)이 2026시즌도 상금 랭킹 1위를 지켰다. 배드민턴 통계사이트 '배드민턴랭크스'는 1일(한국시간) 소셜미디어(SNS)를 통해 각 종목별 상금 규모와 순위를 게재했다. 안세영은 순수 상금으로만 72만6650달러를 벌었다. 한화로 9억6862만원이다. 2위 왕즈이(중국)는 63만3025달러, 3위 야마구치 아카네(일본)는 54만5725달러다. 단식 기준으로는 남자를 포함해도 안세영이 1위다. 남자 단식 1위 안드레스 안톤센은 48만8175달러를 받았다. 안세영은 올 시즌 총 11번 우승 트로피를 들었다. 공식전 기준으로는 73승 2패를 기록하며 자신이 갖고 있던 종전 단일시즌 최고 승률을 넘었다. 다만 2025시즌과 비교하면 상금 총액이 조금 떨어졌다. 안세영은 2025년 100만 3175달러를 받았다. 역대 배드민턴 단식 선수 최초였다. 당연히 최고액도 경신했다. 2026시즌 상금 규모가 가장 큰 전영오픈과 월드투어 파이널스를 제패하지 못했다. 그럼에도 안세영은 '상금퀸'에 올랐다. 물론 스폰서쉽 등 상금 외 수익도 많다. 파이널스 이후 휴식기를 보낸 안세영은 오는 21일부터 열리는 말레이시아 오픈에 출전해 올 시즌 첫 대회를 치른다. 이 대회 4연패를 노린다. 경기 운영 방식이 게임당 15점으로 줄어들어 안세영에게는 새로운 도전이 될 전망이다. 안희수 기자 anheesoo@edaily.co.kr",
-        "raw_kr_sha256": "eaf0fe6aee07849dbb1d4369d76e7b3983e813327e7479bfb667f1cec5d4c267",
-        "raw_lang": "ko-KR",
-        "source_posted_at": "2027-01-01T16:54:17+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
-        "category": "kr_first",
-        "status": "draft",
-        "is_rumor": false
-      },
-      "times_converted": {
-        "kst": "2027-01-01T16:54:17+09:00",
-        "utc_epoch": 1798790057,
-        "offsets": {
-          "utc": "+00:00",
-          "est": "-05:00",
-          "pst": "-08:00",
-          "jst": "+09:00",
-          "wib": "+07:00"
-        },
-        "dst": {
-          "est": false,
-          "pst": false
-        },
-        "utc": "2027-01-01T07:54:17+00:00",
-        "est": "2027-01-01T02:54:17-05:00",
-        "pst": "2026-12-31T23:54:17-08:00",
-        "jst": "2027-01-01T16:54:17+09:00",
-        "wib": "2027-01-01T14:54:17+07:00"
-      },
-      "guid": "isp202701010045",
-      "raw_item_sha256": "614cc685824d825bf7da5580eb04dd445bc5a96fac76c275905f0a4fba538dcd",
-      "original_title": "'여제' 안세영, 상금으로만 9억6800만원...2026 남녀 단식 선수 기준 1위",
-      "original_lang": "ko",
-      "translations": {
-        "en": {
-          "title": "'Empress' Ahn Se-young, 968 million won in prize money alone... Ranked 1st among men's and women's singles players in 2026",
-          "summary": "‘Shuttlecock Empress’ Ahn Se-young (Samsung Life Insurance) maintained first place in the prize money rankings in the 2026 season. Badminton statistics site 'Badminton Ranks' posted the prize money size and ranking for each event through social media (SNS) on the 1st (Korean time). Ahn Se-young earned $726,650 purely in prize money. In Korean currency, it is 968.62 million won. Second place Wang Ziyi (China) has $633,025, and third place Yamaguchi Akane (Japan) has $545,725. In singles terms, Ahn Se-young is ranked first, even among men. Andres Antonsen, ranked first in men's singles, received $488,175. Ahn Se-young won the championship trophy a total of 11 times this season...",
-          "lang": "en",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "es": {
-          "title": "'Emperatriz' Ahn Se-young, 968 millones ganados solo en premios... Ocupa el primer lugar entre los jugadores individuales masculinos y femeninos en 2026",
-          "summary": "'Shuttlecock Empress' Ahn Se-young (Samsung Life Insurance) mantuvo el primer lugar en la clasificación de premios en metálico en la temporada 2026. El sitio de estadísticas de bádminton 'Badminton Ranks' publicó el tamaño del premio en metálico y la clasificación de cada evento a través de las redes sociales (SNS) el día 1 (hora coreana). Ahn Se-young ganó 726.650 dólares únicamente en premios. En moneda coreana, asciende a 968,62 millones de wones. El segundo lugar, Wang Ziyi (China), tiene $633.025, y el tercer lugar, Yamaguchi Akane (Japón), tiene $545.725. En términos de solteros, Ahn Se-young ocupa el primer lugar, incluso entre los hombres. Andrés Antonsen, clasificado primero en individuales masculinos, recibió $488,175. Ahn Se-young ganó el trofeo del campeonato un total de 11 veces esta temporada...",
-          "lang": "es",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "zh": {
-          "title": "“皇后”安世英，仅奖金就达9.68亿韩元……位列2026年男女单打第一",
-          "summary": "“毽子皇后”安世英（三星生命）在2026赛季奖金排行榜上保持第一名。羽毛球统计网站“Badminton Ranks”1日（韩国时间）通过社交媒体（SNS）公布了各项目的奖金数额和排名。 Ahn Se-young 纯粹通过奖金获得了 726,655 美元。如果换算成韩币，则为9亿6862万韩元。第二名王子异（中国）的奖金为 633,025 美元，第三名山口茜（日本）的奖金为 545,725 美元。在单打方面，安世英在男子单打中也排名第一。男单排名第一的安德烈斯·安东森获得488,175美元。安世荣本赛季共11次夺得冠军奖杯...",
-          "lang": "zh",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ja": {
-          "title": "'女帝'アン・セヨン、賞金だけで9億6800万ウォン…2026男女断食選手基準1位",
-          "summary": "'シャトルコック女帝'アン・セヨン(サムスン生命)が2026シーズンも賞金ランキング1位を守った。バドミントン統計サイト'バドミントンランクス'は1日(韓国時間)ソーシャルメディア(SNS)を通じて各種目別賞金規模と順位を掲載した。アン・セヨンは純粋な賞金だけで72万6650ドルを稼いだ。ハンファで9億6862万ウォンだ。 2位ワンズイ（中国）は63万3025ドル、3位の山口赤根（日本）は54万5725ドルだ。絶食基準では男性を含めてもアン・セヨンが1位だ。男子シングルス1位のアンドレス・アントンセンは48万8175ドルを受けた。アン・セヨンは今シーズン合計11回優勝トロフィーを聞いた…",
-          "lang": "ja",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ar": {
-          "title": "\"الإمبراطورة\" آهن سي يونغ، جائزتها المالية وحدها 968 مليون وون... احتلت المركز الأول بين لاعبي فردي الرجال والسيدات في عام 2026",
-          "summary": "حافظت \"إمبراطورة الريشة\" Ahn Se-young (شركة التأمين على الحياة من شركة Samsung) على المركز الأول في تصنيفات الجوائز المالية في موسم 2026. نشر موقع إحصائيات كرة الريشة \"Badminton Ranks\" حجم الجائزة المالية وتصنيفها لكل حدث عبر وسائل التواصل الاجتماعي (SNS) في اليوم الأول (بالتوقيت الكوري). حصل Ahn Se-young على 726.650 دولارًا أمريكيًا من أموال الجائزة فقط. وبالعملة الكورية تبلغ 968.62 مليون وون. المركز الثاني وانغ زيي (الصين) حصل على 633,025 دولارًا، والمركز الثالث ياماغوتشي أكاني (اليابان) حصل على 545,725 دولارًا. من حيث الفردي، احتل آهن سي يونغ المرتبة الأولى، حتى بين الرجال. أندريس أنتونسن، المصنف الأول في فردي الرجال، حصل على 488.175 دولارًا. فاز Ahn Se-young بكأس البطولة 11 مرة هذا الموسم...",
-          "lang": "ar",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ru": {
-          "title": "«Императрица» Ан Се Ён, 968 миллионов вон только призовых... Заняла 1-е место среди игроков в мужском и женском одиночном разряде в 2026 году.",
-          "summary": "«Императрица волана» Ан Се Ён (Samsung Life Insurance) сохранила первое место в рейтинге призовых в сезоне 2026 года. Сайт статистики бадминтона «Badminton Ranks» опубликовал в социальных сетях (SNS) размер призовых денег и рейтинг каждого мероприятия 1-го числа (по корейскому времени). Ан Се Ён заработал 726 650 долларов исключительно в виде призовых. В корейской валюте это 968,62 миллиона вон. Второе место Ван Цзыи (Китай) имеет $633 025, а третье место Ямагути Аканэ (Япония) — $545 725. В одиночном разряде Ан Се Ён занимает первое место даже среди мужчин. Андрес Антонсен, занявший первое место в мужском одиночном разряде, получил 488 175 долларов. Ан Се Ён выигрывал чемпионский трофей в общей сложности 11 раз в этом сезоне...",
-          "lang": "ru",
-          "provider": "google_gtx",
-          "status": "ok",
-          "is_original": false
-        },
-        "ko": {
-          "title": "'여제' 안세영, 상금으로만 9억6800만원...2026 남녀 단식 선수 기준 1위",
-          "summary": "'셔틀콕 여제' 안세영(삼성생명)이 2026시즌도 상금 랭킹 1위를 지켰다. 배드민턴 통계사이트 '배드민턴랭크스'는 1일(한국시간) 소셜미디어(SNS)를 통해 각 종목별 상금 규모와 순위를 게재했다. 안세영은 순수 상금으로만 72만6650달러를 벌었다. 한화로 9억6862만원이다. 2위 왕즈이(중국)는 63만3025달러, 3위 야마구치 아카네(일본)는 54만5725달러다. 단식 기준으로는 남자를 포함해도 안세영이 1위다. 남자 단식 1위 안드레스 안톤센은 48만8175달러를 받았다. 안세영은 올 시즌 총 11번 우승 트로피를 들었…",
-          "lang": "ko",
-          "provider": "original",
-          "status": "original",
-          "is_original": true
-        }
-      },
-      "translation_status": "translated",
-      "translated_at": "2027-01-01T20:35:45+09:00"
-    },
-    {
-      "source_platform": "rss",
-      "source_feed_type": "news_rss",
       "source_name": "SBS 연예",
       "source_lang": "ko",
       "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919596",
       "source_url_hash": "a5961184662ee71e5a31e5d96d69f2b0cca86d1a83a5f397ce3184692f04f1db",
       "source_posted_at": "2027-01-01T15:58:00+09:00",
       "source_posted_at_raw": "Fri, 1 Jan 2027 15:58:00 +0900",
-      "fetched_at": "2027-01-02T14:36:39+09:00",
+      "fetched_at": "2027-01-02T15:42:33+09:00",
       "raw_title": "일정 위해 이동하다 차량 접촉사고…있지 류진, 병원서 정밀 검사·치료 예정",
       "raw_summary": "그룹 있지 멤버 류진이 차량 접촉사고를 겪어 새해 첫날인 1일 예정된 영화 '고딩형사' 무대인사에 불참한다.소속사 JYP엔터테인먼…",
       "category": "kr_first",
@@ -4305,7 +4434,7 @@
         "raw_kr_sha256": "5b9a9d8f792874cc805df9bc92c5eb85bd57317d79fda0f85ede4b00b638c95d",
         "raw_lang": "ko-KR",
         "source_posted_at": "2027-01-01T15:58:00+09:00",
-        "ingested_at": "2027-01-02T14:36:39+09:00",
+        "ingested_at": "2027-01-02T15:42:33+09:00",
         "category": "kr_first",
         "status": "draft",
         "is_rumor": false
@@ -4399,7 +4528,7 @@
   "translation_stats": {
     "translator": "firstk-translate-cache",
     "translator_version": "1.0.0",
-    "translated_at": "2027-01-02T14:36:50+09:00",
+    "translated_at": "2027-01-02T15:42:44+09:00",
     "languages": [
       "en",
       "es",
@@ -4409,18 +4538,18 @@
       "ru",
       "ko"
     ],
-    "items_in_feed": 34,
-    "items_translated": 2,
-    "items_reused_cached": 32,
+    "items_in_feed": 35,
+    "items_translated": 6,
+    "items_reused_cached": 29,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_over_cap": 0,
-    "new_articles_attempted": 2,
-    "cache_entries": 132,
-    "api_requests": 12,
-    "api_ok": 12,
-    "api_failed": 0,
+    "new_articles_attempted": 6,
+    "cache_entries": 138,
+    "api_requests": 39,
+    "api_ok": 36,
+    "api_failed": 3,
     "circuit_open": false
   }
 }

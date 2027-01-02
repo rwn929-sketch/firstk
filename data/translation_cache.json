@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T14:36:50+09:00",
+  "updated_at": "2027-01-02T15:42:44+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 132,
+  "entry_count": 138,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -9517,41 +9517,473 @@
           "is_original": false
         }
       }
+    },
+    "bcebee9e0082d12de3052339a2b040979da71236c06174b8c00deadc4885bd3d": {
+      "source_url_hash": "bcebee9e0082d12de3052339a2b040979da71236c06174b8c00deadc4885bd3d",
+      "source_url": "https://sports.donga.com/ent/article/all/20270102/135305290/1",
+      "text_sha256": "6c4786d0459a5230759e04a5f0c336f1baee1ebf93e8d9b257fc50f41bd87001",
+      "source_lang": "ko",
+      "original_title": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만",
+      "original_summary": "[동아닷컴 정희연 기자]그룹 아이브 장원영이 다채로운 일상을 공개하며 2026년을 추억했다.장원영은 최근 자신의 SNS에 \"A happy goodbye, 2026\"이라는 글과 함께 지난 한 해의 추억이 담긴 사진 여러 장을 게재했다.공개된 사진 중에는 사우나를 즐기며 촬영한 셀카가 눈길을 끈다. 머리를 자연스럽게 올려 묶은 장원영은 욕조 가장자리에 팔을 걸친 채 카메라를 응시하고 있다. 화려한 무대 메이크업과는 또 다른 수수한 분위기 속 뽀얀 피부와 또렷한 이목구비가 돋보인다.핫핑크 초미니 드레스를 입은 모습에서는 인형 같은 비주…",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Jang Won-young, a fair-skinned sauna selfie… Nothing but admiration for her incredible proportions",
+          "summary": "[Donga.com Reporter Jeong Hee-yeon] Jang Won-young of the group IVE shared glimpses of her vibrant daily life and reminisced about 2023. Recently, Jang Won-young posted several photos capturing memories from the past year on her social media, accompanied by the caption \"A happy goodbye, 2023.\" Among the photos shared, a selfie taken while enjoying a sauna particularly caught attention. Jang Won-young, with her hair naturally tied up, is looking at the camera with her arms resting on the edge of the bathtub. In contrast to her glamorous stage makeup, her fair skin and defined facial features stand out in a more understated look. In the photo where she is wearing a hot pink micro-mini dress, her doll-like appearance…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Jang Won-young, un selfie pálido en la sauna... Admirable hasta por su increíble figura",
+          "summary": "[Donga.com, periodista Jeong Hee-yeon] Jang Won-young, del grupo IVE, compartió su variada vida cotidiana y recordó el año 2026. Recientemente, Jang Won-young publicó en sus redes sociales varias fotos que recogen recuerdos del año pasado, junto con el texto «A happy goodbye, 2026». Entre las fotos publicadas, destaca un selfie que se hizo mientras disfrutaba de una sauna. Jang Won-young, con el pelo recogido de forma natural, mira a la cámara con los brazos apoyados en el borde de la bañera. A diferencia del llamativo maquillaje escénico, su piel clara y sus rasgos faciales definidos destacan en un ambiente más sencillo. Con un minivestido rosa intenso, su aspecto es como el de una muñeca...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "张元英，白皙的桑拿自拍……令人惊叹的身材比例让人不禁赞叹",
+          "summary": "[东亚日报记者郑熙妍]IVE组合的张元英分享了丰富多彩的日常生活，并回顾了2023年。张元英最近在自己的社交媒体上发布了多张记录过去一年回忆的照片，并配文“A happy goodbye, 2023”。在发布的照片中，一张在桑拿中拍摄的自拍照尤为引人注目。张元英将头发自然地束起，胳膊搭在浴缸边缘，看着镜头。与华丽的舞台妆容不同，在素雅的氛围中，白皙的肌肤和分明的五官显得格外突出。身穿热粉色超迷你连衣裙的她，宛如……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "チャン・ウォニョン、真っ白なサウナでの自撮り…驚くべきスタイルに感嘆の声",
+          "summary": "【東亜ドットコム チョン・ヒヨン記者】グループIVEのチャン・ウォニョンが多彩な日常を公開し、2026年を振り返った。チャン・ウォニョンは最近、自身のSNSに「A happy goodbye, 2026」というコメントと共に、昨年1年の思い出が詰まった写真を何枚か投稿した。公開された写真の中には、サウナを楽しんでいるときに撮影した自撮り写真が注目を集めている。髪を自然にアップにしてまとめたチャン・ウォニョンは、バスタブの縁に腕をかけてカメラを見つめている。華やかなステージメイクとはまた違う、控えめな雰囲気の中で白い肌とくっきりとした顔立ちが際立っている。ホットピンクの超ミニドレスを着た姿では、人形のようなビジュアルが…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "جانغ وون-يونغ، سيلفي في الساونا ذات الإضاءة البيضاء... إعجاب تام حتى بجمال قوامها المذهل",
+          "summary": "[صحفية دونغ آه دوت كوم، جونغ هي يون] كشفت جانغ وون يونغ، عضوة فرقة آيف، عن حياتها اليومية المتنوعة واسترجعت ذكريات عام 2026. نشرت جانغ وون يونغ مؤخرًا على حسابها على وسائل التواصل الاجتماعي عدة صور تحمل ذكريات العام الماضي مع تعليق يقول: \"وداعًا سعيدًا، 2026\". من بين الصور التي نشرتها، لفتت صورة سيلفي التقطتها وهي تستمتع بالساونا الأنظار. تنظر جانغ وون-يونغ، التي ربطت شعرها لأعلى بشكل طبيعي، إلى الكاميرا وذراعاها معلقتان على حافة حوض الاستحمام. تتميز ببشرتها البيضاء وملامح وجهها الواضحة في أجواء بسيطة تختلف عن مكياجها المسرحي الفخم. وفي الصورة التي ترتدي فيها فستانًا قصيرًا جدًا باللون الوردي الفاقع، تظهر وكأنها دمية...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Чан Вон Ён, селфи в сауне с белоснежной кожей… Поразительные пропорции вызывают лишь восхищение",
+          "summary": "[Журналист Чон Хи Ён, Donga.com] Чан Вон Ён из группы IVE поделилась своим разнообразным распорядком дня и вспомнила 2026 год. Недавно Чан Вон Ён опубликовала в своих социальных сетях несколько фотографий, запечатлевших воспоминания о прошедшем годе, с подписью «Счастливого прощания, 2026». Среди опубликованных фотографий внимание привлекает селфи, сделанное во время посещения сауны. Чан Вон Ён с естественно собранными вверх волосами, положив руки на край ванны, смотрит в камеру. В отличие от яркого сценического макияжа, в более сдержанной обстановке выделяются ее светлая кожа и четкие черты лица. На фото, где она одета в ярко-розовое мини-платье, она выглядит как кукла...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "장원영, 뽀얀 사우나 셀카…놀라운 비율까지 감탄만",
+          "summary": "[동아닷컴 정희연 기자]그룹 아이브 장원영이 다채로운 일상을 공개하며 2026년을 추억했다.장원영은 최근 자신의 SNS에 \"A happy goodbye, 2026\"이라는 글과 함께 지난 한 해의 추억이 담긴 사진 여러 장을 게재했다.공개된 사진 중에는 사우나를 즐기며 촬영한 셀카가 눈길을 끈다. 머리를 자연스럽게 올려 묶은 장원영은 욕조 가장자리에 팔을 걸친 채 카메라를 응시하고 있다. 화려한 무대 메이크업과는 또 다른 수수한 분위기 속 뽀얀 피부와 또렷한 이목구비가 돋보인다.핫핑크 초미니 드레스를 입은 모습에서는 인형 같은 비주…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "c195439a6aee6f455dd66791a91fcb863c4f3789764808c2a41260f18d347e6b": {
+      "source_url_hash": "c195439a6aee6f455dd66791a91fcb863c4f3789764808c2a41260f18d347e6b",
+      "source_url": "https://isplus.com/article/view/isp202701020029",
+      "text_sha256": "9a4c8e136d7c15bb5da910f6f3129ab45b2126777d2c2b8c3f37b294eabe0e7a",
+      "source_lang": "ko",
+      "original_title": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)",
+      "original_summary": "배우 한효주와 공명이 에이전트와 선수로 본격적인 동행을 시작하며 뜻밖의 난관에 부딪힌다.2일 오후 9시 50분 방송되는 MBC 금토드라마 '너의 그라운드' 4회에서는 정식 계약을 맺은 서희승(한효주)과 강해환(공명)의 구단 복귀기가 그려진다. 앞서 서희승의 쇼케이스로 미라클즈 복귀를 확정한 강해환이 13년 만에 재회한 첫사랑 서희승을 전담 에이전트로 인정하면서 두 사람의 관계는 새 국면을 맞았다.공개된 스틸컷에는 미라클즈 구단주와 마주한 두 사람의 대비되는 표정이 담겼다. 여유로운 서희승과 달리 굳은 표정의 강해환이 긴장감을 자아…",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Gong Myung faces a \"group boycott\" ordeal immediately after his return... A tender atmosphere with Han Hyo-joo (\"Dominant Species\")",
+          "summary": "Actors Han Hyo-joo and Gong Myung, who have begun their full-fledged partnership as an agent and a player, encounter an unexpected challenge. In episode 4 of MBC's Friday-Saturday drama \"Your Ground,\" which airs at 9:50 p.m. on the 2nd, the story of Seo Hee-seung (Han Hyo-joo) and Kang Hae-hwan (Gong Myung), who have signed a formal contract, returning to the team will be depicted. Earlier, Kang Hae-hwan, who confirmed his return to the Miracles through Seo Hee-seung's showcase, recognized his first love, Seo Hee-seung, whom he reunited with after 13 years, as his dedicated agent, and their relationship entered a new phase. The released still cuts show the contrasting expressions of the two as they face the owner of the Miracles. Unlike the relaxed Seo Hee-seung, Kang Hae-hwan's stern expression creates a sense of tension…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Gong Myung, prueba de «boicot colectivo» justo después de su regreso... Una atmósfera de cariño con Han Hyo Joo («Tu terreno»)",
+          "summary": "Los actores Han Hyo-joo y Gong Myung, que comienzan su colaboración como agente y jugador, se enfrentan a un obstáculo inesperado. En el cuarto episodio del drama de MBC «Tu terreno», que se emitirá el día 2 a las 21:50 h, se muestra el regreso al club de Seo Hui-seung (Han Hyo-joo) y Kang Hae-hwan (Gong Myung), que han firmado un contrato oficial. Anteriormente, Kang Hae-hwan, que había confirmado su regreso a los Miracles gracias a la presentación de Seo Hee-seung, reconoció a su primer amor, Seo Hee-seung, con quien se había reencontrado 13 años después, como su agente exclusiva, lo que supuso una nueva etapa en su relación. Las imágenes publicadas muestran las expresiones contrastantes de los dos personajes frente al propietario de los Miracles. A diferencia de la relajada Seo Hee-seung, la expresión rígida de Kang Hae-hwan crea una sensación de tensión...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "孔明，回归后即面临“集体抵制”的考验……与韩孝周之间微妙的氛围（《你的球场》）",
+          "summary": "演员韩孝周和孔明以经纪人和运动员的身份正式开始合作，却意外地遇到了困难。将于 2 日晚 9 点 50 分播出的 MBC 周五周六剧《你的球场》第 4 集将讲述正式签约的徐熙胜（韩孝周饰）和姜海焕（孔明饰）重返俱乐部的故事。此前，姜海焕通过徐熙胜的展示赛确定了回归奇迹队，并承认13年后重逢的初恋徐熙胜为自己的专属经纪人，两人的关系由此进入了新的阶段。公开的剧照中，两人面对奇迹队老板时表情截然不同。与神情轻松的徐熙胜不同，姜海焕面色严肃，营造出紧张的氛围……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "コンミョン、復帰直後に「集団ボイコット」の試練...ハン・ヒョジュとのほろ苦い雰囲気（君のグラウンド）",
+          "summary": "俳優のハン・ヒョジュとコンミョンが、エージェントと選手として本格的な同行を始め、予期せぬ困難に直面する。2日午後9時50分に放送されるMBCの金土ドラマ「君のグラウンド」第4話では、正式に契約を結んだソ・ヒスン（ハン・ヒョジュ）とカン・ヘファン（コンミョン）の球団復帰が描かれる。これに先立ち、ソ・ヒスンのショーケースでミラクルズ復帰を確定したカン・ヘファンが、13年ぶりに再会した初恋のソ・ヒスンを専属エージェントとして認めたことで、2人の関係は新たな局面を迎えた。公開されたスチールカットには、ミラクルズの球団オーナーと対面した2人の対照的な表情が捉えられている。余裕のあるソ・ヒスンとは対照的に、硬い表情のカン・ヘファンが緊張感を醸し出す……",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "غونغ ميونغ، يواجه محنة \"المقاطعة الجماعية\" مباشرة بعد عودته... وأجواء حنونة مع هان هيو جو (ملعبك)",
+          "summary": "تبدأ الممثلة هان هيو جو والممثل غونغ ميونغ رحلتهما معًا بشكل رسمي كوكيلة ولاعب، ويواجهان عقبات غير متوقعة. في الحلقة الرابعة من مسلسل MBC \"ملعبك\"، الذي يُعرض يوم الجمعة والسبت الساعة 9:50 مساءً، يتم تصوير عودة سيو هي سونغ (هان هيو جو) وكانغ هاي هوان (غونغ ميونغ)، اللذين أبرما عقدًا رسميًا، إلى النادي. في السابق، دخلت علاقة الشخصيتين مرحلة جديدة عندما وافق كانغ هاي هوان، الذي أكد عودته إلى فريق ميراكلز من خلال عرض سيو هي سونغ، على تعيين حبه الأول سيو هي سونغ، التي لم يرها منذ 13 عامًا، كوكيلة حصرية له. وتُظهر الصور الثابتة التي تم نشرها تعابير وجه متناقضة للشخصيتين وهما تقفان أمام مالك فريق ميراكلز. على عكس سيوهي سونغ الهادئة، فإن كانغ هاي هوان ذو الوجه المتجهم يثير شعورًا بالتوتر...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Кон Мён, сразу после возвращения сталкивается с испытанием в виде «коллективного бойкота»... Нежная атмосфера с Хан Хё Чжу («Твое поле»)",
+          "summary": "Актеры Хан Хё Чжу и Кон Мён, начав полноценное сотрудничество в качестве агента и игрока, сталкиваются с неожиданными трудностями. В 4-й серии драмы MBC «Твоё поле», которая выходит в эфир 2-го числа в 21:50, показан процесс возвращения в команду Со Хи Сын (Хан Хё Чжу) и Кан Хэ Хвана (Кон Мён), заключивших официальный контракт. Ранее Кан Хэ-хван, который подтвердил свое возвращение в «Мираклз» благодаря шоукейсу Со Хи-сын, признал свою первую любовь Со Хи-сын, с которой он воссоединился спустя 13 лет, в качестве своего личного агента, и отношения между ними вступили в новую фазу. На опубликованных кадрах запечатлены контрастные выражения лиц двух персонажей, стоящих перед владельцем «Мираклз». В отличие от спокойной Со Хи Сын, напряженное выражение лица Кан Хэ Хвана создает атмосферу нервозности...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "공명, 복귀 직후 '집단 보이콧' 시련...한효주와 애틋한 기류 (너의 그라운드)",
+          "summary": "배우 한효주와 공명이 에이전트와 선수로 본격적인 동행을 시작하며 뜻밖의 난관에 부딪힌다.2일 오후 9시 50분 방송되는 MBC 금토드라마 '너의 그라운드' 4회에서는 정식 계약을 맺은 서희승(한효주)과 강해환(공명)의 구단 복귀기가 그려진다. 앞서 서희승의 쇼케이스로 미라클즈 복귀를 확정한 강해환이 13년 만에 재회한 첫사랑 서희승을 전담 에이전트로 인정하면서 두 사람의 관계는 새 국면을 맞았다.공개된 스틸컷에는 미라클즈 구단주와 마주한 두 사람의 대비되는 표정이 담겼다. 여유로운 서희승과 달리 굳은 표정의 강해환이 긴장감을 자아…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "72c45f6d6547d8bf0528adb013436fe6fe2cec73848af574e9a281a3ef973331": {
+      "source_url_hash": "72c45f6d6547d8bf0528adb013436fe6fe2cec73848af574e9a281a3ef973331",
+      "source_url": "https://isplus.com/article/view/isp202701020028",
+      "text_sha256": "a7ebbb3630baeca57887f87a0e45431283592513c3cbcd419f0ee0e71ca75787",
+      "source_lang": "ko",
+      "original_title": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'",
+      "original_summary": "가수 겸 배우 비(정지훈)가 국내외의 거센 반대 속에 미얀마 새해맞이 공연을 강행한 가운데, 소속사의 뒤늦은 해명에도 비판 여론이 좀처럼 가라앉지 않고 있다.2일 SNS, 온라인 커뮤니티 등에 누리꾼 사이에서 \"본인만 욕 먹는 일에 그치는 것이 아니라 대한민국을 부끄럽게 만들고 있다\", \"국제사회에서 창피스러움은 국민의 몫이네\", \"저것도 해명이라니. 주변 사람들을 개돼지로 착각하나\", \"팬으로서 부끄럽다\" 등 반응이 잇따랐다.비는 지난해 12월 31일(현지시간) 미얀마 양곤 이스턴 양곤 이벤트 파크에서 열린 '2027 뉴 이어…",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "[WhatIS] \"Blood Money\"... Rain's belated explanation is 'insufficient' in the aftermath of his insistence on performing in Myanmar",
+          "summary": "Despite strong opposition from both domestic and international audiences, singer and actor Rain (Jung Ji-hoon) went ahead with his New Year's performance in Myanmar. Even after his agency's belated explanation, public criticism has not subsided. On the 2nd, netizens on social media and online communities expressed opinions such as, \"It's not just him getting criticized; he's also embarrassing South Korea,\" \"The embarrassment in the international community falls on the shoulders of the people,\" and \"That's supposed to be an explanation? \"Does he think the people around him are stupid?\" and \"As a fan, I feel ashamed,\" were among the reactions that followed. On December 31 last year (local time), Rain performed at the '2027 New Year...' event held at the Eastern Yangon Event Park in Yangon, Myanmar.",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "[WhatIS] «Dinero manchado de sangre»… La tardía explicación de Rain tras la polémica por su actuación en Birmania «no es suficiente»",
+          "summary": "A pesar de la fuerte oposición tanto nacional como internacional, el cantante y actor Rain (Jung Ji-hoon) siguió adelante con su actuación de Año Nuevo en Birmania. Incluso tras la tardía explicación de su agencia, la opinión pública crítica no ha disminuido. El día 2, en las redes sociales y en las comunidades en línea, los internautas expresaron opiniones como: «No solo se está atrayendo críticas hacia sí mismo, sino que también está avergonzando a Corea del Sur», «La vergüenza ante la comunidad internacional recae sobre el pueblo», «¿Y a eso lo llaman explicación? «¿Cree que la gente de su alrededor son perros y cerdos?», «Como fan, me da vergüenza», fueron algunas de las reacciones. El 31 de diciembre del año pasado (hora local), Rain actuó en el «2027 New Year...» celebrado en el Eastern Yangon Event Park de Yangon, Birmania.",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "[WHAT IS]“沾满鲜血的钱”……Rain，在缅甸强行演出引发轩然大波后，姗姗来迟的解释也“于事无补”",
+          "summary": "尽管歌手兼演员 Rain（郑智薰）顶着国内外强烈的反对声浪，坚持在缅甸举行新年演出，但即使其所属公司事后出面解释，批评的声音仍未平息。2日，在社交媒体和网络社区等平台上，网友们纷纷表示：“这不仅让他自己受到指责，还让大韩民国蒙羞”，“在国际社会上丢脸，这笔账要算在国民头上”，“那也算解释吗？他是不是把周围的人都当成猪狗了？”、“作为粉丝感到很羞耻”等反应接踵而来。去年 12 月 31 日（当地时间），Rain 在缅甸仰光的仰光东部活动公园举办了“2027 新年……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "[WHAT IS]「血のついた金」…Rain、ミャンマー公演強行の余波に遅すぎる釈明も「力不足」",
+          "summary": "歌手兼俳優のRain（チョン・ジフン）が、国内外の激しい反対の中、ミャンマーの新年を迎える公演を強行した中、所属事務所の遅い釈明にもかかわらず、批判的な世論がなかなか収まらない。2日、SNSやオンラインコミュニティなどでネットユーザーの間では「彼自身が非難されるだけでなく、韓国を恥ずかしい思いをさせている」、「国際社会での恥ずかしさは国民の責任だ」、「あれも釈明なのか。周りの人を豚や犬と勘違いしているのか」、「ファンとして恥ずかしい」などの反応が相次いだ。Rainは昨年12月31日（現地時間）、ミャンマーのヤンゴン・イースタン・ヤンゴン・イベントパークで開催された「2027ニューイヤー…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "[وات آيز] \"أموال ملطخة بالدماء\"... حتى التوضيح المتأخر من راين بعد العاصفة التي أعقبت إصراره على إقامة الحفل في ميانمار \"لم يكن كافيًا\"",
+          "summary": "أصر المغني والممثل \"راين\" (جونغ جي هون) على إقامة حفل رأس السنة في ميانمار وسط معارضة شديدة من الداخل والخارج، ومع ذلك، فإن الانتقادات لا تهدأ على الرغم من التوضيح المتأخر من وكالته. في 2 يناير، انتشرت ردود فعل عديدة بين مستخدمي الإنترنت على مواقع التواصل الاجتماعي والمنتديات الإلكترونية، مثل \"إنه لا يكتفي بإثارة الانتقادات لنفسه فحسب، بل يجعل جمهورية كوريا تشعر بالخجل\"، \"العار في المجتمع الدولي يقع على عاتق الشعب\"، \"هل هذا يُعد توضيحًا؟ هل يعتقد أن الناس من حوله أغبياء؟\"، \"أشعر بالخجل كمعجب به\" وغيرها من ردود الفعل المتتالية. أقام رين حفلًا في 31 ديسمبر من العام الماضي (بالتوقيت المحلي) في حديقة فعاليات يانغون الشرقية في يانغون، ميانمار، بعنوان \"رأس السنة 2027\"...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "[WhatIS] «Кровавые деньги»… Даже запоздалое объяснение Рэйна не помогло справиться с последствиями его упорного проведения концерта в Мьянме",
+          "summary": "Несмотря на позднее объяснение со стороны агентства, критика в адрес певца и актера Рэйна (Чон Чжи Хуна), который, несмотря на сильное сопротивление в стране и за рубежом, все же провел новогоднее шоу в Мьянме, никак не утихает. 2 января в социальных сетях, онлайн-сообществах и других местах пользователи сети оставляли такие комментарии, как «Он не только сам подвергается критике, но и позорит Республику Корея», «Позор на международной арене — это вина народа», «И это называется объяснением? Он думает, что окружающие его люди — это свиньи и собаки», «Мне стыдно как фанату» и другие подобные комментарии последовали один за другим. 31 декабря прошлого года (по местному времени) Рэйн выступил на мероприятии «2027 New Year…», которое проходило в Восточном Янгонском парке мероприятий в Янгоне, Мьянма.",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "[왓IS] \"피 묻은 돈\"…비, 미얀마 공연 강행 후폭풍에 뒤늦은 해명도 '역부족'",
+          "summary": "가수 겸 배우 비(정지훈)가 국내외의 거센 반대 속에 미얀마 새해맞이 공연을 강행한 가운데, 소속사의 뒤늦은 해명에도 비판 여론이 좀처럼 가라앉지 않고 있다.2일 SNS, 온라인 커뮤니티 등에 누리꾼 사이에서 \"본인만 욕 먹는 일에 그치는 것이 아니라 대한민국을 부끄럽게 만들고 있다\", \"국제사회에서 창피스러움은 국민의 몫이네\", \"저것도 해명이라니. 주변 사람들을 개돼지로 착각하나\", \"팬으로서 부끄럽다\" 등 반응이 잇따랐다.비는 지난해 12월 31일(현지시간) 미얀마 양곤 이스턴 양곤 이벤트 파크에서 열린 '2027 뉴 이어…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "0616d560b0eac64ca4ad2864871fb64929915a12174ca5220e2ef8acda4499f7": {
+      "source_url_hash": "0616d560b0eac64ca4ad2864871fb64929915a12174ca5220e2ef8acda4499f7",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fc3gxRmIyMVc4OFp2OWlCb1dVeEN4ZS1ieVNKcWU3a1ltaElOU1RZRy1vWnM0NHh5TGQ4a0U3el84LXJ2UmxGWHdqdXh5WngxcU5hbUh3R0hCbDlKaFRocWlzdXhndw?oc=5",
+      "text_sha256": "f78c549da7f274a3ec919119dd081f990bb2c22acb66ccdc09bb90ad657b96d8",
+      "source_lang": "ko",
+      "original_title": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔",
+      "original_summary": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) 뉴스엔",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "IU makes a comeback after overcoming patulous Eustachian tube: \"Five years ago, I thought it might be difficult to sing on stage…\" (You Quiz) - Newsen",
+          "summary": "IU makes a comeback after overcoming patulous Eustachian tube \"Five years ago, I thought it might be difficult to sing on stage…\" (You Quiz) Newsen",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "IU vuelve tras superar la patología de la permeabilidad tubárica: «Hace cinco años, pensé que podría ser difícil cantar en el escenario...» (You Quiz) - Newsen",
+          "summary": "IU vuelve tras superar la patología de Eustaquio: «Hace cinco años, pensé que podría ser difícil cantar en el escenario...» (You Quiz) Newsen",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "IU克服耳咽管开放症强势回归：“5年前，我曾想过在舞台上唱歌可能会很困难……”（《刘QUIZ》）- Newsen",
+          "summary": "IU 克服耳咽管开放症强势回归：“5 年前，我曾想过在舞台上唱歌可能会很困难……”（《刘QUIZ》）Newsen",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "IU、耳管開放症を乗り越えてカムバック「5年前、ステージで歌うのが難しくなるかもしれないって…」（ユークイズ） - ニューセン",
+          "summary": "IU、耳管開放症を乗り越えてカムバック「5年前、ステージで歌うのが難しくなるかもしれないって…」（ユークイズ）ニュースエン",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "آيو تعود بعد تجاوز متلازمة فتح القناة السمعية \"قبل 5 سنوات، كنت أظن أنه قد يكون من الصعب الغناء على المسرح...\" (برنامج \"يو كويز\") - نيوز إن",
+          "summary": "آيو تعود بعد تجاوزها لمرض فتح القناة السمعية \"قبل 5 سنوات، كنت أظن أنه قد يكون من الصعب عليّ الغناء على المسرح...\" (برنامج \"يو كويز\") - نيوز إن",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Айю вернулась после лечения перфоративного среднего отита: «5 лет назад я думала, что мне будет трудно петь на сцене…» (You Quiz) - Newsen",
+          "summary": "Айю вернулась после перенесенной операции по поводу перфоративной евстахиальной трубки: «5 лет назад я думала, что мне будет трудно петь на сцене…» (You Quiz) Newsen",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) - 뉴스엔",
+          "summary": "아이유, 이관개방증 딛고 컴백 \"5년 전, 무대서 노래 힘들 수도 있겠다고…\"(유퀴즈) 뉴스엔",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "c0857d3575d11b2983581beb32f34d1ab8ad908b816d64df59d12475ea0988de": {
+      "source_url_hash": "c0857d3575d11b2983581beb32f34d1ab8ad908b816d64df59d12475ea0988de",
+      "source_url": "https://isplus.com/article/view/isp202701020025",
+      "text_sha256": "90ad45ca40a4cc4f6c3d4e7a6d0218c96dcfface02496e53cc5ab77e985f0417",
+      "source_lang": "ko",
+      "original_title": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다",
+      "original_summary": "그룹 더보이즈 에릭이 첫 솔로 앨범 두 번째 콘셉트 포토에서 나른한 섹시미를 드러냈다.에릭은 2일 0시 공식 SNS에 미니 1집 '디 에너지 파트 원' 콘셉트 포토 3종을 공개했다. 에릭은 흰색 민소매와 데님 팬츠에 회색 티셔츠를 어깨에 걸친 차림으로 자유분방한 분위기를 냈고, 금발과 탄탄한 팔 근육으로 매력을 더했다.첫 번째 콘셉트 포토의 야구 선수 변신과는 다른 꾸밈없는 모습으로, 오는 6일 마지막 콘셉트 포토가 베일을 벗는다. 타이틀곡 '디스 피치'가 담긴 '디 에너지 파트 원'은 오는 21일 오후 6시 발매되며, 하루 앞선…",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "The Boyz's Eric, exuding a languid sexiness... His debut solo album \"The Energy Part 1\" has been unveiled.",
+          "summary": "Eric from the group The Boyz showcased his laid-back sex appeal in the second concept photo for his debut solo album. On November 2 at midnight, Eric unveiled three concept photos for his first mini-album, \"The Energy Part 1,\" on his official social media accounts. Eric exuded a carefree vibe in a white sleeveless top, denim pants, and a gray T-shirt draped over his shoulders, while his blond hair and well-defined arm muscles added to his appeal. Unlike his transformation into a baseball player in the first concept photo, he presents a more unadorned look. The final concept photo will be unveiled on the 6th. \"The Energy Part One,\" which includes the title track \"This Peach,\" will be released on the 21st at 6 p.m., and the day before…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Eric de The Boyz, con una sensualidad relajada... Su primer álbum en solitario «The Energy Part.1» ha sido desvelado.",
+          "summary": "Eric, del grupo The Boyz, mostró su sensualidad relajada en la segunda foto conceptual de su primer álbum en solitario. El 2 de noviembre, a las 0:00 horas, Eric publicó en sus redes sociales oficiales tres fotos conceptuales de su primer minialbum «The Energy Part 1». Eric lució un atuendo desenfadado con una camiseta sin mangas blanca, pantalones vaqueros y una camiseta gris sobre los hombros, y su atractivo se vio reforzado por su cabello rubio y sus brazos musculosos y tonificados. A diferencia de su transformación en jugador de béisbol en la primera foto conceptual, esta vez se mostró tal cual. La última foto conceptual se revelará el próximo día 6. «The Energy Part.1», que incluye el tema principal «This Peach», se lanzará el día 21 a las 18:00 h, y un día antes...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "THE BOYZ 成员 Eric 散发慵懒性感魅力……首张个人专辑《The Energy Part.1》揭开神秘面纱",
+          "summary": "THE BOYZ组合的成员ERIC在首张个人专辑的第二组概念照中展现出慵懒的性感魅力。ERIC于2日0点在官方SNS上公开了首张迷你专辑《THE ENERGY Part.1》的3张概念照。艾瑞克身穿白色无袖上衣和牛仔裤，将灰色T恤搭在肩膀上，营造出一种自由奔放的氛围，金色的头发和结实的臂膀肌肉更添魅力。与第一张概念照中变身为棒球运动员的造型不同，这张照片展现了他朴素的一面。最后一张概念照将于6日揭晓。收录主打歌《This Peach》的《The Energy Part.1》将于21日下午6点发行，前一天……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "THE BOYZのエリック、ゆるやかな色気...初のソロ「THE ENERGY Part.1」のベールが明かされた",
+          "summary": "グループTHE BOYZのエリックが、初のソロアルバムの2枚目のコンセプトフォトで、ゆるやかな色気を醸し出している。エリックは2日午前0時、公式SNSでミニ1stアルバム「THE ENERGY Part.1」のコンセプトフォト3種を公開した。エリックは、白いノースリーブとデニムパンツにグレーのTシャツを肩に掛けた格好で、自由奔放な雰囲気を醸し出し、金髪と引き締まった腕の筋肉で魅力をプラスした。最初のコンセプトフォトの野球選手に変身した姿とは異なる、飾らない姿で、6日に最後のコンセプトフォトが公開される。タイトル曲「DIS DASH」が収録された「The Energy Part.1」は、来る21日午後6時にリリースされ、その1日前には…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "إريك من فرقة ذا بويز، جاذبية كسولة... تم الكشف عن أول ألبوم منفرد له \"ذا إنيرجي بارت ون\"",
+          "summary": "كشف إريك من فرقة ذا بويز عن جاذبيته المثيرة والكسولة في الصورة الثانية لمفهوم ألبومه المنفرد الأول. نشر إريك 3 صور لمفهوم الألبوم المصغر الأول \"ذا إنيرجي بارت وان\" على حساباته الرسمية على مواقع التواصل الاجتماعي في الساعة 12 صباحًا يوم 2 نوفمبر. ظهر إريك بقميص أبيض بدون أكمام وبنطال جينز وقميص رمادي ملفوف حول كتفيه، مما أضفى عليه أجواءً من الحرية، كما زاد شعره الأشقر وعضلات ذراعيه المتينة من جاذبيته. على عكس صورته كلاعب بيسبول في الصورة الأولى للمفهوم، ظهر هنا بمظهر طبيعي وبسيط، وستُكشف النقاب عن الصورة الأخيرة للمفهوم في السادس من الشهر الجاري. سيتم إصدار ألبوم \"ذا إنيرجي - الجزء الأول\"، الذي يتضمن الأغنية الرئيسية \"ذيس بيتش\"، في 21 من الشهر الجاري الساعة 6 مساءً، وقبل ذلك بيوم...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Эрик из The Boyz, томная сексуальность... Первый сольный альбом «The Energy Part 1» представлен публике",
+          "summary": "Эрик из группы The Boyz продемонстрировал свою расслабленную сексуальность на втором концептуальном фото к своему первому сольному альбому. 2-го числа в полночь Эрик опубликовал в официальных социальных сетях три концептуальных фото к своему первому мини-альбому «The Energy Part.1». Эрик был одет в белую майку без рукавов, джинсовые брюки и серую футболку, накинутую на плечи, создавая непринужденный образ, а его светлые волосы и рельефные мышцы рук добавляли ему привлекательности. В отличие от первого концептуального фото, где он предстал в образе бейсболиста, на этом фото он выглядит более естественно. Последнее концептуальное фото будет представлено 6 числа. Мини-альбом «The Energy Part.1», в который вошла заглавная песня «This Peach», будет выпущен 21 числа в 18:00, а днем ранее…",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "더보이즈 에릭, 나른한 섹시미...첫 솔로 '디 에너지 파트 원' 베일 벗었다",
+          "summary": "그룹 더보이즈 에릭이 첫 솔로 앨범 두 번째 콘셉트 포토에서 나른한 섹시미를 드러냈다.에릭은 2일 0시 공식 SNS에 미니 1집 '디 에너지 파트 원' 콘셉트 포토 3종을 공개했다. 에릭은 흰색 민소매와 데님 팬츠에 회색 티셔츠를 어깨에 걸친 차림으로 자유분방한 분위기를 냈고, 금발과 탄탄한 팔 근육으로 매력을 더했다.첫 번째 콘셉트 포토의 야구 선수 변신과는 다른 꾸밈없는 모습으로, 오는 6일 마지막 콘셉트 포토가 베일을 벗는다. 타이틀곡 '디스 피치'가 담긴 '디 에너지 파트 원'은 오는 21일 오후 6시 발매되며, 하루 앞선…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "ef0b4eea1afbe56054b9e7abb26e705e72ba902dbfa8617778c3d6711b08000b": {
+      "source_url_hash": "ef0b4eea1afbe56054b9e7abb26e705e72ba902dbfa8617778c3d6711b08000b",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9md1NQamhlY3lVQ1N5R3FvY0YtTGx5VGQ1Q0xKQXVCLUtpTEJEdDUwbTFuemZhTk0ydjhVRUxEYmtSd3BEQ3IxUmw1UQ?oc=5",
+      "text_sha256": "1ef25ec2e6eff8a31e18f1cb49317180a0ed3a840f8ec21249b6edb7c081489b",
+      "source_lang": "ko",
+      "original_title": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보",
+      "original_summary": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 재경일보",
+      "translated_at": "2027-01-02T15:42:44+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "From Fin.K.L's comeback show to IVE's concert in Japan… The entertainment industry's New Year schedule - Jaekyung Ilbo",
+          "summary": "From Fin.K.L's comeback show to IVE's concert in Japan… The entertainment industry's New Year schedule - Jaekyung Ilbo",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Desde el programa de regreso de Fin.K.L. hasta el concierto de IVE en Japón… La agenda del mundo del espectáculo para el nuevo año - Jaekyung Ilbo",
+          "summary": "Desde el programa de regreso de Fin.K.L. hasta el concierto de IVE en Japón… Agenda del mundo del espectáculo para el nuevo año - Jaekyung Ilbo",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从핑클回归秀到IVE日本演唱会……娱乐圈新年日程 - 财京日报",
+          "summary": "从핑클回归秀到IVE日本演唱会……娱乐圈新年日程表《财经日报》",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "FIN.K.LのカムバックショーからIVEの日本公演まで…芸能界の新年スケジュール - 財京日報",
+          "summary": "FIN.K.LのカムバックショーからIVEの日本公演まで…芸能界の新年スケジュール 財京日報",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من حفل عودة فرقة \"فينكل\" إلى حفل فرقة \"آيف\" في اليابان... جدول فعاليات الوسط الفني في العام الجديد - صحيفة جايكييونغ الإخبارية",
+          "summary": "من حفل عودة فرقة \"فينكل\" إلى حفل فرقة \"آيف\" في اليابان... جدول فعاليات العام الجديد في عالم الفن - صحيفة جايكيغ إيلبو",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От шоу возвращения группы Fin.K.L до концерта группы IVE в Японии… График мероприятий в сфере шоу-бизнеса на Новый год — «Чхэген Ильбо»",
+          "summary": "От шоу возвращения группы Fin.K.L до концерта группы IVE в Японии… График мероприятий в сфере шоу-бизнеса на Новый год. «Чхэген Ильбо»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 - 재경일보",
+          "summary": "핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 재경일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T14:36:50+09:00",
+    "ran_at": "2027-01-02T15:42:44+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 34,
-    "items_examined": 34,
-    "items_translated": 2,
-    "items_reused_cached": 32,
+    "items_in_feed": 35,
+    "items_examined": 35,
+    "items_translated": 6,
+    "items_reused_cached": 29,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 32,
-    "cache_misses": 2,
-    "new_articles_attempted": 2,
-    "language_calls_ok": 12,
+    "cache_hits": 29,
+    "cache_misses": 6,
+    "new_articles_attempted": 6,
+    "language_calls_ok": 36,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 12,
-      "ok": 12,
-      "failed": 0,
+      "requests": 39,
+      "ok": 36,
+      "failed": 3,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 12,
-          "failed": 0,
-          "disabled": false
+          "ok": 0,
+          "failed": 3,
+          "disabled": true
         },
         "mymemory": {
           "requests": 0,
-          "ok": 0,
+          "ok": 36,
           "failed": 0,
           "disabled": false
         }

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T09:55:03+09:00",
+  "updated_at": "2027-01-02T10:51:06+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 121,
+  "entry_count": 123,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -8725,30 +8725,174 @@
           "is_original": true
         }
       }
+    },
+    "c959d28a1edf100df28a3852172b154f0f54a29aa0448216fdfbbd24efdd4efe": {
+      "source_url_hash": "c959d28a1edf100df28a3852172b154f0f54a29aa0448216fdfbbd24efdd4efe",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85aS0teGRDZTlnU3NETGhLNlUxSXFxMjF1ZUVxdVE4WVNXSFducHFiSzZ5ODZTQjNFNS1lLVVoWkFueHV2aGhuUDF4UnNlSzJiV2lEYnoyeEV4QlhxZXRBb0dmRGVRU0RR?oc=5",
+      "text_sha256": "e5f69b96ee03d218be55fbbada57d0a3785058ec798c784bee54aeaa707c7f9e",
+      "source_lang": "ko",
+      "original_title": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 - CBC뉴스",
+      "original_summary": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 CBC뉴스",
+      "translated_at": "2027-01-02T10:51:06+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "'The Most Aesthetically Pleasing K-pop Idol Group' Artemis Resumes Their 2027 World Tour With a Concert in Taipei - CBC News",
+          "summary": "'The Most Aesthetically Pleasing K-pop Idol Group' ARTEMIS to Resume Their 2027 World Tour With a Concert in Taipei - CBC News",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Artemis, «el grupo de idols de K-pop más estético», reanuda su gira mundial de 2027 con un concierto en Taipéi - CBC News",
+          "summary": "Artemis, «el grupo de idols de K-pop más estético», reanuda su gira mundial de 2027 con un concierto en Taipéi CBC News",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "“K-Pop最具美感的偶像团体”Artemis将通过台北演唱会重启2027年世界巡演 - CBC新闻",
+          "summary": "“K-pop 最具美感的偶像”ARTEMIS 将在台北演出，2027 年世界巡演重启 - CBC News",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「K-POPで最も美的センスに優れたアイドル」Artemis、台北公演で2027年のワールドツアーを再開 - CBCニュース",
+          "summary": "「K-POPで最も美的センスに優れたアイドル」Artemis、台北公演で2027年ワールドツアー再開 CBCニュース",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "فرقة أرتيميس، \"فرقة الأيدول الأكثر جمالية في موسيقى البوب الكورية\"، تستأنف جولتها العالمية لعام 2027 بحفل في تايبيه - أخبار CBC",
+          "summary": "فرقة أرتيميس، \"فرقة الأيدول الأكثر جمالية في موسيقى البوب الكورية\"، تستأنف جولتها العالمية لعام 2027 بحفل في تايبيه - CBC نيوز",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "«Самая эстетичная айдол-группа K-pop» Artemis возобновляет мировое турне 2027 года с концерта в Тайбэе — CBC News",
+          "summary": "«Самая эстетичная айдол-группа К-попа» Artemis возобновляет мировое турне 2027 года с концерта в Тайбэе. CBC News",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 - CBC뉴스",
+          "summary": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드투어 재개 CBC뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "76bd288192e71f356f6d64c5b801e28124c00136eb11c1c396b79c30c9dda516": {
+      "source_url_hash": "76bd288192e71f356f6d64c5b801e28124c00136eb11c1c396b79c30c9dda516",
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439",
+      "text_sha256": "3e89626f862250db5b364b604730648f21a9482eadba08ac2d81a1e2ae0e63cc",
+      "source_lang": "ko",
+      "original_title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+      "original_summary": "그룹 방탄소년단이 새해 첫날 팬들에게 고마움을 표하며 올해 활동에 대한 기대를 드러냈다.방탄소년단은 1일 팀 공식 유튜브 채널에서 \"2027년에도 여러분과 함께하고 싶은 순간들이 정말 많다\"며 \"저희와 함께 더 많은 추억 만들어 가자\"고 말했다.멤버들은 정규 5집 '아리랑'과 월드투어로 완전체 활동을 펼친 지난해를 돌아보며 팬들에게 감사 인사를 전했다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 회상했다.",
+      "translated_at": "2027-01-02T10:51:06+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "BTS: \"There are many moments we want to share with you in the new year… Let's make more memories together.\"",
+          "summary": "On New Year's Day, the group BTS expressed their gratitude to their fans and shared their expectations for their activities this year. On January 1st, BTS said on their official YouTube channel, \"There are so many moments we want to spend with you in 2027,\" and added, \"Let's make more memories together.\" The members looked back on the past year, during which they carried out activities as a full group with their fifth studio album \"Arirang\" and their world tour, and expressed their gratitude to their fans. Jin reminisced, \"2026 was a special year when we were able to meet ARMY through our new album and world tour.\"",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "BTS: «Hay muchos momentos que queremos compartir con vosotros en el nuevo año... Vamos a crear más recuerdos».",
+          "summary": "El grupo BTS expresó su agradecimiento a sus fans el primer día del año nuevo y manifestó sus expectativas para las actividades de este año. El 1 de enero, en el canal oficial de YouTube del grupo, BTS dijo: «Hay muchos momentos en los que queremos estar con vosotros también en 2027. Vamos a crear más recuerdos juntos». Los miembros recordaron el año pasado, en el que realizaron actividades como grupo completo con su quinto álbum de estudio «Arirang» y su gira mundial, y expresaron su agradecimiento a sus fans. Jin recordó: «2026 fue un año especial en el que pudimos encontrarnos con los ARMY a través del nuevo álbum y la gira mundial».",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "BTS：“新的一年里有很多想和大家一起度过的时刻……让我们创造更多美好的回忆吧。”",
+          "summary": "组合防弹少年团在元旦向粉丝表达了谢意，并对今年的活动表达了期待。防弹少年团 1 日在组合官方 YouTube 频道上表示：“2027 年也有很多我们想与大家共度的时刻。”“让我们一起创造更多美好的回忆。”成员们回顾了去年通过第五张正式专辑《Arirang》和世界巡演开展的全体活动，并向粉丝表达了谢意。JIN 回忆道：“2026 年是通过新专辑和世界巡演与 ARMY 见面的特别的一年。”",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "BTS「新年は一緒に過ごしたい瞬間がたくさんある…もっとたくさんの思い出を作ろう」",
+          "summary": "グループBTSが元旦にファンに感謝の気持ちを伝え、今年の活動に対する期待を示した。BTSは1日、グループの公式YouTubeチャンネルで「2027年も皆さんと一緒に過ごしたい瞬間がたくさんあります」「僕たちと一緒にもっとたくさんの思い出を作りましょう」と語った。メンバーたちは、5枚目のフルアルバム「アリラン」とワールドツアーで完全体として活動した昨年を振り返り、ファンに感謝の言葉を伝えた。ジンは「2026年は、新アルバムとワールドツアーを通じてARMYの皆さんに会うことができた特別な1年でした」と振り返った。",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "فرقة BTS: \"هناك العديد من اللحظات التي نرغب في قضاءها معكم في العام الجديد... فلنصنع المزيد من الذكريات معًا\"",
+          "summary": "أعربت فرقة BTS عن امتنانها لمعجبيها في أول يوم من العام الجديد وأبدت تطلعاتها لأنشطتها هذا العام. قالت فرقة BTS على القناة الرسمية للفريق على اليوتيوب في الأول من يناير: \"هناك العديد من اللحظات التي نرغب في قضاءها معكم في عام 2027 أيضًا\"، وأضافت: \"دعونا نصنع المزيد من الذكريات معًا\". استذكر الأعضاء العام الماضي، الذي شهدوا فيه أنشطة كاملة مع ألبومهم الخامس \"أريرانغ\" والجولة العالمية، وأعربوا عن شكرهم لمعجبيهم. قال جين: \"كان عام 2026 عامًا مميزًا تمكنا فيه من لقاء معجبينا من خلال الألبوم الجديد والجولة العالمية\".",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "BTS: «В новом году так много моментов, которые мы хотим провести вместе… Давайте создадим еще больше воспоминаний»",
+          "summary": "Группа BTS выразила благодарность своим поклонникам в первый день нового года и поделилась ожиданиями относительно своей деятельности в этом году. 1 января на официальном YouTube-канале группы BTS было сказано: «В 2027 году у нас будет множество моментов, которые мы хотели бы разделить с вами. Давайте создадим еще больше воспоминаний вместе с нами». Участники группы вспомнили прошлый год, когда они провели совместную деятельность с выпуском пятого студийного альбома «Arirang» и мировым турне, и выразили благодарность своим поклонникам. Джин поделился воспоминаниями: «2026 год был особенным годом, когда мы смогли встретиться с АРМИ благодаря новому альбому и мировому турне».",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+          "summary": "그룹 방탄소년단이 새해 첫날 팬들에게 고마움을 표하며 올해 활동에 대한 기대를 드러냈다.방탄소년단은 1일 팀 공식 유튜브 채널에서 \"2027년에도 여러분과 함께하고 싶은 순간들이 정말 많다\"며 \"저희와 함께 더 많은 추억 만들어 가자\"고 말했다.멤버들은 정규 5집 '아리랑'과 월드투어로 완전체 활동을 펼친 지난해를 돌아보며 팬들에게 감사 인사를 전했다.진은 \"2026년은 신보와 월드투어를 통해 아미 분들을 만날 수 있었던 특별한 한 해였다\"고 회상했다.",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T09:55:03+09:00",
+    "ran_at": "2027-01-02T10:51:06+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 43,
     "items_examined": 43,
-    "items_translated": 9,
-    "items_reused_cached": 34,
+    "items_translated": 2,
+    "items_reused_cached": 41,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 34,
-    "cache_misses": 9,
-    "new_articles_attempted": 9,
-    "language_calls_ok": 54,
+    "cache_hits": 41,
+    "cache_misses": 2,
+    "new_articles_attempted": 2,
+    "language_calls_ok": 12,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 57,
-      "ok": 54,
+      "requests": 15,
+      "ok": 12,
       "failed": 3,
       "by_provider": {
         "google_gtx": {
@@ -8759,7 +8903,7 @@
         },
         "mymemory": {
           "requests": 0,
-          "ok": 54,
+          "ok": 12,
           "failed": 0,
           "disabled": false
         }

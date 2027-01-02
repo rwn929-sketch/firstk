@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T08:59:42+09:00",
+  "updated_at": "2027-01-02T09:55:03+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 112,
+  "entry_count": 121,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -8077,41 +8077,689 @@
           "is_original": true
         }
       }
+    },
+    "d800a899daf7428575d06791d9c52a2e1077480e3909933731da142d687ac084": {
+      "source_url_hash": "d800a899daf7428575d06791d9c52a2e1077480e3909933731da142d687ac084",
+      "source_url": "https://isplus.com/article/view/isp202701020005",
+      "text_sha256": "336d351d71cc88c1459c35860a93a7676e4872c349705516834b807d3adbb01a",
+      "source_lang": "ko",
+      "original_title": "민희진, 뉴진스 향한 변함없는 애정…\"폼이 미쳤다, 활동했으면\"",
+      "original_summary": "민희진 전 어도어 대표(현 오케이레코즈 대표)가 새해 첫날 유튜브 방송에서 그룹 뉴진스에 대한 각별한 애정과 활동 바람을 드러냈다.민희진 대표는 지난 1일 공개된 유튜브 채널 '도시여자대피소' 신년회 특집에서 '2026년의 멋진 여자'로 진행자 김민경과 뉴진스를 꼽았다. 그는 \"긴 활동 공백에도 대중의 긍정적 관심이 높았다\"며 \"'어텐션' 6억 스트리밍 등 전곡이 억대 스트리밍을 이어가는 것은 '폼이 미쳤다'\"고 극찬했다.이어 \"영향력 있는 프로그램에 나온 만큼 꼭 언급하고 싶었다. 멤버들이 활동했으면 좋겠다\"며 \"뉴진스 덕분에…",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Min Hee-jin's unwavering affection for NewJeans… \"They're on fire. I wish they were active.\"",
+          "summary": "Former CEO of ADOR, Min Hee-jin (currently CEO of OK Records), expressed her special affection for the group NewJeans and her hope for their activities during a YouTube broadcast on New Year's Day. In the New Year's special of the YouTube channel \"City Girl's Shelter\" released on January 1st, CEO Min Hee-jin named host Kim Min-kyung and NewJeans as the \"Cool Women of 2026.\" She praised them, saying, \"Despite their long hiatus, they received a lot of positive attention from the public,\" and \"The fact that all their songs, including 'Attention,' which has 600 million streams, continue to achieve hundreds of millions of streams is 'insanely impressive.'\" She continued, \"Since they appeared on an influential program, I really wanted to mention them. I hope the members are active,\" she said. \"Thanks to NewJeans…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Min Hee-jin, su inquebrantable cariño por NewJeans… «Están en un estado de forma increíble, ojalá estuvieran activas»",
+          "summary": "La exdirectora ejecutiva de ADOR, Min Hee-jin (actualmente directora ejecutiva de OK Records), expresó su especial cariño por el grupo NewJeans y su deseo de que vuelvan a la actividad en una emisión de YouTube el primer día del año. En el especial de Año Nuevo del canal de YouTube «Refugio de Mujeres Urbanas», publicado el día 1, Min Hee-jin eligió a la presentadora Kim Min-kyung y a NewJeans como las «mujeres maravillosas de 2026». «A pesar de su largo periodo de inactividad, el interés positivo del público ha sido elevado», afirmó, y elogió encarecidamente el hecho de que todas sus canciones sigan acumulando cientos de millones de reproducciones, como «Attention», que ha alcanzado los 600 millones de reproducciones, afirmando que «están en un estado de forma increíble». «Como aparecieron en un programa influyente, quería mencionarlas sin falta. Me gustaría que las integrantes estuvieran activas», dijo. «Gracias a NewJeans...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "闵熙珍对 NewJeans 的喜爱依旧不变……“她们的状态太棒了，真希望她们能开展活动”",
+          "summary": "前ADOR代表闵熙珍（现OK Records代表）在元旦的YouTube直播中表达了对组合NewJeans的特别喜爱以及对她们开展活动的期望。闵熙珍代表在1日播出的YouTube频道“都市女子避难所”新年特辑中，将主持人金敏京和NewJeans评为“2026年的优秀女性”。她表示：“尽管长时间没有活动，但公众的积极关注度依然很高。”她还盛赞道：“所有歌曲都持续保持着数亿次流媒体播放量，比如《Attention》的播放量达到了6亿次，这简直‘太牛了’。”她接着说：“既然出现在了有影响力的节目中，我就一定要提到她们。我希望成员们能开展活动。”她还表示：“多亏了NewJeans……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "ミン・ヒジン、NewJeansへの変わらぬ愛情…「調子が良すぎてヤバい。活動してほしい」",
+          "summary": "ミン・ヒジン元ADOR代表（現OKレコード代表）が、元旦のYouTube番組でグループNewJeansに対する特別な愛情と活動への期待を明かした。ミン・ヒジン代表は、1日に公開されたYouTubeチャンネル「都会の女の避難所」の新年会特集で、「2026年の素敵な女性」として司会のキム・ミンギョンとNewJeansを挙げた。彼女は「長い活動休止期間にもかかわらず、大衆の好意的な関心が高かった」とし、「『Attention』が6億ストリーミングを記録するなど、全曲が億単位のストリーミングを続けているのは『調子が良すぎる』」と絶賛した。続けて「影響力のある番組に出演しただけに、必ず言及したかった。メンバーたちが活動してくれたらいいなと思います」と述べ、「NewJeansのおかげで…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "مين هي-جين، حبها لفرقة نيو جينز لم يتغير...\"أدائهن رائع للغاية، أتمنى لو كنّ نشطات\"",
+          "summary": "أعربت مين هي-جين، الرئيسة السابقة لشركة أدور (الرئيسة الحالية لشركة أوكيه ريكوردز)، عن محبتها الخاصة لفريق نيوجينز ورغبتها في أن يستمر الفريق في نشاطه، وذلك خلال بث على اليوتيوب في أول يوم من العام الجديد. في حلقة خاصة بمناسبة العام الجديد على قناة اليوتيوب \"ملجأ المرأة الحضرية\"، التي عُرضت في الأول من يناير، اختارت مين هي-جين المقدمة كيم مين- كيونغ وفريق نيوجينز باعتبارهما \"المرأتين الرائعتين لعام 2026\". قالت: \"على الرغم من فترة التوقف الطويلة عن النشاط، كان الاهتمام الإيجابي من الجمهور كبيرًا\"، وأضافت: \"إن استمرار جميع الأغاني في تحقيق مئات الملايين من مرات الاستماع، مثل أغنية \"أتينشن\" التي حققت 600 مليون مرة استماع، يدل على أن أدائهن \"خارق\". وتابعت: \"بما أنني ظهرت في برنامج مؤثر، أردت بالتأكيد الإشارة إلى ذلك. أتمنى أن يكون الأعضاء نشطين\". وأضافت: \"بفضل نيو جينز...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Мин Хи Чжин: «Моя любовь к NewJeans неизменна… Они в невероятной форме, хотелось бы, чтобы они выступали»",
+          "summary": "Бывший генеральный директор ADOR Мин Хи Чжин (в настоящее время генеральный директор OK Records) в своей трансляции на YouTube в первый день нового года выразила особую привязанность к группе NewJeans и пожелала им активной деятельности. В новогоднем выпуске канала YouTube «Убежище городских девушек», опубликованном 1 января, Мин Хи Чжин назвала ведущую Ким Мин Гён и NewJeans «крутыми девушками 2026 года». Она отметила: «Несмотря на длительный перерыв в деятельности, группа по-прежнему пользуется большим положительным вниманием со стороны публики». Она также высоко оценила тот факт, что все песни группы продолжают набирать сотни миллионов прослушиваний, включая 600 миллионов прослушиваний песни «Attention», назвав это «невероятным успехом». Далее она добавила: «Поскольку группа участвовала в влиятельных программах, я обязательно хотела упомянуть об этом. Я бы хотела, чтобы участницы группы выступали», — сказала она. «Благодаря NewJeans...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "민희진, 뉴진스 향한 변함없는 애정…\"폼이 미쳤다, 활동했으면\"",
+          "summary": "민희진 전 어도어 대표(현 오케이레코즈 대표)가 새해 첫날 유튜브 방송에서 그룹 뉴진스에 대한 각별한 애정과 활동 바람을 드러냈다.민희진 대표는 지난 1일 공개된 유튜브 채널 '도시여자대피소' 신년회 특집에서 '2026년의 멋진 여자'로 진행자 김민경과 뉴진스를 꼽았다. 그는 \"긴 활동 공백에도 대중의 긍정적 관심이 높았다\"며 \"'어텐션' 6억 스트리밍 등 전곡이 억대 스트리밍을 이어가는 것은 '폼이 미쳤다'\"고 극찬했다.이어 \"영향력 있는 프로그램에 나온 만큼 꼭 언급하고 싶었다. 멤버들이 활동했으면 좋겠다\"며 \"뉴진스 덕분에…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "3c0bce58b73aef06f38cab9d4ef045721667bef66a5efe1c4a885fb8fbf5c94a": {
+      "source_url_hash": "3c0bce58b73aef06f38cab9d4ef045721667bef66a5efe1c4a885fb8fbf5c94a",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00RXNXVjh4dUZZX0d2eXdzaFJMbG1GZUY3ZDRPWGNMb0JBODdNOVFmQV9fMTRydEQ4QXo2d1haa0Y2Z3cwSzdxRGxpakN2VkEzMHkzTGZ4Z015eXZPenFvR0FxTl84ejFWZ3lkcm5n?oc=5",
+      "text_sha256": "c8111ecffc20bca2fabd012e880eb1788311728b778c24caf045a61d75852c94",
+      "source_lang": "ko",
+      "original_title": "핑클 컴백-이효리 현실적 득실과 향후 프로젝트 - 미디어파인",
+      "original_summary": "핑클 컴백-이효리 현실적 득실과 향후 프로젝트 미디어파인",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Fin.K.L's Comeback - Lee Hyori's Realistic Gains and Losses and Future Projects - MediaFine",
+          "summary": "Fin.K.L's Comeback - Lee Hyori's Realistic Gains and Losses and Future Projects - MediaFine",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El regreso de Fin.K.L.: las ventajas y desventajas reales para Lee Hyori y sus proyectos futuros - MediaFine",
+          "summary": "El regreso de Fin.K.L.: las ventajas y desventajas reales para Lee Hyori y sus proyectos futuros - MediaFine",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "Finkl回归——李孝利的实际利弊与未来项目——MediaFine",
+          "summary": "Finkl回归——李孝利的实际得失与未来项目 MediaFine",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "FIN.K.Lの再結成 - イ・ヒョリにとっての現実的なメリットとデメリット、今後のプロジェクト - メディアファイン",
+          "summary": "FIN.K.Lのカムバック - イ・ヒョリの現実的な損得と今後のプロジェクト メディアファイン",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة فرقة \"فينكل\"- المكاسب والخسائر الواقعية لإي هيوري والمشاريع المستقبلية - ميديا فاين",
+          "summary": "عودة فرقة فينكل - المكاسب والخسائر الواقعية لإي هيوري والمشاريع المستقبلية - ميديا فاين",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение группы «Фин.КЛ.» — Реальные плюсы и минусы для Ли Хё Ри и будущие проекты — MediaFine",
+          "summary": "Возвращение группы «Фин.К.Эль» — Реальные плюсы и минусы для Ли Хёри и будущие проекты — MediaFine",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "핑클 컴백-이효리 현실적 득실과 향후 프로젝트 - 미디어파인",
+          "summary": "핑클 컴백-이효리 현실적 득실과 향후 프로젝트 미디어파인",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "39a30edad7cdaea2767b6f6621656dc9090dc85c5b5fddc2aaca099a6a23071c": {
+      "source_url_hash": "39a30edad7cdaea2767b6f6621656dc9090dc85c5b5fddc2aaca099a6a23071c",
+      "source_url": "https://isplus.com/article/view/isp202701020004",
+      "text_sha256": "241634caf92bc7e1f86dd6dad09b46ddba9f8913f01146c5fc7ac5d14b1bb8c3",
+      "source_lang": "ko",
+      "original_title": "에프엑스 출신 빅토리아, 파격 쇼트커트 변신…중국 새해 무대 화제",
+      "original_summary": "그룹 에프엑스 출신 빅토리아가 확 달라진 쇼트커트 스타일로 중국 새해맞이 특집 무대에 올라 화제를 모으고 있다.빅토리아는 지난해 12월 31일 중국 후난위성티브이 '2026~2027 과년연창회'에서 저우커위, 라이웨이밍과 '배드 보이'·'배드 가이' 합동 리믹스 무대를 선보였다. 짧은 머리에 검은 가죽 미니 원피스, 붉은 벨트와 가죽 장갑, 짙은 입술 화장을 더해 강렬한 카리스마를 발산했다.파격 변신을 두고 국내외 반응은 엇갈렸다. \"다른 사람인 줄 알았다\"며 낯설어하는 의견과 새 콘셉트와 무대 장악력을 호평하는 목소리가 공존했다…",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Victoria from f(x) transforms with a bold short haircut… Her Chinese New Year performance becomes a hot topic",
+          "summary": "Victoria, formerly of the group f(x), is making headlines for her appearance on a special Chinese New Year stage with a strikingly different short haircut. On December 31st last year, Victoria performed a joint remix stage of \"Bad Boy\" and \"Bad Guy\" with Zhou Keyu and Lai Weiming on China's Hunan Satellite TV's \"2026–2027 New Year's Eve Gala.\" She exuded a powerful charisma with her short hair, black leather mini dress, red belt, leather gloves, and bold lip makeup. Reactions to her striking transformation were mixed both domestically and internationally. There were mixed reactions, with some expressing unfamiliarity, saying, \"I thought she was someone else,\" while others praised her new concept and stage presence…",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Victoria, exmiembro de f(x), sorprende con un atrevido corte de pelo corto… Su actuación en la celebración del Año Nuevo chino se convierte en tema de conversación",
+          "summary": "Victoria, exmiembro del grupo f(x), está acaparando la atención por su radical cambio de imagen con un corte de pelo corto para su actuación especial con motivo del Año Nuevo chino. El 31 de diciembre del año pasado, Victoria actuó en el programa «Gala de Fin de Año 2026-2027» de la cadena china Hunan TV, donde presentó una actuación conjunta con Zhou Keyu y Lai Weiming, con un remix de «Bad Boy» y «Bad Guy». Con su pelo corto, un minivestido de cuero negro, un cinturón rojo, guantes de cuero y un intenso maquillaje de labios, irradió un carisma poderoso. Las reacciones a su llamativa transformación fueron dispares tanto en Corea como en el extranjero. Coexistieron opiniones de extrañeza, como «Pensé que era otra persona», y elogios por el nuevo concepto y su dominio del escenario...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "f(x)出身的Victoria以大胆的短发造型亮相……在中国春节晚会舞台上引发热议",
+          "summary": "f(x)组合出身的Victoria以焕然一新的短发造型登上中国春节特别节目舞台，引发热议。去年12月31日，Victoria在中国湖南卫视《2026-2027跨年演唱会》上与周柯宇、赖伟明共同表演了《Bad Boy》和《Bad Guy》的混音版舞台。她以短发造型搭配黑色皮质迷你连衣裙、红色腰带和皮手套，并涂上深色唇妆，散发出强烈的气场。对于这一颠覆性的造型转变，国内外反响不一。既有“我还以为是别人”的陌生感，也有对新造型和舞台掌控力的高度评价……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "f(x)出身のヴィクトリア、大胆なショートカットに変身…中国の旧正月ステージが話題に",
+          "summary": "グループf(x)出身のヴィクトリアが、ガラリと変わったショートカットスタイルで中国の旧正月特集のステージに登場し、話題を集めている。ヴィクトリアは昨年12月31日、中国の湖南衛星テレビの「2026～2027跨年演唱会」で、周柯宇、赖伟明と「BAD BOY」「BAD GUY」のジョイント・リミックスステージを披露した。ショートヘアに黒いレザーのミニワンピース、赤いベルトとレザーの手袋、濃いリップメイクをプラスして、強烈なカリスマ性を放った。この大胆な変身に対する国内外の反応はまちまちだった。「別人かと思った」と戸惑う意見と、新しいコンセプトやステージを圧倒する存在感を高く評価する声が入り混じっていた……",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "فيكتوريا من فرقة إف إكس تظهر بتسريحة شعر قصيرة جريئة... وتثير ضجة على مسرح رأس السنة الصينية",
+          "summary": "أثارت فيكتوريا، العضو السابق في فرقة إف إكس، ضجة كبيرة بعد ظهورها على خشبة المسرح في حفل خاص بمناسبة رأس السنة الصينية بتسريحة شعر قصيرة مختلفة تمامًا. في 31 ديسمبر من العام الماضي، قدمت فيكتوريا عرضًا مشتركًا مع تشو كويو ولاي وي مينغ لأغنيتي \"باد بوي\" و\"باد جاي\" في حفل \"2026-2027 كوانيان يان تشانغ هوي\" على قناة هونان تي في الصينية. أظهرت كاريزما قوية من خلال شعرها القصير وفستانها القصير المصنوع من الجلد الأسود وحزامها الأحمر وقفازاتها الجلدية ومكياج شفاهها الداكن. وكانت ردود الفعل المحلية والدولية متباينة بشأن هذا التحول الجذري. كانت هناك آراء متضاربة، حيث قال البعض إنهم \"اعتقدوا أنها شخص آخر\" وتعجبوا من مظهرها، بينما أشاد آخرون بالمفهوم الجديد وقدرتها على السيطرة على المسرح...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Виктория из группы f(x) с неожиданной короткой стрижкой… Выступление на китайском новогоднем концерте стало сенсацией",
+          "summary": "Виктория из группы f(x) привлекает внимание своим совершенно новым коротким стилем, выступив на специальном концерте, посвященном китайскому Новому году. 31 декабря прошлого года Виктория вместе с Чжоу Кэюем и Лай Вэймином представила совместный ремикс-перформанс «Bad Boy» и «Bad Guy» на китайском спутниковом телеканале Hunan TV в рамках программы «Концерт, посвященный переходу с 2026 на 2027 год». Короткая стрижка, черное кожаное мини-платье, красный пояс и кожаные перчатки в сочетании с ярко накрашенными губами создали образ, излучающий мощную харизму. Реакция на столь радикальное преображение была неоднозначной как в Корее, так и за рубежом. Одновременно звучали мнения о том, что она выглядит непривычно и кажется другим человеком, и положительные отзывы о новой концепции и способности захватить внимание публики на сцене...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "에프엑스 출신 빅토리아, 파격 쇼트커트 변신…중국 새해 무대 화제",
+          "summary": "그룹 에프엑스 출신 빅토리아가 확 달라진 쇼트커트 스타일로 중국 새해맞이 특집 무대에 올라 화제를 모으고 있다.빅토리아는 지난해 12월 31일 중국 후난위성티브이 '2026~2027 과년연창회'에서 저우커위, 라이웨이밍과 '배드 보이'·'배드 가이' 합동 리믹스 무대를 선보였다. 짧은 머리에 검은 가죽 미니 원피스, 붉은 벨트와 가죽 장갑, 짙은 입술 화장을 더해 강렬한 카리스마를 발산했다.파격 변신을 두고 국내외 반응은 엇갈렸다. \"다른 사람인 줄 알았다\"며 낯설어하는 의견과 새 콘셉트와 무대 장악력을 호평하는 목소리가 공존했다…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "e04a30216ac3b859876e46896c3d6b5e45c401f02f719f4570b1cef70a3a18b7": {
+      "source_url_hash": "e04a30216ac3b859876e46896c3d6b5e45c401f02f719f4570b1cef70a3a18b7",
+      "source_url": "https://isplus.com/article/view/isp202701020003",
+      "text_sha256": "02f122b0e68e4dd5bd625fff5832bf8b341e06a32887bbb6558e60342aa19f9a",
+      "source_lang": "ko",
+      "original_title": "양띠 스타들의 해가 밝았다, '2003년생 황금세대' 두산 이병헌도 다시 날아오를까",
+      "original_summary": "2027년은 정미년(丁未年), 양의 해다. KBO리그에는 유독 야구 잘하는 양띠 선수들이 많다. 김도영(KIA 타이거즈), 문동주, 허인서(이상 한화 이글스), 이재현, 김영웅(이상 삼성 라이온즈), 박영현, 안현민(이상 KT 위즈) 등 리그를 대표하는 젊은 선수들이 2003년생 동갑내기다. 이들이 '황금세대'로 불리는 이유다.이들과 같은 해에 태어난 두산 베어스 좌완 투수 이병헌(24)도 한때 동갑내기 선수들 못지않게 주목받았다.서울고 시절 이병헌은 고교야구 최상위권 투수로 평가받으며 서울권 1차 지명 1순위 후보로 꼽혔다. 고…",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "The year of the stars born in the Year of the Goat has dawned. Will Doosan's Byeong-heon Lee, born in 2003, part of the 'Golden Generation,' soar again?",
+          "summary": "2027 is the Year of the Goat, or the Year of the Fire Goat. There are particularly many players born in the Year of the Goat who are good at baseball in the KBO League. Young players who represent the league, such as Do-young Kim (KIA Tigers), Dong-joo Moon, In-seo Heo (Hanwha Eagles), Jae-hyun Lee, Young-woong Kim (Samsung Lions), Young-hyun Park, and Hyun-min Ahn (KT Wiz), were all born in 2003 and are the same age. This is why they are called the \"Golden Generation.\" Doosan Bears' left-handed pitcher Lee Byeong-heon (24), who was born in the same year as them, was also once as much in the spotlight as his peers. During his time at Seoul High School, Lee Byeong-heon was considered one of the top pitchers in high school baseball and was named the top candidate for the first-round draft pick in the Seoul area.",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Ha llegado el año de las estrellas nacidas bajo el signo del carnero. ¿Volverá a despegar Lee Byeong-heon de los Doosan, de la «generación de oro» nacida en 2003?",
+          "summary": "2027 es el año Jungmi (丁未年), el año de la cabra. En la Liga KBO hay muchos jugadores del signo del carnero que juegan especialmente bien al béisbol. Los jóvenes jugadores que representan a la liga, como Kim Do-young (KIA Tigers), Moon Dong-ju y Heo In-seo (ambos de los Hanwha Eagles), Lee Jae-hyun y Kim Young-woong (ambos de los Samsung Lions), Park Young-hyun y Ahn Hyeon-min (ambos de los KT Wiz), nacieron todos en 2003 y tienen la misma edad. Por eso se les llama la «generación de oro». El lanzador zurdo de los Doosan Bears, Lee Byeong-heon (24), nacido el mismo año que ellos, también llamó la atención en su momento tanto como sus compañeros de la misma edad. Cuando estudiaba en el Instituto Seúl, Lee Byeong-heon fue considerado uno de los mejores lanzadores del béisbol de instituto y fue elegido como el principal candidato para la primera ronda de selecciones en el área de Seúl.",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "属羊明星的年份到来了，“2003年出生的黄金一代”斗山队的李炳宪是否也会再次腾飞？",
+          "summary": "2027年是丁未年，即羊年。KBO 联赛中特别多属羊的优秀棒球运动员。金道映（KIA 虎队）、文东柱、许仁瑞（以上均为韩华老鹰队）、李宰贤、金英雄（以上均为三星狮队）、朴英贤、安贤敏（以上均为 KT 巫师队）等代表联赛的年轻球员都是 2003 年出生的同龄人。这就是他们被称为“黄金一代”的原因。与他们同年出生的斗山熊队左投李炳宪（24岁）也曾像同龄球员一样备受瞩目。在首尔高中就读期间，李炳宪被认为是高中棒球界顶尖的投手，并被选为首尔地区第一轮选秀的第一顺位候选人。",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "羊年生まれのスターたちの年が明けた。「2003年生まれの黄金世代」の斗山・イ・ビョンホンも再び飛躍するだろうか。",
+          "summary": "2027年は丁未年、つまり羊年です。KBOリーグには、特に野球が上手な羊年生まれの選手が多い。キム・ドヨン（KIAタイガース）、ムン・ドンジュ、ホ・インソ（以上、ハンファ・イーグルス）、イ・ジェヒョン、キム・ヨンウン（以上、サムスン・ライオンズ）、パク・ヨンヒョン、アン・ヒョンミン（以上、KTウィズ）など、リーグを代表する若手選手たちは、2003年生まれの同級生である。彼らが「黄金世代」と呼ばれるのはそのためだ。彼らと同じ年に生まれた斗山ベアーズの左腕投手イ・ビョンホン（24）も、かつては同い年の選手たちに負けず劣らず注目を集めていた。ソウル高校時代、イ・ビョンホンは高校野球のトップクラスの投手として評価され、ソウル圏の1次指名1位候補に挙げられていた。そ…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "أشرقت شمس نجوم برج الحمل، هل سيعود لي بيونغ-هيون من دوسان، \"الجيل الذهبي المولود في عام 2003\"، إلى التألق من جديد؟",
+          "summary": "عام 2027 هو عام تينغ وي (丁未年)، أي عام الكبش. يوجد في دوري البيسبول الكوري (KBO) العديد من اللاعبين المولودين في عام برج الحمل الذين يتميزون بمهاراتهم في لعب البيسبول بشكل خاص. اللاعبون الشباب الذين يمثلون الدوري، مثل كيم دو يونغ (فريق كيا تايغرز)، ومون دونغ جو، وهو إن سو (كلاهما من فريق هانوا إيغلس)، ولي جاي هيون، وكيم يونغ هونغ (كلاهما من فريق سامسونغ لايونز)، وباك يونغ هيون، وأن هيون مين (كلاهما من فريق كيه تي ويز)، جميعهم من مواليد عام 2003 وفي نفس العمر. هذا هو السبب في أنهم يُطلق عليهم \"الجيل الذهبي\". كما حظي لي بيونغ-هيون (24 عامًا)، وهو لاعب رمي باليد اليسرى في فريق دوسان بيرز، والذي ولد في نفس عامهم، باهتمام كبير مثل زملائه من نفس العمر. خلال فترة دراسته في مدرسة سيول الثانوية، تم تقييم لي بيونغ-هيون كأحد أفضل لاعبي الرمي في البيسبول الثانوي، وتم اختياره كمرشح أول للاختيار الأولي في منطقة سيول.",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Наступил год звезд, рожденных в год Овцы. Сможет ли игрок «Дусан» Ли Бён Хён, представитель «золотого поколения 2003 года рождения», снова взлететь?",
+          "summary": "2027 год — год Огненной Козы (丁未年), год Козы. В лиге KBO особенно много игроков, рожденных в год Овцы, которые хорошо играют в бейсбол. Молодые игроки, представляющие лигу, такие как Ким До Ён (KIA Tigers), Мун Дон Чжу, Хо Ин Со (Hanwha Eagles), Ли Чжэ Хён, Ким Ён Ун (Samsung Lions), Пак Ён Хён, Ан Хён Мин (KT Wiz) и другие, родились в 2003 году и являются ровесниками. Вот почему их называют «золотым поколением». Левый питчер «Дусан Беарс» Ли Бён Хён (24 года), родившийся в том же году, что и они, также когда-то привлекал к себе не меньше внимания, чем его сверстники. Во время учебы в Сеульской высшей школе Ли Бён Хён считался одним из лучших питчеров в школьном бейсболе и был назван главным кандидатом на первый драфт в Сеуле.",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "양띠 스타들의 해가 밝았다, '2003년생 황금세대' 두산 이병헌도 다시 날아오를까",
+          "summary": "2027년은 정미년(丁未年), 양의 해다. KBO리그에는 유독 야구 잘하는 양띠 선수들이 많다. 김도영(KIA 타이거즈), 문동주, 허인서(이상 한화 이글스), 이재현, 김영웅(이상 삼성 라이온즈), 박영현, 안현민(이상 KT 위즈) 등 리그를 대표하는 젊은 선수들이 2003년생 동갑내기다. 이들이 '황금세대'로 불리는 이유다.이들과 같은 해에 태어난 두산 베어스 좌완 투수 이병헌(24)도 한때 동갑내기 선수들 못지않게 주목받았다.서울고 시절 이병헌은 고교야구 최상위권 투수로 평가받으며 서울권 1차 지명 1순위 후보로 꼽혔다. 고…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "8d5f4525bd81a0d19eca1ce638024fc7bd2eb8f70a75febe350d32151758931b": {
+      "source_url_hash": "8d5f4525bd81a0d19eca1ce638024fc7bd2eb8f70a75febe350d32151758931b",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpNEtOLWM0SXFvdnZQODQ4cGttVWJYYXR2SEJpYVQ1Um12SFUxLUZhZ0dvdHZTNURYQndveFR6Qk1LRHd1QkpVaGx1amk1M1RlTXpEdUJGQWwwUklva3hXaTdycTF4V1dqUHN6R3hZbw?oc=5",
+      "text_sha256": "71e8761806d4e72a0ed3e3763b96c5c0f8b48e75bb3f7293ff6ac95b3e5faf1c",
+      "source_lang": "ko",
+      "original_title": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 - 내외일보",
+      "original_summary": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 내외일보",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Lee Hyori's Fin.K.L comeback, the return of the queen… \"My heart is moved\" - Naewoeilbo",
+          "summary": "Lee Hyori's Fin.K.L comeback, the return of the queen… \"My heart is moved\" - heartfelt confession - Naewoilbo",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El regreso de Lee Hyori y Fin.K.L, el retorno de la reina... Confesión sincera: «Me ha conmovido» - Naewoeilbo",
+          "summary": "El regreso de Lee Hyori y Fin.K.L, el retorno de la reina… Confesión sincera: «Me ha conmovido» Naewoeilbo",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "李孝利与핑클回归，女王归来……坦言“内心悸动” - 内外日报",
+          "summary": "李孝利与핑클回归，女王归来……“心潮澎湃”的内心告白《内外日报》",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "イ・ヒョリ、フィンクルのカムバック、女王の帰還…「心が揺れる」本音を告白 - 内外日報",
+          "summary": "イ・ヒョリ、FIN.K.Lのカムバック、女王の帰還…「心が揺れる」本音を告白 内外日報",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة لي هيو-ري مع فرقة \"فينكل\"، عودة الملكة... تعترف بأنها \"شعرت بالارتباك\" - صحيفة نائي إيلبو",
+          "summary": "عودة لي هيو-ري وفرقة \"فينكل\"، عودة الملكة... \"قلبي يرتجف\" تعترف بما في داخلها - صحيفة نائي إلبو",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение Ли Хё Ри и группы «Фин.К.Эль», возвращение королевы… Искреннее признание: «Сердце трепещет» - «Нэоэ Ильбо»",
+          "summary": "Возвращение Ли Хёри и группы «Finkl», возвращение королевы… «Сердце дрожит» — откровенное признание. Газета «Нэоэильбо»",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 - 내외일보",
+          "summary": "이효리 핑클 컴백, 여왕의 귀환…\"마음 흔들\" 속내 고백 내외일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "2867f4aaaf8b35151458e9cd7f5f131ce171eaac221a3cd0e22fb50012d82b04": {
+      "source_url_hash": "2867f4aaaf8b35151458e9cd7f5f131ce171eaac221a3cd0e22fb50012d82b04",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmVGNZVVNQRHU4OU9yQWxndzlRQWNZYzhWY3MzTzZaREFocWxHaVRkQnBiMmhnN2xVLVUzN185Ym1NLVBOLXVZemJwdw?oc=5",
+      "text_sha256": "ee7c82aba77cd9bbfdf1be4656826d648918a88c7e199d2e1119601c0344ed30",
+      "source_lang": "ko",
+      "original_title": "이효리 핑클 컴백…21년 만에 완전체 활동 - 재경일보",
+      "original_summary": "이효리 핑클 컴백…21년 만에 완전체 활동 재경일보",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "Lee Hyori's Fin.K.L comeback… Full group activities for the first time in 21 years - Jaekyung Ilbo",
+          "summary": "Lee Hyori's Fin.K.L comeback… Full group activities for the first time in 21 years - Jaekyung Ilbo",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Regreso de Lee Hyori y Fin.K.L… Actividad completa tras 21 años - Jaekyung Ilbo",
+          "summary": "Regreso de Lee Hyori y Fin.K.L… Actividad del grupo completo por primera vez en 21 años Jaekyung Ilbo",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "李孝利带领的Finkl组合回归……21年来首次以完整阵容开展活动 - 财经日报",
+          "summary": "李孝利与Finkl回归……21年来首次以完整阵容开展活动《财经日报》",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "イ・ヒョリ、FIN.K.Lとしてカムバック…21年ぶりにメンバー全員での活動 - 財経日報",
+          "summary": "イ・ヒョリ、FIN.K.Lとしてカムバック…21年ぶりに完全体で活動 財京日報",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "عودة إي هيو-ري وفرقة فينكل... نشاط الفرقة بكامل أعضائها بعد 21 عامًا - صحيفة جايكييونغ الإخبارية",
+          "summary": "عودة إي هيوري وفرقة \"فينكل\"... نشاط الفرقة بكامل أعضائها لأول مرة منذ 21 عامًا صحيفة جايكي經濟ية",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Возвращение Ли Хё Ри и группы Fin.K.L… Полноценная деятельность группы спустя 21 год - «Чхэгён Ильбо»",
+          "summary": "Возвращение Ли Хё Ри и группы Fin.K.L… Полный состав группы впервые за 21 год — Jaekyung Ilbo",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "이효리 핑클 컴백…21년 만에 완전체 활동 - 재경일보",
+          "summary": "이효리 핑클 컴백…21년 만에 완전체 활동 재경일보",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "71ad0507ab8e082f02c6d653cf49738c16bed3940669e52ac5450089848cbd49": {
+      "source_url_hash": "71ad0507ab8e082f02c6d653cf49738c16bed3940669e52ac5450089848cbd49",
+      "source_url": "https://www.yna.co.kr/view/AKR20261231130200004",
+      "text_sha256": "88eca5216654e8acb10aa2e5974398532d734f3cd4721a4c48c973136f2a1b3a",
+      "source_lang": "ko",
+      "original_title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+      "original_summary": "(서울=연합뉴스) 김빛나 기자 = 드라마 '나의 아저씨' 오리지널사운드트랙(OST) 수록곡 '어른'을 작곡한 박성일 씨가 다른 드라마 OST 작...",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "The composer of a song from the soundtrack of 'My Mister' loses a lawsuit claiming that another OST plagiarized his work.",
+          "summary": "(Seoul = Yonhap News) Reporter Bitna Kim = Park Sung-il, who composed the song \"Adult\" from the original soundtrack (OST) of the drama \"My Mister,\" claims that another drama's OST...",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "El compositor de una canción incluida en la banda sonora de «Mi señor» pierde el juicio por su alegación de que otra banda sonora es un plagio",
+          "summary": "(Seúl = Yonhap News) Reportera Kim Bit-na = Park Seong-il, compositor de la canción «Adulto», incluida en la banda sonora original (BSO) de la serie «Mi tío», afirma que la BSO de otra serie...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "《我亲爱的叔叔》插曲作曲家“其他影视原声带抄袭”的诉讼败诉",
+          "summary": "（首尔=联合新闻）记者金碧娜 = 为电视剧《我的大叔》原声带（OST）收录曲《大人》作曲的朴成日先生声称其他电视剧的 OST 作……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "ドラマ「マイ・ディア・ミスター」収録曲の作曲家「他のドラマのOSTが盗作」と主張する訴訟で敗訴",
+          "summary": "（ソウル＝聯合ニュース）キム・ビチナ記者＝ドラマ『マイ・ディア・ミスター～恋はもっと奥手がいい！～』のオリジナルサウンドトラック（OST）収録曲「大人」を作曲したパク・ソンイル氏が、別のドラマのOST作...",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "خسر ملحن إحدى أغاني المسلسل \"أخي الأكبر\" دعوى قضائية ادعى فيها أن \"موسيقى تصويرية أخرى للمسلسل منسوخة\"",
+          "summary": "(سيول = وكالة أنباء يونهاب) - الصحفية كيم بيت نا = خسر السيد بارك سونغ إيل، الذي ألف أغنية \"الكبار\" المدرجة في الموسيقى التصويرية الأصلية (OST) للمسلسل الدرامي \"أخي الأكبر\"، دعواه القضائية التي ادعى فيها أن موسيقى تصويرية أصلية لمسلسل درامي آخر قد قامت بالسرقة الأدبية.",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "Композитор песни из саундтрека к дораме «Мой дядя» проиграл судебный процесс по иску о том, что «другой саундтрек является плагиатом»",
+          "summary": "(Сеул = Рёнхап Ньюс) Репортер Ким Бит На = Пак Сон Иль, композитор песни «Взрослый», вошедшей в оригинальный саундтрек (OST) к дораме «Мой дядя», утверждает, что саундтрек к другой дораме...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+          "summary": "(서울=연합뉴스) 김빛나 기자 = 드라마 '나의 아저씨' 오리지널사운드트랙(OST) 수록곡 '어른'을 작곡한 박성일 씨가 다른 드라마 OST 작...",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "da1e70a813da12a24a2f5067f29d82855a58e29c4bd020af57ade9035f855372": {
+      "source_url_hash": "da1e70a813da12a24a2f5067f29d82855a58e29c4bd020af57ade9035f855372",
+      "source_url": "https://isplus.com/article/view/isp202701020002",
+      "text_sha256": "5f568508d90a896724eefb23e6207bb4e72d93d6fbf7385b71f2c93740a30ab1",
+      "source_lang": "ko",
+      "original_title": "\"슈팅 그 이상의 능력을 갖췄다\" 美 매체도 주목한 이현중, NBA 입성 기회 찾아올까",
+      "original_summary": "꿈의 무대를 향해 달려가는 이현중(26·립시티 리믹스)에게 기회의 시간이 다가오고 있다. 미국프로농구(NBA) 구단들의 계약 허용 시점을 앞두고 미국 현지에서도 이현중의 경쟁력에 주목했다.미국 스포츠 계약 및 연봉 전문 매체 스포트랙은 NBA 구단과 계약을 맺을 만한 G리그 선수들을 소개했다. 지난달 19일부터 22일까지 미국 올랜도에서 열린 G리그 쇼케이스를 계기로 경기 영상 분석과 NBA 구단 프런트 관계자, 스카우트, 선수 에이전트 등과의 대화를 토대로 후보를 추렸다.득점원, 윙, 빅맨, 플레이메이커 등 네 부문에서 총 20…",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "\"He has more than just shooting skills.\" Will Lee Hyun-joong, who has also garnered attention from U.S. media, get his chance to enter the NBA?",
+          "summary": "The time of opportunity is approaching for Hyeon-joong Lee (26, Rip City Remix), who is striving toward his dream stage. Ahead of the NBA teams' contract window, attention was also focused on Lee Hyun-joong's competitiveness in the U.S. Spotrac, a U.S. media outlet specializing in sports contracts and salaries, introduced G League players who are likely to sign contracts with NBA teams. Following the G League Showcase held in Orlando, USA, from the 19th to the 22nd of last month, candidates were selected based on game video analysis and discussions with NBA team front office personnel, scouts, and player agents. A total of 20 players were chosen across four categories: scorers, wings, big men, and playmakers...",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "«Tiene habilidades que van más allá del tiro». Lee Hyun-joong, que también ha llamado la atención de los medios estadounidenses, ¿tendrá la oportunidad de entrar en la NBA?",
+          "summary": "Se acerca el momento de la oportunidad para Lee Hyun-joong (26 años, Rip City Remix), que avanza hacia el escenario de sus sueños. En Estados Unidos también se ha prestado atención a la competitividad de Lee Hyun-joong en vísperas de la fecha límite para que los equipos de la National Basketball Association (NBA) firmen contratos. Spotrac, un medio especializado en contratos y salarios deportivos en Estados Unidos, presentó a los jugadores de la G League que podrían firmar contratos con equipos de la NBA. Aprovechando el G League Showcase celebrado en Orlando, Estados Unidos, del 19 al 22 del mes pasado, se seleccionaron candidatos basándose en el análisis de vídeos de los partidos y en conversaciones con directivos de equipos de la NBA, ojeadores y agentes de jugadores. En total, se seleccionaron 20 jugadores en cuatro categorías: anotadores, aleros, pívots y bases...",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "“他具备投篮以外的能力”美国媒体也关注的李贤中，是否会有机会进入NBA？",
+          "summary": "对于正朝着梦想舞台奋力奔跑的李贤中（26岁，Rip City Remix）来说，机会之窗即将开启。在NBA球队签约窗口即将开启之际，美国本土也关注到了李贤中的竞争力。美国体育合同与薪资专业媒体Spotrac介绍了有望与NBA球队签约的G联赛球员。上个月 19 日至 22 日，在美国奥兰多举行的 G 联赛展示赛为契机，通过对比赛视频的分析以及与 NBA 俱乐部管理层人士、球探、球员经纪人等人的交流，选出了候选人。在得分手、锋线球员、内线球员、组织后卫等四个位置上，共选出了 20 名……",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "「シュート以上の能力を備えている」米メディアも注目したイ・ヒョンジュン、NBA入りのチャンスは来るのか",
+          "summary": "夢の舞台に向かって走り続けるイ・ヒョンジュン（26歳・リップシティ・リミックス）に、チャンスの時が近づいている。NBA（全米プロバスケットボール協会）のチームが契約を締結できる時期を控え、アメリカ現地でもイ・ヒョンジュンの競争力に注目が集まっている。アメリカのスポーツ契約と年俸に特化したメディア「スポットラック」は、NBAチームと契約を結ぶ可能性のあるGリーグの選手たちを紹介した。先月19日から22日まで米国のオーランドで開催されたGリーグ・ショーケースをきっかけに、試合映像の分析とNBA球団のフロント関係者、スカウト、選手エージェントなどとの対話をもとに候補を選出した。スコアラー、ウイング、ビッグマン、プレイメーカーなど4部門で計20…",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "\"يمتلك مهارات تتجاوز مجرد التسديد\" إي هيون جونغ، الذي لفت انتباه وسائل الإعلام الأمريكية أيضًا، هل ستتاح له فرصة الانضمام إلى دوري كرة السلة الأمريكي للمحترفين (NBA)؟",
+          "summary": "حان وقت الفرصة لإي هيون جونغ (26 عامًا، ريب سيتي ريميكس)، الذي يسعى للوصول إلى مسرح أحلامه. قبل الموعد المسموح به للفرق في الرابطة الوطنية لكرة السلة (NBA) لإبرام العقود، سلطت وسائل الإعلام المحلية في الولايات المتحدة الضوء أيضًا على قدرة إي هيون جونغ التنافسية. وقدمت سبورتراك، وهي وسيلة إعلامية متخصصة في العقود الرياضية والرواتب في الولايات المتحدة، لاعبي دوري G League الذين من الممكن أن يبرموا عقودًا مع فرق الرابطة الوطنية لكرة السلة (NBA). بمناسبة معرض دوري التنمية الذي أُقيم في أورلاندو بالولايات المتحدة في الفترة من 19 إلى 22 من الشهر الماضي، تم اختيار المرشحين بناءً على تحليل مقاطع الفيديو للمباريات والمحادثات مع المسؤولين في إدارات أندية الدوري الاميركي للمحترفين، والكشافة، ووكلاء اللاعبين، وغيرهم. تم اختيار ما مجموعه 20 لاعبًا في أربعة أقسام: المسجلون، والأجنحة، واللاعبون الكبار، وصانعو الألعاب...",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "«Обладает способностями, выходящими за рамки умения бросать мяч». И Хён Чжун, на которого обратили внимание и американские СМИ, получит ли он шанс попасть в НБА?",
+          "summary": "Приближается момент истины для Ли Хён Чжуна (26 лет, «Рипсити Ремикс»), который стремится попасть на сцену своей мечты. В преддверии открытия трансферного окна для клубов Национальной баскетбольной ассоциации (НБА) внимание в США было приковано к конкурентоспособности Ли Хён Чжуна. Американское специализированное издание по спортивным контрактам и зарплатам Sportrac представило игроков Лиги развития НБА (G-League), которые могут подписать контракты с клубами НБА. По случаю шоукейса Лиги развития НБА (G-League), прошедшего в Орландо, США, с 19 по 22 число прошлого месяца, были отобраны кандидаты на основе анализа видеозаписей матчей и бесед с представителями руководства клубов НБА, скаутами, агентами игроков и другими лицами. Всего было отобрано 20 игроков в четырех категориях: бомбардиры, форварды, центровые и плеймейкеры...",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "\"슈팅 그 이상의 능력을 갖췄다\" 美 매체도 주목한 이현중, NBA 입성 기회 찾아올까",
+          "summary": "꿈의 무대를 향해 달려가는 이현중(26·립시티 리믹스)에게 기회의 시간이 다가오고 있다. 미국프로농구(NBA) 구단들의 계약 허용 시점을 앞두고 미국 현지에서도 이현중의 경쟁력에 주목했다.미국 스포츠 계약 및 연봉 전문 매체 스포트랙은 NBA 구단과 계약을 맺을 만한 G리그 선수들을 소개했다. 지난달 19일부터 22일까지 미국 올랜도에서 열린 G리그 쇼케이스를 계기로 경기 영상 분석과 NBA 구단 프런트 관계자, 스카우트, 선수 에이전트 등과의 대화를 토대로 후보를 추렸다.득점원, 윙, 빅맨, 플레이메이커 등 네 부문에서 총 20…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef": {
+      "source_url_hash": "7c220c5beeb20c2b98db6cd8eb7d44ecf9241e02ed960d073c53463bd6a1f3ef",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNF82SW9EQXJ3ejA5aUpzU3h4WWFNcXVLUWZHa3Awck5nUTdLVDN4b3ZhQ20tX3pFMmQ3OGVrZWFwRnpjcE5nTUhmRU5HRi03ZXBXS0paMHg5Qy1rNl9jX3J4YjdOS1RtaVB4VVBNbXZMQVJ6NEdqMVdRX3ozNUEyWA?oc=5",
+      "text_sha256": "bb863508c1c78e816fdccde9ce9edca026007151d76d1c5f22d45eefce7f0a28",
+      "source_lang": "ko",
+      "original_title": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 - 스타뉴스",
+      "original_summary": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 스타뉴스",
+      "translated_at": "2027-01-02T09:55:03+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "[Breaking News] 'Hyundai Family Daughter-in-Law' Noh Hyun-jung Returns to Her Home Network KBS After 20 Years... Appearing on 'Okmoonah' - Star News",
+          "summary": "[Breaking News] 'Hyundai Family Daughter-in-Law' Noh Hyun-jung Returns to Her Former Home, KBS, After 20 Years... Appears on 'Okmoonah' - Star News",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "[Últimas noticias] «La nuera de la familia Hyundai», Noh Hyun-jung, regresa a su antigua casa, KBS, después de 20 años... Aparece en «Ok Moon-ah» - Star News",
+          "summary": "[Últimas noticias] «La nuera de la familia Hyundai», Noh Hyun-jung, regresa a su antigua casa, la KBS, después de 20 años... Aparece en «Okmoonah» Star News",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "【快讯】“现代家媳妇”卢贤贞时隔20年回归娘家 KBS……出演《玉门儿》 - Star News",
+          "summary": "【快讯】“现代家族儿媳”卢贤贞时隔 20 年重返娘家 KBS……出演《玉门儿》星闻",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "【速報】「現代家の嫁」ノ・ヒョンジョン、20年ぶりに古巣のKBSにカムバック。『オクムナ』に出演 - スターニュース",
+          "summary": "【速報】「現代家の嫁」ノ・ヒョンジョン、20年ぶりに古巣のKBSにカムバック。『オクムナ』に出演。スターニュース",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "[خبر عاجل] \"كنة عائلة هيونداي\" نو هيون جونغ تعود إلى بيتها الأصلي KBS بعد 20 عامًا.. وتشارك في برنامج \"أوك مون آ\" - ستار نيوز",
+          "summary": "[خبر عاجل] \"كنة عائلة هيونداي\" نو هيون جونغ تعود إلى بيتها الأصلي KBS بعد 20 عامًا.. وتشارك في برنامج \"أوك مون آ\" - ستار نيوز",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "[Экстренные новости] «Невестка семьи Хёнде» Но Хён Чжон возвращается на родной KBS спустя 20 лет... Участие в программе «Окмун А» - Star News",
+          "summary": "[Экстренные новости] «Невестка семьи Хёнде» Но Хён Чжон возвращается на родной канал KBS спустя 20 лет... Участие в программе «Окмунъа» Станьюс",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 - 스타뉴스",
+          "summary": "[속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백..'옥문아' 출연 스타뉴스",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T08:59:42+09:00",
+    "ran_at": "2027-01-02T09:55:03+09:00",
     "max_new": 25,
     "limit": null,
     "items_in_feed": 43,
     "items_examined": 43,
-    "items_translated": 4,
-    "items_reused_cached": 39,
+    "items_translated": 9,
+    "items_reused_cached": 34,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 39,
-    "cache_misses": 4,
-    "new_articles_attempted": 4,
-    "language_calls_ok": 24,
+    "cache_hits": 34,
+    "cache_misses": 9,
+    "new_articles_attempted": 9,
+    "language_calls_ok": 54,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 24,
-      "ok": 24,
-      "failed": 0,
+      "requests": 57,
+      "ok": 54,
+      "failed": 3,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
-          "ok": 24,
-          "failed": 0,
-          "disabled": false
+          "ok": 0,
+          "failed": 3,
+          "disabled": true
         },
         "mymemory": {
           "requests": 0,
-          "ok": 0,
+          "ok": 54,
           "failed": 0,
           "disabled": false
         }

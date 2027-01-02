@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T15:42:44+09:00",
+  "updated_at": "2027-01-02T16:46:34+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 138,
+  "entry_count": 139,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -9949,30 +9949,102 @@
           "is_original": true
         }
       }
+    },
+    "9373980f0d5a5521ac8cf57d93bd32a7f054c5aabaff8c758bfb181b0d696f17": {
+      "source_url_hash": "9373980f0d5a5521ac8cf57d93bd32a7f054c5aabaff8c758bfb181b0d696f17",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDZkFGOEstTW9nem1VbUNXMV9QcDZ0S0s0NlhIeklxUU0tU0RBWV9sN3RxNGdUYzVCZnYtS1J4TlA1dWRVUUtrUXM3b19XYmNxRDRweldoNUpwTFU?oc=5",
+      "text_sha256": "cf812f5c39f8f433423fad47d2422d387a9543771ac8e5da94204a029cb268f2",
+      "source_lang": "ko",
+      "original_title": "이효리·임영웅부터 김고은·변우석까지… 2027년 정미년 수놓을 K-pop, K-movie 양띠 라인업 - 씨네플레이",
+      "original_summary": "이효리·임영웅부터 김고은·변우석까지… 2027년 정미년 수놓을 K-pop, K-movie 양띠 라인업 씨네플레이",
+      "translated_at": "2027-01-02T16:46:34+09:00",
+      "status": "translated",
+      "providers": [
+        "mymemory"
+      ],
+      "failed_languages": [],
+      "translations": {
+        "en": {
+          "title": "From Lee Hyori and Lim Young-woong to Kim Go-eun and Byeon Woo-seok… The K-pop and K-movie lineup of Sheep Year celebrities who will shine in 2027, the Year of the Sheep - Cineplay",
+          "summary": "From Lee Hyori and Lim Young-woong to Kim Go-eun and Byeon Woo-seok… The K-pop and K-movie lineup of Sheep zodiac signs set to shine in 2027, the Year of the Fire Sheep - CinePlay",
+          "lang": "en",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "es": {
+          "title": "Desde Lee Hyori e Lim Young-woong hasta Kim Go-eun y Byeon Woo-seok… El elenco del K-pop y el K-cine nacido bajo el signo del carnero que brillará en el año del carnero de fuego 2027 - Cineplay",
+          "summary": "Desde Lee Hyori e Lim Young-woong hasta Kim Go-eun y Byeon Woo-seok… El elenco de estrellas del K-pop y el cine coreano nacidas bajo el signo del carnero que marcarán el año del carnero de fuego en 2027 Cineplay",
+          "lang": "es",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "zh": {
+          "title": "从李孝利、林英雄到金高银、边佑锡……2027年丁未年将大放异彩的K-pop、K-movie属羊明星阵容 - Cineplay",
+          "summary": "从李孝利、林英雄到金高银、边佑锡……2027年丁未年将大放异彩的 K-pop、K-movie 属羊明星阵容 CinePlay",
+          "lang": "zh",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ja": {
+          "title": "イ・ヒョリ・イム・ヨンウンからキム・ゴウン・ピョン・ウソクまで…2027年丁未年を彩るK-POP、K-MOVIEの羊年ラインナップ - シネプレイ",
+          "summary": "イ・ヒョリ・イム・ヨンウンからキム・ゴウン・ピョン・ウソクまで…2027年の丁未年を彩るK-POP、K-MOVIEの羊年ラインナップ シネプレイ",
+          "lang": "ja",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ar": {
+          "title": "من لي هيو-ري وإيم يونغ-هيونغ إلى كيم غو-إيون وبيون وو-سوك... تشكيلة نجوم البوب الكوري والأفلام الكورية من مواليد برج الحمل الذين سيُزينون عام 2027، وهو عام جونغ مي - سينيبلاي",
+          "summary": "من هيوري وإيم يونغ-هيونغ إلى كيم غو-إيون وبيون وو-سوك... تشكيلة نجوم الكيبوب والأفلام الكورية من مواليد برج الحمل الذين سيُزيّنون عام 2027، عام الأفعى الخشبية - سينيبلاي",
+          "lang": "ar",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ru": {
+          "title": "От Ли Хёри и Им Ёнхуна до Ким Гоын и Пён Усока… Звезды K-pop и K-movie, рожденные в год Овцы, которые будут блистать в 2027 году, год Огненной Овцы — Cineplay",
+          "summary": "От Ли Хё Ри и Им Ён Уна до Ким Го Ын и Бён У Сока… Звезды K-pop и K-кино, рожденные в год Овцы, которые будут блистать в 2027 году, год Огненной Овцы. CinePlay",
+          "lang": "ru",
+          "provider": "mymemory",
+          "status": "ok",
+          "is_original": false
+        },
+        "ko": {
+          "title": "이효리·임영웅부터 김고은·변우석까지… 2027년 정미년 수놓을 K-pop, K-movie 양띠 라인업 - 씨네플레이",
+          "summary": "이효리·임영웅부터 김고은·변우석까지… 2027년 정미년 수놓을 K-pop, K-movie 양띠 라인업 씨네플레이",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T15:42:44+09:00",
+    "ran_at": "2027-01-02T16:46:34+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 35,
-    "items_examined": 35,
-    "items_translated": 6,
-    "items_reused_cached": 29,
+    "items_in_feed": 34,
+    "items_examined": 34,
+    "items_translated": 1,
+    "items_reused_cached": 33,
     "items_partial": 0,
     "items_fallback": 0,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 29,
-    "cache_misses": 6,
-    "new_articles_attempted": 6,
-    "language_calls_ok": 36,
+    "cache_hits": 33,
+    "cache_misses": 1,
+    "new_articles_attempted": 1,
+    "language_calls_ok": 6,
     "language_calls_failed": 0,
     "circuit_open": false,
     "service": {
-      "requests": 39,
-      "ok": 36,
+      "requests": 9,
+      "ok": 6,
       "failed": 3,
       "by_provider": {
         "google_gtx": {
@@ -9983,7 +10055,7 @@
         },
         "mymemory": {
           "requests": 0,
-          "ok": 36,
+          "ok": 6,
           "failed": 0,
           "disabled": false
         }

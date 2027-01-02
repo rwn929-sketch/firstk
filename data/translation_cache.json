@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "cache": "firstk-translation-cache",
   "cache_version": "1.0",
-  "updated_at": "2027-01-02T10:51:06+09:00",
+  "updated_at": "2027-01-02T11:42:04+09:00",
   "languages": [
     "en",
     "es",
@@ -12,7 +12,7 @@
     "ru",
     "ko"
   ],
-  "entry_count": 123,
+  "entry_count": 126,
   "entries": {
     "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa": {
       "source_url_hash": "c24b9d1498f36ce427691936bca724670bf966c3902d9df1dbedae86f3be12aa",
@@ -8869,31 +8869,262 @@
           "is_original": true
         }
       }
+    },
+    "737e4117d332af8f82fdfe880c4388a5099bf7350457428b9c9360456e4e19f8": {
+      "source_url_hash": "737e4117d332af8f82fdfe880c4388a5099bf7350457428b9c9360456e4e19f8",
+      "source_url": "https://www.yna.co.kr/view/AKR20270102036300005",
+      "text_sha256": "9541f511d50c16ab8e3b4b5336f4e0dbb5eeffcb08848a70b1fecf6b9505d117",
+      "source_lang": "ko",
+      "original_title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+      "original_summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+      "translated_at": "2027-01-02T11:42:04+09:00",
+      "status": "fallback",
+      "providers": [],
+      "failed_languages": [
+        "ko->ar",
+        "ko->en",
+        "ko->es",
+        "ko->ja",
+        "ko->ru",
+        "ko->zh"
+      ],
+      "translations": {
+        "en": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "en",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "es": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "es",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "zh": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "zh",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ja": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "ja",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ar": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "ar",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ru": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "ru",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ko": {
+          "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+          "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "d1395cddf603f5c1ebf54e4d25c9bf64b6b798d752a10b42c0686ee0e9fe3732": {
+      "source_url_hash": "d1395cddf603f5c1ebf54e4d25c9bf64b6b798d752a10b42c0686ee0e9fe3732",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDZGJ4T01jcmxxMzFKclNjQ3JqVVdiNUxOVTBCUjdFblN3U18zUjFIang3TTJKa0R0RWtoNkxwN1dNNXBJWGhWZGIyNFFQOUpiTkpPNTNlOFpRWlRiNkRqQUNXdkVwQQ?oc=5",
+      "text_sha256": "7d1b76d74d48cc9d4d5bda8cce9c5b5218dcc1a77d2bc2174867716e82af2b31",
+      "source_lang": "ko",
+      "original_title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+      "original_summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+      "translated_at": "2027-01-02T11:42:04+09:00",
+      "status": "fallback",
+      "providers": [],
+      "failed_languages": [
+        "ko->ar",
+        "ko->en",
+        "ko->es",
+        "ko->ja",
+        "ko->ru",
+        "ko->zh"
+      ],
+      "translations": {
+        "en": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "en",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "es": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "es",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "zh": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "zh",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ja": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "ja",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ar": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "ar",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ru": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "ru",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ko": {
+          "title": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 - 뉴스엔",
+          "summary": "빌리 츠키 아이돌 신체조건 다 갖췄다!개미허리 탄탄허벅지 갸냘픈 몸매 뉴스엔",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
+    },
+    "b133b755bf371f81279650ac6409f35a989eaa71f36ec8147cb7c75e5695225e": {
+      "source_url_hash": "b133b755bf371f81279650ac6409f35a989eaa71f36ec8147cb7c75e5695225e",
+      "source_url": "https://isplus.com/article/view/isp202701020015",
+      "text_sha256": "946d2fe39f7b3166b475a92ddf82998f7506145b1b4806631571ef38f3147a51",
+      "source_lang": "ko",
+      "original_title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+      "original_summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+      "translated_at": "2027-01-02T11:42:04+09:00",
+      "status": "fallback",
+      "providers": [],
+      "failed_languages": [
+        "ko->ar",
+        "ko->en",
+        "ko->es",
+        "ko->ja",
+        "ko->ru",
+        "ko->zh"
+      ],
+      "translations": {
+        "en": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "en",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "es": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "es",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "zh": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "zh",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ja": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "ja",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ar": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "ar",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ru": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "ru",
+          "provider": "none",
+          "status": "fallback",
+          "is_original": false
+        },
+        "ko": {
+          "title": "9인조 익스틴스, 첫 싱글 '번지'로 베일 벗는다…11일 가요계 출사표",
+          "summary": "SM엔터테인먼트 새 보이그룹 익스틴스가 오는 11일 오후 6시 첫 디지털 싱글 '번지'를 내놓고 가요계에 첫발을 내딛는다.팀은 연습생 프로젝트 'SMTR25' 출신 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리에 새 얼굴 여운이 합류한 9인조로 구성됐다. 리더 한비의 랩, 송하의 올라운더 역량, 다니엘의 춤·디제잉, 현준의 보컬·비주얼, 하민의 '자전거 소년' 이미지, 저스틴의 댄스 수상 이력에 하루타, 3개 국어·기타 실력의 찰리, 보컬 막내 여운까지 각기 다른 무기를 갖췄다. 지난 1일 공식 유튜브에 '후 이즈…",
+          "lang": "ko",
+          "provider": "original",
+          "status": "original",
+          "is_original": true
+        }
+      }
     }
   },
   "last_run": {
-    "ran_at": "2027-01-02T10:51:06+09:00",
+    "ran_at": "2027-01-02T11:42:04+09:00",
     "max_new": 25,
     "limit": null,
-    "items_in_feed": 43,
-    "items_examined": 43,
-    "items_translated": 2,
-    "items_reused_cached": 41,
+    "items_in_feed": 38,
+    "items_examined": 38,
+    "items_translated": 0,
+    "items_reused_cached": 35,
     "items_partial": 0,
-    "items_fallback": 0,
+    "items_fallback": 3,
     "items_pending": 0,
     "items_unchanged": 0,
     "items_over_cap": 0,
-    "cache_hits": 41,
-    "cache_misses": 2,
-    "new_articles_attempted": 2,
-    "language_calls_ok": 12,
-    "language_calls_failed": 0,
+    "cache_hits": 35,
+    "cache_misses": 3,
+    "new_articles_attempted": 3,
+    "language_calls_ok": 0,
+    "language_calls_failed": 18,
     "circuit_open": false,
     "service": {
-      "requests": 15,
-      "ok": 12,
-      "failed": 3,
+      "requests": 6,
+      "ok": 0,
+      "failed": 6,
       "by_provider": {
         "google_gtx": {
           "requests": 0,
@@ -8903,9 +9134,9 @@
         },
         "mymemory": {
           "requests": 0,
-          "ok": 12,
-          "failed": 0,
-          "disabled": false
+          "ok": 0,
+          "failed": 3,
+          "disabled": true
         }
       }
     },
